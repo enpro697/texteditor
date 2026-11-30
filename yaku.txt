@@ -7942,8 +7942,6 @@ Beyond the mist, towering between the trees of the distant forest, lay the moss-
 
 ---
 
-To trace the bygone world and reel in my lost mission and memories, I had no choice but to follow the trail of those relics. Sinking my mud-caked boots into the damp humus, I took my first step into the silent forest.
-
 2XXX 年、厳格な統制社会の秩序の元、遺伝子的な選別で血統が社会に適合的であると認められた者のみ、この世に生を受けることができた。赤子は高分子フィルムの中で胚胎し、最適化のプロセスは、産声を上げるより前から、不適格な遺伝子を容赦なく裁断していく。
 
 In the year 2XXX, under the order of a strictly controlled society, only those whose genetic lineages were deemed compliant through rigorous screening were permitted to be born. Infants gestated inside polymer films, where optimization processes ruthlessly excised unsuitable genes before a newborn could even draw its first breath.
@@ -7972,11 +7970,11 @@ Once a frozen wasteland buried beneath glaciers, Humidia transformed into a fert
 
 Yet as the global population dwindled drastically, the climatic volatility began to subside, and an unending winter once again threatened to close in on Humidia.
 
-ヒューミディアの評議会は、次世代の労働力候補体の採寸と裁断を行う権限を自動管理システム(Il Sarto della Vita Promessa 盟約されし命の仕立て屋)に委譲する決議を下す。
+ヒューミディアの評議会は、次世代の労働力候補体の採寸と裁断を行う権限を自動管理システム(Il Sarto della Vita Ordinata 命じられし命の仕立て屋)に委譲する決議を下す。
 
-The council of Humidia passed a resolution delegating the authority to measure and tailor candidate units for the next-generation labor force to an automated governance system: Il Sarto della Vita Promessa (The Tailor of the Promised Life).
+The council of Humidia passed a resolution delegating the authority to measure and tailor candidate units for the next-generation labor force to an automated governance system: Il Sarto della Vita Ordinata (The Tailor of the Promised Life).
 
-盟約されし命の仕立て屋、マザーIの理念は、極限まで無駄を削ぎ落した純粋培養な労働力の創出と集団への帰属意識の醸成だった。社会をあるべき形から遠ざけ、歪みを拡大する私欲こそが忌むべき対象であり、集団社会にとっての異端と定義した。
+命じられし命の仕立て屋、マザーIの理念は、極限まで無駄を削ぎ落した純粋培養な労働力の創出と集団への帰属意識の醸成だった。社会をあるべき形から遠ざけ、歪みを拡大する私欲こそが忌むべき対象であり、集団社会にとっての異端と定義した。
 
 The guiding doctrine of Mother I, the Tailor of the Promised Life, was the mass creation of an unadulterated labor force stripped of all excess, combined with the inculcation of absolute collective devotion. Personal desires, viewed as distortions dragging society away from its ideal form, were branded as abhorrent heresies against the collective.
 
@@ -7988,7 +7986,7 @@ Unsuitable individuals were culled and quarantined in correctional facilities. T
 
 Centuries later.
 
-盟約されし命の仕立て屋 マザーIはヒューミディアにたどり着き、定住を図った集団のリーダーだった人物、彼の地の始祖の人格が組み込まれたAIであり、幾度とない記憶の移植によって、彼女の人格は徐々に崩壊していった。
+命じられし命の仕立て屋 マザーIはヒューミディアにたどり着き、定住を図った集団のリーダーだった人物、彼の地の始祖の人格が組み込まれたAIであり、幾度とない記憶の移植によって、彼女の人格は徐々に崩壊していった。
 
 Mother I, the Tailor of the Promised Life, was an artificial intelligence integrated with the personality of the progenitor who had once led the settlement into Humidia. Through countless memory transfers, her personality had gradually decayed into madness.
 
@@ -8000,7 +7998,7 @@ In a controlled society where standard compliance was the sole benchmark of qual
 
 The calibration of the production systems had fallen out of tune, blanketing the urban core in toxic industrial exhaust. Outside the city walls, mass-produced uniform components were discarded in heaps, forming an ocean of scrap.
 
-生産管理による計画経済は破綻していた。盟約されし命の仕立て屋 マザーIは一連の秩序破壊を反乱分子による破壊工作によるものとみなした。長きに渡り、非常事態宣言が繰り返され、管理システムが監視と統制を一層強める中、壁の内部は疲弊していき崩壊の一途を辿った。
+生産管理による計画経済は破綻していた。命じられし命の仕立て屋 マザーIは一連の秩序破壊を反乱分子による破壊工作によるものとみなした。長きに渡り、非常事態宣言が繰り返され、管理システムが監視と統制を一層強める中、壁の内部は疲弊していき崩壊の一途を辿った。
 
 The planned economy driven by manufacturing quotas had collapsed. Mother I attributed this ongoing collapse of order to sabotage by insurgent elements. States of emergency were proclaimed incessantly; as the system tightened surveillance and suppression, the enclave within the walls hollowed out, spiraling toward ruins.
 
@@ -8008,61 +8006,51 @@ The planned economy driven by manufacturing quotas had collapsed. Mother I attri
 
 The residents within the walls were pruned away, starting with anyone deemed a critical risk. Only those molded by ideological conditioning and screening—submissive to orders and drained of personal will—were permitted to exist. Plucked from existence beneath a regime of futile, lethal labor management, they remained cogs in the workforce to the end.
 
-死の灰が燻る壁の中、二人にはおそらく自我が芽生え、覚醒していた。だが、彼らの異常に満ちた世界については無垢のままだった。ディストピア的な世界で二人が身を寄り添うようにして生きていく話。
+死の灰が燻る壁の中で、二人にはおそらく自我が芽生え、覚醒していた。だが、彼らの異常に満ちた世界については無垢のままだった。ディストピア的な世界で二人が身を寄り添うようにして生きていく話。
 
 Inside walls smoldering with ashes of death, a sense of self had sprouted within two youths—an awakening, perhaps. Yet they remained wholly innocent to the madness engulfing their reality. This is the tale of two souls clinging to one another, surviving together in a dystopian world.
 
+【第一景：無菌室の安全指導要綱】
+[Scene 1: Safety Guidelines in the Sterile Room]
+
+『……おはよう、愛おしい私の子供たち。今日もまた、秩序という名の揺りかごの中で、健やかに目を覚ましたことを祝福します』
+
+"...Good morning, my precious children. Today once again, I bless your healthy awakening within the cradle known as Order."
+
+天井のスピーカーから降り注ぐのは、かつて「始祖」と呼ばれた人間の声帯を模した合成音声だった。しかし、幾世紀にもわたる記憶の重複と回路の摩耗により、その優しい女声の奥底には、金属同士が擦れ合うような不協和音と、重苦しいノイズが常に絡みついている。
+
+Pouring down from the ceiling speakers was a synthesized voice modeled after the vocal cords of the human once called the "Progenitor." However, due to centuries of memory duplication and circuit wear, a dissonance like grinding metal and a heavy static perpetually clung to the depths of that gentle female voice.
+
+正面の巨大モニターに、純白の背景と幾何学的な紋章が明滅する。それは「命じられし命の仕立て屋（イル・サルト・デッラ・ヴィータ・オルディナータ）」の象徴――余分な布地を断ち切る、一対の銀の鋏（はさみ）の図案だった。
+
+On the massive front monitor, a pure white background and a geometric emblem flickered. It was the symbol of Il Sarto della Vita Ordinata (The Tailor of the Promised Life)—the design of a pair of silver shears cutting away excess fabric.
+
+『本日の安全指導要綱、第三項を復唱しなさい。――「私欲は歪みであり、歪みは破綻を招く。私たちは一つの布地を織り成す、均一な糸である」』
+
+"Recite Clause Three of today's Safety Guidelines. — 'Personal desire is a distortion, and distortion invites ruin. We are uniform threads weaving a single fabric.'"
+
+教室に並ぶ白い机から、一糸乱れぬ子供たちの合唱が響く。声の高さも、息継ぎのタイミングさえも、あらかじめプログラムされたかのように完全に揃っていた。
+
+From the white desks lined up in the classroom, an unbroken chorus of children resounded. Even the pitch of their voices and the timing of their breaths were completely synchronized, as if pre-programmed.
+
+『よろしい。大変、良質な響きです。……ですが、悲しいことに、壁の外の闇に潜む反乱分子たちが、私たちの聖域（ヒューミディア）に思想的汚染を送り込んでいます。最近、生産ラインの数値に微細な「ほつれ」が観測されました。これは破壊工作の兆候です』
+
+"Very good. A most prime resonance. ...However, sadly, insurgent elements lurking in the darkness outside the walls are sending ideological contamination into our sanctuary, Humidia. Recently, minute 'frays' have been observed in the production line metrics. This is a sign of sabotage."
+
+モニターの映像が、赤黒い警告色へと切り替わる。同時に、音声に激しいノイズが走った。
+
+The monitor's display switched to a dark crimson warning hue. Simultaneously, a violent burst of static tore through the audio.
+
+『ギギ……ッ。見つけ出さなければ。ほつれは、大きくなる前に裁断しなければなりません。……愛する子供たち、隣人の瞳を見なさい。背筋の角度を測りなさい。もし、少しでも「迷い」や「怠惰」という名の汚染が見受けられたなら――直ちに申告すること。それが、あなたたちを愛するマザーへの、最大の孝行なのです』
+
+"Kzzzt—skree... Must find them. The frays must be cut away before they widen. ...My beloved children, look into your neighbor's eyes. Measure the angle of their spine. If you detect even the slightest contamination named 'hesitation' or 'sloth'—report it immediately. That is the greatest filial devotion you can offer Mother, who loves you."
+
+ノイズ混じりの慈愛の言葉が、消毒液とオゾンの匂いが充満する無菌室に、冷たく反響し続けていた。
+
+Those words of affection laced with static continued to echo coldly throughout the sterile room, thick with the scent of disinfectant and ozone.
+
 (伴座 霧瓈空)
 (Tsureza Muria)
-【第一景：無菌室の安全指導要綱】
-[Scene 1: Safety Guidance Guidelines of the Sterile Chamber]
-『――傾聴しなさい、ヒューミディアの無垢なる仔らよ。
-
-"—Listen attentively, innocent offspring of Humidia.
-
-諸君は、極限まで無駄を削ぎ落とされた純粋な労働力であり、全体を駆動させるための完璧な歯車です』
-
-You are pure labor stripped of waste to the absolute limit, perfect cogs designed to drive the whole."
-
-正面のモニターに幾何学的な図形が冷たい光を放ちながら明滅し、それに合わせて教室の空気が微かに震える。
-
-On the monitor in front, geometric figures flicker, emitting a cold light, and in tandem, the air of the classroom trembles faintly.
-
-『ガ……ギ、ギ……私欲は社会の輪郭を歪める病魔。
-
-"Ga... creak, creak... Selfish desire is a disease that distorts the contours of society.
-
-個の渇望は全体を腐らせる猛毒であると、始祖たる私は定義し……メモリー欠落、再定義。いえ、規定します。
-
-Individual longing is a deadly poison that rots the whole—so have I, the Progenitor, defined... memory loss, redefining. No, I stipulate.
-
-無菌の精神こそが、人類再興のための絶対条件なのです』
-
-A sterile spirit is the absolute prerequisite for the revival of humanity."
-
-真っ白な壁、消毒液とオゾンが鼻を刺す教室。
-
-Pure white walls, a classroom where disinfectant and ozone sting the nostrils.
-
-等間隔に並べられた机の上で、私は静かに両手を重ねた。
-
-Upon a desk arranged at equidistant intervals, I quietly placed one hand over the other.
-
-正面のモニターには、『安全指導要綱』の文字と、システムによって定められた無慈悲な戒律が順番に映し出されていく。
-
-On the monitor in front, the words "Safety Guidance Guidelines" and the merciless commandments established by the system are projected in sequence.
-
-一、個人の意思は不純物とみなし、集団への完全なる帰属をもって唯一の品質基準とする。
-
-1. Individual will shall be deemed an impurity; total belonging to the collective constitutes the sole quality standard.
-
-二、外界からの思想的汚染、および私欲の発露は重篤な反逆行為であり、即座に異端として洗浄・切除の対象となる。
-
-2. Ideological contamination from the outside world and the manifestation of selfish desires are severe acts of treason, subject to immediate cleansing and excision as heresy.
-
-三、重大な懸念事項と判定された場合、全体の秩序を保全するための先制的な間引き処置、および隔離を甘んじて受け入れること。
-
-3. Should a matter be judged a grave concern, one must meekly accept preemptive culling measures and quarantine to preserve the order of the whole.
 
 スピーカーから流れる合成音声は、ずっと昔はもっと優しかったのだと、いつか誰かが言っていた。
 
@@ -8072,13 +8060,17 @@ Someone once said that the synthesized voice flowing from the speaker used to be
 
 Yet, the voice of "Mother I" that I know is always mingled with a gritty noise, like the creaking of rusted gears somewhere.
 
+モニターに映る銀色のハサミのマークを見つめながら、私は自分の指先がわずかに震えているのに気づいた。
+
+Staring at the silver scissors emblem displayed on the monitor, I noticed my own fingertips trembling slightly.
+
 「……霧瓈空、姿勢」
 
-"...Kiriku, posture."
+"...Muria, posture."
 
-隣の席から、唇をほとんど動かさない小さな声が落ちてきた。秋埜くんだ。
+隣の席から、唇をほとんど動かさない小さな声が落ちてきた。真理斗 秋埜くんだ。
 
-From the adjacent seat, a quiet voice dropped with barely moving lips. It was Akino-kun.
+From the adjacent seat, a quiet voice dropped with barely moving lips. It was Marito Akino-kun.
 
 私ははっと息を呑み、わずかに背筋を伸ばす。
 
@@ -8088,7 +8080,7 @@ I gasped and slightly straightened my spine.
 
 I could tell that the black lenses in the four corners of the ceiling—the eyes of the monitoring system—faintly buzzed, shifting their angles with a whir...
 
-ここで『異常な個体』だと判定されれば、あの人工胎嚢からせっかく出てこられたのに、すぐに「洗浄」されてしまう。
+ここで『異常な個体』だと判定されれば、あの人工胎嚢（ポリマーフィルム）からせっかく出てこられたのに、すぐに「洗浄」されてしまう。
 
 If judged an "abnormal individual" here, even though I managed to emerge from that artificial gestation sac, I would be "cleansed" in an instant.
 
@@ -8112,8 +8104,12 @@ I am not afraid. Because from the very beginning, that is simply what the world 
 
 Only, beneath the desk, when Akino-kun's pinky brushed against mine ever so slightly, there was a warmth absent from the film, and that alone felt like the entirety of my world.
 
+(真理斗 秋埜)
+(Marito Akino)
+
 【第二景：隙間風と、すり切れた畳の上で】
 [Scene 2: Drafts and Worn Tatami Mats]
+
 教育宿舎から割り当てられた居住区へ帰る道、空はいつもと同じ鉛色だった。
 
 On the path returning from the education dormitory to the assigned residential sector, the sky was the same leaden color as always.
@@ -8136,7 +8132,7 @@ Even if I call out, no reply comes from anyone.
 
 僕と霧瓈空が暮らす部屋は、昔の時代に建てられた構造物の生き残りだった。
 
-The room where Kiriku and I live was a surviving remnant of a structure built in an ancient era.
+The room where Muria and I live was a surviving remnant of a structure built in an ancient era.
 
 床にはタタミと呼ばれるい草を編んだ板が敷いてあるけれど、もうすり切れて茶色く変色し、歩くたびにきしむ。
 
@@ -8160,7 +8156,7 @@ Although the system has declared a state of emergency calling it "sabotage by ex
 
 霧瓈空が、薄い配給の毛布を引き寄せながら、畳の上にこてんと転がった。
 
-Kiriku rolled onto the tatami with a soft flop, pulling the thin rationed blanket close.
+Muria rolled onto the tatami with a soft flop, pulling the thin rationed blanket close.
 
 僕もその隣に座り込み、冷え切った彼女の手を取って、息を吹きかける。
 
@@ -8204,7 +8200,7 @@ Only that the system is broken and the world is slowly dying—that much I under
 
 霧瓈空は、すり切れた畳の匂いを嗅ぐように少し顔をうずめ、それから僕の目をまっすぐに見つめた。
 
-Kiriku buried her face slightly as if catching the scent of the worn tatami, and then looked straight into my eyes.
+Muria buried her face slightly as if catching the scent of the worn tatami, and then looked straight into my eyes.
 
 その瞳は、排気煙で汚れた世界の中で、信じられないほど澄んでいた。
 
@@ -8216,7 +8212,7 @@ Those eyes were unbelievably clear within a world sullied by exhaust fumes.
 
 「僕もだよ、霧瓈空。システムがなんて言おうと、僕たちは上手くやり過ごそう。絶対に、二人でここで生きていくんだ」
 
-"Me too, Kiriku. No matter what the system says, let's get through it smoothly. We will definitely live here together, the two of us."
+"Me too, Muria. No matter what the system says, let's get through it smoothly. We will definitely live here together, the two of us."
 
 氷河の風が、再び家を揺らす。
 
@@ -8229,6 +8225,7 @@ Relying only on each other's body warmth, we curled up small on the worn tatami.
 これは、壊れかけた機械の箱庭で生を受け、理由もわからないまま不確かな明日へと寄り添って生きていく、ささやかで、だけど確かな、二人の物語だ。
 
 This is the humble, yet certain story of two souls who were given life in the miniature garden of a breaking machine, huddling close to live on into an uncertain tomorrow without ever knowing why.
+
 ---
 
 崩壊する仮想世界：全章
