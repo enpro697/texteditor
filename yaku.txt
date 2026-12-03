@@ -11709,339 +11709,77 @@ The camera zooms in on Ginji the Appraiser screaming while frantically mashing t
 
 ---
 
-ご提示いただいたコメディタッチの短編小説（中二病全開の高校生と、シュールな湯呑みリポーターのニュース番組）について、一文・一節ごとに改行を挟んだ日英対訳形式にて翻訳いたしました。
+【フィット枠① / メイン3人】限界正社員・フリーランス・独立の闇
+出演: 碩理宵咲 ＆ 日乃竜胆 ＆ 月凪惟緒 ＆ 蒞星怜空
 
----
+夜の静けさが深まる23時、薄暗いリビングのモニターから、アンニュイな響きを持つニュースキャスターの声が淡々と流れ出ている。
+As the deep quiet of night settles in around 11 PM, the nonchalant voice of a news anchor flows evenly from the monitor in the dimly lit living room.
 
-**【夜単独枠 / ニュース番組】経済安全保障と半導体補助金問題**
+(碩理 宵咲) ……こんばんは、碩理宵咲です。今日も情報の波と過剰な業務にすり潰された皆さま、本当にお疲れさまでした。画面のこちら側からは、本日急上昇している検索ワード……『限界正社員』『フリーランサーの孤独』『独立系シニアの絶望』といった、現代社会の労働にまつわる闇の諸相を拾い上げてお届けします。……まあ、冷めきったコーヒーでも飲みながら、他人事として気楽に聞いてください。
+(碩理 宵咲) ……Good evening, I'm Yoisaki Sekiri. To everyone out there who's been ground down to dust by the tidal waves of information and excessive workload today, truly, great work out there. From this side of the screen, we're picking up and delivering today's surging search terms—dark facets of modern labor culture like 'Burnout Full-Timer,' 'The Freelancer's Solitude,' and 'Despair of the Independent Senior.' ……Well, sip on some lukewarm coffee and listen in as if it's someone else's problem.
 
-**[Late-Night Solo Slot / News Program] Economic Security and the Semiconductor Subsidy Issue**
+(碩理 宵咲) 最初のトピックは、深夜までオフィスに留まり続ける『限界正社員』の生態についてです。定時という概念が神話と化した現代において、終わりのないチャット通知と終わりのある自分のHPの削り合いに興じる人々が後を絶ちません。……さて、この底なし沼の現場の熱量を伝えるため、今夜はとある都心のオフィス街にマスコットリポーターを派遣しています。呼んでみましょう。ちゃきりさん、聞こえますか？
+(碩理 宵咲) Our first topic is the ecology of the 'Burnout Full-Timer,' who lingers in the office well into the night. In this modern age where the concept of leaving on time has become a myth, people continue to engage in a mutual attrition sport between endless chat notifications and their steadily depleting HP bars. ……Now, to convey the sheer heat of this bottomless swamp, tonight we've dispatched a mascot reporter to a certain downtown office district. Let's call them up. Chakiri-san, can you hear me?
 
-**出演: 巳直蹴斗**
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。午前2時のビル風が吹き抜ける無人の喫煙所通路に、顔のない、並々と熱い緑茶が満たされた巨大な湯呑みがぽつんと置かれている。縁のクリップ留めされたピンマイクから、タプタプと水音が漏れている）
+[Broadcast Screen (Split Screen)] (The right half of the screen shifts. In an empty smoking area corridor swept by 2 AM building winds, a giant, lidless teacup filled to the brim with hot green tea stands all alone. A faint sloshing sound leaks from the clip-on pin microphone attached to its rim.)
 
-**Cast: Shuto Minao**
+(ちゃきり) （チャプチャプ、ザブン……♪）
+(ちゃきり) (Slosh, slosh, churn……♪)
 
----
+(碩理 宵咲) ……ええ、相変わらず無機質で素晴らしい存在感ですね。表情が一切読み取れないのが、現代の労働者の精神状態と奇妙にシンクロしています。そちらの現在の労働環境はどうですか？
+(碩理 宵咲) ……Ah, as inorganic and magnificent a presence as ever. The complete lack of any readable expression bizarrely synchronizes with the mental state of the modern worker. How is the working environment over there?
 
-**(巳直蹴斗)** ……ふん、またしても国家の形骸化した延命措置か。
+(ちゃきり) （コトコト、チャプン、シュワァ……！）
+(ちゃきり) (Clack, clack, plop, fizz……!)
 
-**(Shuto Minao)** ...Hmph, yet another hollow life-prolonging measure by the state?
+(碩理 宵咲) ――おや、目の前を終電を逃した青白い顔のプログラマーが通りかかりましたね。ちゃきりさん、あまり不審な動きをすると不法侵入で通報されますよ。パーソナルスペースには配慮を――
+(碩理 宵咲) ——Oh, a pale-faced programmer who missed the last train just walked past right in front of you. Chakiri-san, if you make any overly suspicious movements, you're going to get reported for trespassing. Do try to respect personal space—
 
-このテレビから垂れ流される『半導体産業への巨額の国家補助金』という名の甘い毒……
+(現場のプログラマー) うわっ！？ なんだこのデカい湯呑み……って、うわあああ、床にお茶がこぼれてる！ 誰だバカヤロー！！
+(現場のプログラマー) Whoa! What is this giant teacup…… I mean, waaaah, tea is spilling all over the floor! Who the hell did this, you idiot!!
 
-This sweet poison spewing from the television under the name of "massive state subsidies for the semiconductor industry"...
+(ちゃきり) （ビクッ！！ グラグラグラ……！ バシャァァァァン！！ ジュワァァァ……！）
+(ちゃきり) (Startle!! Wobble, wobble, wobble……! Splash―――!! Sizzzzzle……!)
 
-すべては資本の論理に支配された既得権益者どもの茶番劇にすぎん。
+（パニックを起こしたちゃきりが激しく転倒。中に入っていた熱々の緑茶が深夜のオフィス街のタイルとカメラのレンズに盛大にぶちまけられ、もうもうと立ち込める湯気で画面が真っ白にホワイトアウトする）
+(A panicking Chakiri takes a violent tumble. The piping-hot green tea inside is grandly spewed across the tiles of the midnight office district and the camera lens, the screen completely whiteing out in a thick billow of steam.)
 
-it is all nothing more than a farce orchestrated by vested interests enslaved to the logic of capital.
+(碩理 宵咲) ……言わんこっちゃない。リポーターが中身をすべて出し切って使い物にならなくなりましたので、現場との中継はこれより強制終了します。後ほどビルの管理清掃員がモップを持って向かうことでしょう。……気を取り直して、スタジオに戻りましょう。
+(碩理 宵咲) ……That's what you get. Since our reporter has completely emptied out its contents and rendered itself utterly useless, the live broadcast from the field is hereby forcibly terminated. I imagine the building's maintenance crew will be heading over with a mop shortly. ……Let's shake it off and return to the studio.
 
-**(巳直蹴斗)** 自民党政権が推し進める産業政策など、その本質は『アベノミクス』の残骸をいまだに引きずったまま、一部の財閥系企業に富を還流させるための巧妙なシステム的強奪なのだよ。
+(碩理 宵咲) 続いての急上昇ワードは『フリーランサーと独立系の闇』です。組織という巨大な保護膜を自ら剥ぎ取り、荒野へと飛び出したものの、待っていたのは容赦のない孤独と、来月の請求書という名の冷酷な現実でした。組織に飼いならされた犬か、それとも飢えて野垂れ死ぬ狼か。……画面の前の皆さまは、どちらの絶望がお好みでしょうか。
+(碩理 宵咲) Our next trending keyword is 'The Darkness of Freelancers and Independents.' Having shed the massive protective membrane of a corporation of their own accord to leap into the wilderness, what awaited them was unrelenting solitude and a cold, ruthless reality by the name of next month's invoice. Are you a dog domesticated by the corporate machine, or a wolf starving to death in the wild? ……Which flavor of despair do you prefer, everyone on the other side of the screen?
 
-**(Shuto Minao)** The industrial policies pushed by the LDP administration are, at their core, nothing but a cunning, systemic robbery designed to funnel wealth back into a handful of zaibatsu-affiliated corporations while still dragging along the wreckage of "Abenomics."
+【スタジオ（一画面に戻る。テレビの電源が消え、静まり返った部屋）】
+[Studio (Returns to a single screen. The TV turns off, leaving a silent room)]
 
-俺の右腕の封印がうずくぜ……この国の中枢は、すでに腐りきっている。
+(月凪 惟緒) へぇ……テレビの向こう側も、こっちの脳内も、どっちも床がビショビショで散々だねぇ。なんかもう、働くこと自体が地球規模のバグみたいな気配がしてきたよ。ヒノりん、私、もう布団から出ないで光合成だけで生きる特権階級に立候補したいんだけど。
+(月凪 惟緒) Heeh…… Both the other side of the TV and inside our own heads, the floors are soaking wet and total disasters. I'm starting to get the feeling that working itself is some kind of global-scale bug. Hino-rin, I'd like to nominate myself for the privileged class that never leaves bed and just survives purely on photosynthesis.
 
-The seal on my right arm throbs... the core of this nation has already rotted through.
+(日乃竜胆) ふざけたことを抜かすな、イオち。光合成だけで生きていけるのは植物か一部の変異生物だけだ。それに、今のニュースで流れていた『限界正社員』の末路を見ただろう。組織にしがみつこうが、独立して一国一城の主になろうが、稼ぎの源泉を握られていれば人間など工業用プレス機に挟まれた豆腐と同義なのだ。生きることそのものが修羅場ではあるまいか。
+(日乃竜胆) Don't spout nonsense, Io-chi. The only things that can survive on photosynthesis alone are plants or certain mutant organisms. Besides, you saw the end awaiting 'Burnout Full-Timers' on the news just now. Whether you cling to an organization or strike out independently as master of your own domain, once someone else holds the source of your earnings, humans are synonymous with tofu caught in an industrial press. Is life itself not just one continuous battlefield?
 
-深夜の薄暗い自室。
+(月凪 惟緒) うわ、豆腐の例えが生々しすぎてお腹空いてきちゃった。ねえ怜空さん、そんなに世の中が血みどろのサバイバルゲームなら、いっそ全部放り出して宇宙の塵になっちゃうのが一番コスパ良くない？
+(月凪 惟緒) Whoa, the tofu analogy is way too graphic, now I'm getting hungry. Hey, Reiku-san, if the world is such a bloody survival game, wouldn't it be the most cost-effective to just throw it all away and become stardust in space?
 
-A dimly lit bedroom in the dead of night.
+(蒞星 怜空) 宇宙の塵になるのは勝手だがね、イオち。宇宙の塵とて、銀河系の重力圏に囚われているうちはただの無駄な質量移動にすぎないよ。フリーランスの自由というのはね、首のない鶏が庭先を数秒間だけ見事に走り回る、あの残酷で美しいフェーズによく似ている。明日の一文銭を稼ぐために、自らの肉片を切り売りして市場の飢えた野獣どもに投げ与える……実に味わい深いエンターテインメントではないかね。
+(蒞星 怜空) You're welcome to become stardust if you like, Io-chi. But even stardust, so long as it remains trapped within the Milky Way's gravitational sphere, is nothing more than wasted mass displacement. A freelancer's freedom is rather like that cruel and beautiful phase where a headless chicken sprints across a courtyard brilliantly for just a few seconds. To sell off chunks of your own flesh just to earn tomorrow's penny and throw them to the starving beasts of the market…… Truly a deeply savory piece of entertainment, wouldn't you say?
 
-学習机の片隅に置かれた小型テレビの画面では、ニュース番組の特設コーナーが静かに光を放っていた。
+(日乃竜胆) 怜空さん、相変わらず例えの抉り方がエグいのだ。だが、的を射ているからこそ始末が悪い。組織に依存する『限界正社員』は、毎日緩慢に精神をすり潰されて死んでいく茹でガエルだ。かといって、何の武器も持たずに『独立系』の荒野へ飛び出せば、最初の冬の寒さで綺麗に凍死する。どちらを選んでも、待っているのは地獄の沙汰のグラデーションにすぎんということだな。
+(日乃竜胆) Reiku-san, your analogies cut as sharply as ever. But because they hit the mark, it's all the more troublesome. 'Burnout Full-Timers' dependent on organizations are boiling frogs, slowly having their spirits ground to dust every day. That said, if you leap into the wilderness of 'independence' without any weapons, you'll freeze to death quite prettily in the very first winter. Whichever you choose, all that awaits is a gradient of hellish torments, it seems.
 
-On the screen of a small television sitting in the corner of a study desk, a special segment of a news program was quietly emitting light.
+(月凪 惟緒) どっちに行っても地獄ならさ、いっそ選ばないでそのへんの石ころみたいに道端に転がってるのが、一番知的でチルな生き方なんじゃないの？ ほら、誰も私を傷つけられないし、税金も請求してこないし。
+(月凪 惟緒) If it's hell either way you go, wouldn't not choosing at all and just rolling by the roadside like a pebble be the most intellectual and chill way to live? Look, nobody can hurt me, and the tax man won't come sending bills either.
 
-**(碩理宵咲)** ――続いてのトピックです。
+(蒞星 怜空) 石ころにすら、いずれは踏みつけられるという宿命がつきまとうものさね。資本主義の巨大なローラーに轢き潰されて、道路のアスファルトの骨材の一部として永遠に舗装され続ける未来……それもまた一つの美事な独立の形と言えなくもないがね。
+(蒞星 怜空) Even a pebble is accompanied by the fate of eventually being trampled underfoot. The future of being crushed flat by capitalism's giant roller and continuously paved over forever as part of the road's asphalt aggregate…… Well, one could hardly call that anything less than a splendid form of independence.
 
-**(Yoisaki Sekiri)** —Moving on to our next topic.
+(日乃竜胆) ……もういい、不穏な空気をこれ以上蔓延させるな。いくら夜更けだからといって、道端の石ころやアスファルトの骨材にまで話を飛躍させる必要があるのか？ イオちが本気で不登校の石ころになりかねん。いいか、労働の闇がどれほど深くとも、我々は明日を生きるための糧を得ねばならんのだ。……ほら、さっさとお茶を淹れ直すぞ。あのマスコットの残骸の後始末はスタッフに押し付けるとして、我々は我々の現実を処理するまでだ。
+(日乃竜胆) ……Enough already, stop letting this ominous atmosphere spread any further. Late hour or not, is there any need to let your talk leap all the way to roadside pebbles and asphalt aggregate? Io-chi might seriously become a truancy pebble. Listen here, no matter how deep the darkness of labor runs, we must secure the provisions to live through tomorrow. ……Come on, hurry up and brew some more tea. We'll leave cleaning up the mascot's remains to the staff, while we just deal with our own reality.
 
-政府が新たに閣議決定した、先端半導体製造拠点に対する追加の巨額支援策。
-
-The additional massive support package for advanced semiconductor manufacturing bases newly approved by the Cabinet.
-
-経済安全保障の観点から国内供給網の強靭化を急ぐ狙いがありますが、財政規律や特定の巨大企業への利益誘導を懸念する声も根強く上がっています。
-
-While the aim is to urgently strengthen domestic supply chains from the perspective of economic security, persistent voices are also being raised over fiscal discipline and funneling profits to specific corporate giants.
-
-それでは、この政策の現場で何が起きているのか。
-
-Now, what is actually happening on the front lines of this policy?
-
-中継が繋がっています。ちゃきりさん、聞こえますか？
-
-We have a live feed connected. Chakiri-san, can you hear me?
-
----
-
-**【中継画面（二分割ワイプ）】**
-
-**[Live Broadcast Screen (Split-Screen Wipe)]**
-
-（画面の右半分が切り替わる。
-
-*(The right half of the screen switches.*
-
-広大な半導体工場の敷地を模した殺風景なコンクリートの前に、深夜にもかかわらず、顔のない巨大な湯呑みがぽつんと置かれている。
-
-*In front of a bleak expanse of concrete resembling a vast semiconductor factory site, despite the late hour, a massive, faceless teacup sits all alone.*
-
-縁からは物悲しげな湯気が立ち上り、中の緑茶がチャプチャプと微かに揺れている）
-
-*Melancholic steam rises from its rim, and the green tea inside sloshes faintly with a gentle ripple.)*
-
-**(ちゃきり)** 『（チャプチャプ、タプ……♪）』
-
-**(Chakiri)** *"(Slosh-slosh, ripple... ♪)"*
-
-(※訳：はい、こちら最先端の要塞、現場のちゃきりです！ 補助金の匂いを嗅ぎつけてやってきました！)
-
-*(Translation: Yes, this is Chakiri reporting live from the cutting-edge fortress! I sniffed out the scent of subsidies and came right over!)*
-
-**(碩理宵咲)** 「……ええ、非常に無機質なコンクリートと、情緒のないお茶のコントラストが今の日本経済の停滞感を完璧に表していますね。
-
-**(Yoisaki Sekiri)** "...Yes, the contrast between the utterly inorganic concrete and the completely unrefined tea perfectly captures the current stagnation of the Japanese economy.
-
-そちらの警備員の方に、国家の安全保障について聞いてみてください」
-
-Please ask that security guard over there about national security."
-
-**(ちゃきり)** 『（コトコト、ズズズッ……！）』
-
-**(Chakiri)** *"(Clatter-clatter, scrape...!!)"*
-
-(※訳：お任せください！ 経済安全保障の最前線に突撃ですっ！)
-
-*(Translation: Leave it to me! Charging straight into the front lines of economic security!)*
-
-（湯呑みが底面を引きずりながら、工場のゲート脇に突っ立っている警備員の足元へ猛烈なスピードで突進していく）
-
-*(Dragging its base along the ground, the teacup hurtles at breakneck speed toward the feet of the security guard standing stiffly beside the factory gate.)*
-
-**(現場の警備員)** 「うわっ！？ なんじゃこりゃ、急に巨大な湯呑みが……不審者か！？」
-
-**(On-Site Security Guard)** "Whoa?! What the heck is this, a giant teacup out of nowhere... Is this a suspicious intruder?!"
-
-**(ちゃきり)** 『（ビクッ！！ グラグラグラ……！）』
-
-**(Chakiri)** *"(Flinch!! Wobble-wobble-wobble...!)"*
-
-(※訳：ひぇっ！ 不審者じゃありません、国策の取材ですーっ！！)
-
-*(Translation: Eek! I'm not a suspicious intruder, I'm covering national policy!!)*
-
-**(碩理宵咲)** 「――あ、ちゃきりさん。
-
-**(Yoisaki Sekiri)** "—Ah, Chakiri-san.
-
-経済安保の前に、その警備員のパーソナルスペースの安全保障を脅かしていますよ。
-
-Before worrying about economic security, you're threatening that security guard's personal space security.
-
-距離を詰めるのはそこまでにして——」
-
-Stop closing the distance right there—"
-
-**(ちゃきり)** 『（ドバシャァァァァァン！！ ジュワァァァ……！）』
-
-**(Chakiri)** *"(SPLOOOOSH!! SIZZLEEEEE...!)"*
-
-(※訳：あわわわわ、すいません予算オーバーですぅーっ！！)
-
-*(Translation: Wah-wah-wah, I'm so sorry, I went over budget!!)*
-
-（パニックを起こしたちゃきりが派手に転倒。
-
-*(Panicking, Chakiri topples over spectacularly.*
-
-数リットルの熱々緑茶がアスファルトの検問所へと盛大にぶちまけられ、警備員室のインターホンがショートして激しい火花と白煙が上がる）
-
-*Several liters of piping-hot green tea splash wildly across the asphalt checkpoint, short-circuiting the guardhouse intercom and sending up violent sparks and white smoke.)*
-
----
-
-**【スタジオ（一画面に戻る）】**
-
-**[Studio (Returning to Full Screen)]**
-
-（中継画面がショートした火花と白煙でブラックアウトし、スタジオの宵咲のワンショットに戻る。
-
-*(The live feed blacks out amid the short-circuiting sparks and white smoke, cutting back to a solo shot of Yoisaki in the studio.*
-
-宵咲は冷ややかな目でカメラを見つめる）
-
-*Yoisaki stares into the camera with icy eyes.)*
-
-**(碩理宵咲)** 「……見事な財政破綻ならぬ、茶政破綻ですね。
-
-**(Yoisaki Sekiri)** "...A magnificent collapse—not of fiscal policy, but of tea policy.
-
-現場のセキュリティシステムは完全にダウンしたようです。
-
-It appears the on-site security system has completely gone down.
-
-後ほど、我が社のコンプライアンス部門から多額の始末書が提出されることでしょう。
-
-Later on, a hefty written apology will likely be submitted by our company's compliance department.
-
-……それでは、次のニュースに参ります」
-
-...Now then, let us move on to the next news item."
-
----
-
-**(巳直蹴斗)** 「……おいおいおいおい！ 見たか今の惨状を……！！」
-
-**(Shuto Minao)** "...Hey, hey, hey, hey! Did you see that catastrophe just now...?!"
-
-蹴斗はガタリと椅子から立ち上がり、画面の向こうの惨劇に向かって激しく指を突きつけた。
-
-Shuto shot up from his chair with a clatter and jabbed a finger fiercely toward the tragedy beyond the screen.
-
-**(巳直蹴斗)** 「これこそが、資本主義の末路であり、国家による愚民化政策の決定的な証拠だ！
-
-**(Shuto Minao)** "This is the very end-stage of capitalism, and the definitive proof of the state's policy to keep the masses ignorant!
-
-巨額の補助金をインフラにつぎ込みながら、末端の現場では予算もセキュリティも破綻し、挙句の果てに熱々のお茶で国家のインフラ（警備員室）を焼き払う……！
-
-Pouring massive subsidies into infrastructure while budgets and security collapse on the ground level, only to end up burning down national infrastructure (the guardhouse) with piping-hot tea...!
-
-まさに『アベノミクス』が遺した負の遺産、その縮図がこの茶碗の茶漬け……いや、大洪水となって現れたのだ……ッ！」
-
-Truly the negative legacy left behind by 'Abenomics'—its microcosm has manifested as this bowl of chazuke... no, this great deluge...!"
-
-**(巳直蹴斗)** 「恐ろしい……恐ろしい陰謀だ。
-
-**(Shuto Minao)** "Terrifying... a terrifying conspiracy.
-
-この国は、国民をモルモットのように扱い、最後にはすべてをシュレッダーにかけて闇に葬るつもりなのだ……！
-
-This country treats its citizens like guinea pigs, intending to throw everything into a shredder and bury it in darkness in the end...!
-
-俺は、俺はこの腐敗した経済システムに魂を売るわけにはいかない……！」
-
-I... I cannot sell my soul to this corrupted economic system...!"
-
----
-
-コン、コン、と、再び控えめなノックの音が深夜の自室の襖を叩いた。
-
-*Knock, knock*—once again, a modest knocking sound tapped against the sliding paper door of his room late at night.
-
-**(祖母の声)** 「しゅうちゃん、まだ起きてるのかい？
-
-**(Grandmother's Voice)** "Shu-chan, are you still awake?
-
-こんな時間までニュースなんて見て……はい、夜食のミカンだよ。冷えてて美味しいからね」
-
-Watching the news until this hour... Here, a midnight snack of mandarin oranges. They're nice and chilled, so they're delicious."
-
-**(巳直蹴斗)** 「っ……！ ば、ばあちゃん……！」
-
-**(Shuto Minao)** "*Gasp*...! G-Grandma...!"
-
-蹴斗の顔から、先ほどまでの「憂国の革命戦士」の険しい表情と漆黒のオーラが、春の雪解けのようにおそるべきスピードで消え去った。
-
-From Shuto's face, the grim expression and jet-black aura of the "patriotic revolutionary warrior" from moments ago vanished at a terrifying speed, like melting spring snow.
-
-**(巳直蹴斗)** 「い、いや、これはその……闇の経済特区（ドリル）の動向を分析するための、高次な情報収集で……その……」
-
-**(Shuto Minao)** "N-No, this is, uh... high-level intelligence gathering to analyze the movements of the Dark Special Economic Zone (Drill)... um..."
-
-**(祖母の声)** 「そうかいそうかい。難しいニュースばっかり見てると頭がパンクしちゃうよ。
-
-**(Grandmother's Voice)** "Is that so, is that so. If you keep watching nothing but complicated news, your head's going to explode.
-
-はい、皮も剥いてあるからね。お食べ」
-
-Here, I already peeled them for you too. Go ahead and eat."
-
-**(巳直蹴斗)** 「……ありがとう、ばあちゃん。……すげえ、冷たくて甘い」
-
-**(Shuto Minao)** "...Thanks, Grandma. ...Whoa, it's cold and sweet."
-
-蹴斗は素直にミカンの房を受け取り、口に放り込む。
-
-Shuto obediently accepted the mandarin segments and tossed them into his mouth.
-
-ジューシーな果汁が乾いた喉を潤していく。
-
-The juicy citrus moistened his parched throat.
-
-先ほどの国家予算や経済安全保障の議論など、彼の脳内からは綺麗さっぱり消え去っていた。
-
-All the earlier arguments about the national budget and economic security had been wiped clean from his brain.
-
-**(巳直蹴斗)** （そうだ……ばあちゃんがこうして俺を気遣ってくれる。
-
-**(Shuto Minao)** *(That's right... Grandma looks out for me like this.*
-
-このミカンこそが、荒廃した現代社会において唯一無二の、純度100%の聖なる補給物資……俺の精神の安定を保つための最終防壁……！）
-
-*These mandarin oranges are the one and only, 100% pure sacred supply rations in this desolate modern society... the final defensive barrier preserving my mental stability...!)*
-
-**(祖母の声)** 「ほんと、最近の世の中は物価ばかり高くなって、年金は減るし、若い人たちも大変だよねえ。
-
-**(Grandmother's Voice)** "Honestly, lately prices just keep going up while pensions shrink—it's really tough for young folks too, isn't it?
-
-政治家の人たちは自分たちのことばかりで、本当に嫌になっちゃうねえ」
-
-Politicians only ever think about themselves; it really makes you sick of it all."
-
-**(巳直蹴斗)** 「……！ ばあちゃん……そうだよな……！」
-
-**(Shuto Minao)** "...! Grandma... you're right...!"
-
-蹴斗の瞳に、再び強烈な黒炎が宿った。
-
-Once again, intense black flames ignited in Shuto's eyes.
-
-**(巳直蹴斗)** 「ばあちゃんを苦しめるこの理不尽な世界……この腐りきった権力の構造を、俺がいつの日か、この右腕の力で完全になぎ払ってみせる……！
-
-**(Shuto Minao)** "This unreasonable world that makes Grandma suffer... this rotted structure of power—one day, I swear I'll sweep it all away completely with the power of this right arm...!
-
-だから、安心して寝てくれよ、ばあちゃん！」
-
-So go to sleep without worrying, Grandma!"
-
-**(祖母の声)** 「はいはい、頼もしいねえ。じゃあ、風邪ひかないように早く寝るんだよ。おやすみ、しゅうちゃん」
-
-**(Grandmother's Voice)** "Yes, yes, how reliable. Well then, get to bed soon so you don't catch a cold. Goodnight, Shu-chan."
-
-パタパタと足音が遠ざかり、再び静寂が部屋を支配した。
-
-*Pitter-patter*—her footsteps faded into the distance, and silence reclaimed the room once more.
-
-**(巳直蹴斗)** 「……さて」
-
-**(Shuto Minao)** "...Now then."
-
-蹴斗は残されたミカンの皮を見つめ、深いため息をついた。
-
-Shuto stared down at the leftover mandarin peels and let out a deep sigh.
-
-**(巳直蹴斗)** 「国家の経済政策に文句をつけてる場合じゃなかった……
-
-**(Shuto Minao)** "I don't have time to be complaining about national economic policy...
-
-明日の現代社会と経済のレポート、一文字も書いてねえじゃねえか……
-
-I haven't written a single word of tomorrow's Contemporary Society and Economy report...
-
-なんで俺はこんな無意味なタスクを課せられているんだ……
-
-Why am I being saddled with such a meaningless task...
-
-クソッ……安倍政治も許さないが、この課題を出した社会科の教師も絶対に許さねえからな……ッ！」
-
-Damn it... I won't forgive Abe's politics, and I'll never forgive the social studies teacher who assigned this homework either...!"
-
-深夜3時。
-
-3:00 AM.
-
-巳直蹴斗は、「しかしながら、グローバリゼーションの進展に伴い、我が国における経済の持続可能性は……」と、スマホの予測変換をフル活用しながら必死にレポートの文字数を稼ぎ続けるのだった。
-
-Shuto Minao kept desperately padding out the word count of his report—typing things like, "However, with the advancement of globalization, the sustainability of our nation's economy..."—while making full use of his smartphone's predictive text.
+(月凪 惟緒) はーい……。じゃあ、お茶はヒノりんが淹れてくれる特製の濃いめで頼むね。私は永久凍土の底で、次の春が来るまで永遠にフリーズしておくことにするよ……。
+(月凪 惟緒) Riiight…… Well then, for the tea, I'm counting on that extra-strong special brew from Hino-rin. As for me, I've decided to stay perpetually frozen at the bottom of the permafrost until spring comes around……
 
 ___
 
