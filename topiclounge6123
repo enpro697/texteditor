@@ -1,0 +1,891 @@
+=== [「デジタル賽銭」と無形資...] ===
+
+【昼・ニュース＆トーク枠】「デジタル賽銭」と無形資産の課税動向
+出演: 天照院るるか ＆ 碩理明羽・ちゃきり
+
+(天照院るるか) ……あ、マイク入ったか？ うむ、汝ら、息災であるか？ 妾こそは八百万の神がひとり、にして当神社の現役巫女系・概念受肉Vtuber、天照院るるかじゃ！ よろしゅうな、子羊どもよ！ 本日も神社の経営基盤を強固にするための極秘作戦……もとい、有益な電脳雑談枠をお届けするぞ。
+(天照院るるか) ……Ah, is the mic on? Right then, are you little lambs doing well? I am none other than one of the eight million deities, the resident shrine- maiden-type concept-incarnate VTuber, Amaterasu-in Ruruka! A pleasure to make your acquaintance, my precious flock! Today, too, I bring you a top-secret operation to solidify our shrine's financial foundation… or rather, a thoroughly beneficial cyber chat stream.
+
+(天照院るるか) で、じゃ。今日も今日とて境内（パソコンの前）で世間の風向きを調べておったところじゃが……なんじゃ、目の前のモニターに映るお昼のニュース番組が妙に不穏な見出しを出しおったぞ。『デジタル献金と宗教法人への課税逃れ、国税庁が監視強化へ』……って、おいおいおい！ どこの愚か者が妾のビジネスモデルを先取りしてスキャンダルにされておるのじゃ！
+(天照院るるか) And so! Today as always, while researching public sentiment from the shrine grounds (in front of my PC)…… What's this? The midday news program on the monitor right in front of me has put up a strangely ominous headline: "Digital Offerings and Tax Evasion for Religious Corporations: National Tax Agency to Step Up Surveillance." ……Wait, wait, wait, wait! Which absolute fool went and preempted my business model and turned it into a scandal?!
+
+(天照院るるか) どれどれ、ちょっと画面のニュースを見てみるか。……むっ、バーチャルスタジオのキャスターがおるな。あの陽だまりのように穏やかそうな姉ちゃん、確か……。
+(天照院るるか) Let's see, let's take a look at the news on screen. ……Hmm, there's a caster in the virtual studio. That gentle, sun-kissed big sis, if I recall……
+
+【バーチャルスタジオのテレビ画面】（柔らかな木漏れ日の差し込むスタジオ。キャスターの碩理明羽が優しく微笑んでいる）
+[Virtual Studio TV Screen] (A studio bathed in soft sunlight. The caster, Akiba Sekiri, smiles gently.)
+
+(碩理 明羽) 「こんにちは、碩理明羽です。お昼のひととき、いかがお過ごしでしょうか。さて、本日午後から急上昇している気になるトレンドワードは『デジタル賽銭とコミュニティ通貨の法的境界線』です。昨今、クラウドファンディングや暗号資産、独自のデジタルアイテムを用いた寄付文化が広がる一方で、その透明性や規制をめぐる議論が活発になっています。それでは、現場の最新動向を伝えるため、中継を繋いでみましょう。ちゃきりさーん、そちらの経済特区（？）の様子はどうですか？」
+(碩理 明羽) "Hello, I'm Akiba Sekiri. How are you spending your midday break? Now, today's trending keyword that has shot up since this afternoon is 'The Legal Boundary Between Digital Offerings and Community Currencies.' Lately, while donation cultures utilizing crowdfunding, crypto-assets, and unique digital items are spreading, active discussions are unfolding regarding their transparency and regulation. So, let's connect to a live broadcast to bring you the latest developments from the field. Chakiri-san, how are things over in that special economic zone (?)"
+
+【中継画面（二分割ワイプ）】（画面の右半分。都心の金融街の一角、あるいは何故かオフィス街の真ん中に、人間サイズでぴかぴか光る巨大な顔なし湯呑みが鎮座している。縁からはプシューッと威勢よく湯気が吹き出し、中の緑茶がタプタプと不穏に波打っている）
+[Live Broadcast Screen (Split-screen wipe)] (On the right half of the screen: in a corner of the downtown financial district, or rather, right in the middle of a corporate office park, a human-sized, gleaming giant faceless teacup is sitting regally. Steam blows spiritedly from the rim with a *pfffft*, and the green tea inside ripples menacingly, sloshing about.)
+
+(ちゃきり（字幕＆SE）) 『（チャプチャプ、ゴポゴポ……♪）』
+(※訳：こんにちはー！ 現場のちゃきりです！ 周りはスーツ姿のビジネスマンと税務調査官っぽい人だらけで、僕の中のお茶も緊張で沸騰寸前です！)
+(ちゃきり（字幕＆SE）) Chakiri (Subtitles & SE)
+*(Slosh, slosh, gurgle, gurgle…♪)*
+(Note: Hello-! It's Chakiri from the site! The surroundings are packed with businessmen in suits and people who look like tax auditors, so the tea inside me is practically boiling from tension!)
+
+( também（スタジオの明羽）) 「あらら、ちゃきりさん、また随分と硬派な場所へ出向きましたね。湯呑みの中に冷や汗が混じって、少しお出汁が出ちゃっていませんか？ おや、ちょうど目の前でサラリーマンの方と揉めているようですが……？」
+( também（スタジオの明羽）) Akiba (Studio)
+"Oh my, Chakiri-san, you've gone out to quite a hardcore place again. Aren't cold sweats mixing into the teacup, making a bit of dashi broth come out? Oh, it looks like you're already arguing with a salaryman right in front of you, though……?"
+
+(ちゃきり（字幕＆SE）) 『（ビクッ！！ グララララ……！）ドバシャァァァァァン！！ ジュワァァァ……！』
+(※訳：ひゃっ！ 「貴殿のそれは雑所得か寄付金控除か」って詰め寄られたので、思わずパニックになって決算用の熱々緑茶をアスファルトに全ぶちまけましたぁーっ！！)
+(ちゃきり（字幕＆SE）) Chakiri (Subtitles & SE)
+*(Eek!! Rattle-rattle-rattle…!)* *KABURRRRUSHIIII! Ssssss……!*
+(Note: Yikes! Someone cornered me asking, 'Is that miscellaneous income or a donation deduction for you?', so I panicked and dumped piping-hot settlement green tea all over the asphalt—!!)
+
+【スタジオ（一画面に戻る）】（中継映像が大量の湯気と緑茶の泡でホワイトアウトし、スタジオの明羽のワンショットに戻る。明羽は困ったように、しかしどこか包み込むような笑顔を浮かべる）
+[Studio (Returns to single screen)] (The live feed is whitened out by massive amounts of steam and green tea bubbles, returning to a single shot of Akiba in the studio. Akiba wears a troubled yet somehow all-encompassing smile.)
+
+(碩理 明羽) 「……まあまあ、ちゃきりさんったら、資産の流動性を高めようとして文字通りすべてを流しちゃいましたね。現場の皆さま、足元の緑茶で滑って転ばないよう、確定申告ならぬ足元確認をしっかりお願いしますね。それでは、スタジオからは以上です。画面の前の皆さんも、法の隙間を縫うような危ういマネーゲームには十分お気をつけください……」
+(碩理 明羽) "……Well now, Chakiri-san, trying to increase asset liquidity made you literally wash everything away. Everyone at the site, please be careful not to slip and fall on the green tea at your feet—make sure to check your footing rather than your tax returns. Well then, that's all from the studio. Everyone in front of the screen, please be very careful with risky money games that weave through the gaps in the law……"
+
+(天照院るるか) 「……って、おい！！ 最後のコメント、完全にうちの『るるかトークン（RRK）』と『デジタル線香の供養シミュレーション』をピンポイントで狙い撃ちにしとらんかあのキャスター！！ 許されよ、妾の神聖なる宗教的経済活動を『危ういマネーゲーム』などと俗世の言葉で片付けるとは不敬な！ ……むっ、コメント欄も『るるか様、国税庁からのお迎えはまだですか？』『ちゃきりを見習って中身を出し切る準備しとけ』って、お前らなにしておる！」
+(天照院るるか) "……Wait, seriously!! That last comment was totally pinpointing my 'Ruruka Token (RRK)' and 'Digital Incense Memorial Simulation,' wasn't it, you caster-lady?! How dare you! Dismissing my sacred religious economic activities as some 'risky money game' in worldly parlance is terribly disrespectful! ……Hmm, and the comment section is like, 'Ruruka-sama, has the National Tax Agency come to pick you up yet?' 'Take a page out of Chakiri's book and get ready to spill your contents!' What are you guys doing?!"
+
+(天照院るるか) 「ふ、ふん！ 世間の目がいかに厳しかろうとも、信者たちの来世の利回りを守るのが神の役目じゃ！ 法の隙間がダメなら、もっとこう……時空の歪みとか異世界条約とか、別の概念を持ち込めばいいだけの話じゃわい！ ほれ、子羊ども、茶を濁しておる暇があったら今すぐ画面下の『徳積みリンク』を連打するのじゃ！ いま振り込めば、来世の無税パラダイスへの特等席をくれてやるぞーーっ！！」
+(天照院るるか) "H-Hmph! No matter how harsh public scrutiny might be, protecting my believers' afterlife investment yield is a deity's duty! If the gaps in the law won't cut it, we can just bring in something else…… like spatial distortions or otherworldly treaties, simple as that! Come on, you little lambs, if you have time to muddle the waters, start spamming that 'Virtue Accumulation Link' at the bottom of the screen right now! Wire your funds now, and I'll hand you a front-row seat to the tax-free paradise of the next lifeーーっ!!"
+
+====================
+
+=== [「働き方改革」の欺瞞と実...] ===
+
+【ニュース＆チェーンソーハムスター枠】「働き方改革」の欺瞞と実態
+出演: チェーンソーハムスター＆哀れなサラリーマン
+
+冬の冷たい夜風が吹き抜ける薄暗いアパートの一室。ちゃぶ台の上に置かれた古い液晶テレビからは、夕方のニュース番組の音声が淡々と流れていた。
+
+(碩理 宵咲) ……こんばんは、碩理 宵咲です。師走の冷え込みが厳しくなる中、本日の検索トレンド上位に浮上しているのは『効率化と自己責任論の狭間で』という興味深いキーワードです。業務効率化や残業削減が叫ばれる一方で、個人の負担が形を変えて重くなっている現状について、経済アナリストに話を伺っています。それでは、中継を繋いでみましょう。ちゃきりさん、聞こえますか？
+
+【中継画面】（画面の右半分に切り替わる。オフィス街の一角に佇む、湯気をもうもうと上げる巨大な湯呑み。ちゃきりがガタガタと震えながら、青く冷え切ったOL風の会社員に突撃マイクを向けようとしている）
+
+(ちゃきり) 『（チャプチャプ、ブルブル……っ！）……ひぇっ、残業ゼロの掛け声の裏で、持ち帰り仕事が山積みですぅ！ お茶が冷めちゃう緊迫の現場からお伝えしていま——』
+
+(ちゃきり) 『（ビクッ！！ ズサァァァン！！）』
+
+（突如通りかかった無慈悲な管理職風の男に蹴飛ばされ、ちゃきりの中身の熱い緑茶がアスファルトへ盛大にぶちまけられる。現場は大混乱の湯気に包まれる）
+
+(碩理 宵咲) ……おや、ちゃきりさんが社会の冷たさに耐えかねて蒸発してしまったようですね。現場の混乱はさておき、構造的な欠陥を他人事として片付ける姿勢には、一考の余地がありそうです。画面の前の皆さんは、この理不尽な構造をどう変えていくつもりでしょうか。それでは、次のニュースへ——
+
+（テレビ画面がパッと切り替わり、部屋の主であるサラリーマンは、血走った目で画面を凝視していた）
+
+(哀れなサラリーマン) そうだ……！ まさにその通りだ！ 残業を減らしたところで、仕事量が減らなきゃ家で深夜までパソコンを開くハメになるんだよ！ 上司は『効率を上げろ』の一点張りだし、俺の心はもう限界なんだ……！
+
+（男が絶望に打ち震えながらソファに崩れ落ちると、その足元から重低音のエンジン音が響く。ヴゥン、ヴゥン……と危険な振動を伴いながら、小さな毛玉がチェーンソーを引きずり出して歩み出てくる）
+
+(チェーンソーハムスター) おい、いつまでテレビに向かって泣き言を垂れているんだ。社会構造がどうとか、トレンドのニュースがどうとか、そんなものは外野の気休めに過ぎない。
+
+(哀れなサラリーマン) は、ハムスターくん……！ また俺を救いに来てくれたのか！？ この理不尽な世の中を、そのチェーンソーで切り刻んでくれ……！
+
+(チェーンソーハムスター) バカを言うな。私が切り刻むのはお前のその甘ったれた依存心だけだ。お前がテレビのニュースに同調し、『誰かが何とかしてくれる』『国や会社が変わってくれれば』と祈っているうちは、明日も明後日も、お前は一生その汚い床を這いずり回るサンドバッグのままだ。
+
+(哀れなサラリーマン) うっ……！ そ、それは……。
+
+(チェーンソーハムスター) 他人の暴力や、画面の中のコメンテーターの言葉で得た一時的なカタルシスに浸るな。自分の口で『ふざふざけるな』と言えない臆病さを直視しろ。お前自身の足で立ち上がらない限り、どんな優れた働き方改革も、お前を救うことは絶対にない。
+
+（ハムスターは冷ややかな視線を男に向けたまま、プイッと背中を向け、回し車へ戻ってカチリとチェーンソーのエンジンを切った。部屋には冷たい夜気と、テレビから流れるアナウンサーの乾いた声だけが残されていた）
+
+====================
+
+=== [「AI自律型自動査読シス...] ===
+
+【ポスドク魔法研究員枠 / ニュース視聴】「AI自律型自動査読システム」の導入
+出演: モルダ＆シールケ
+
+魔道大学院（アカデミア）の片隅。青白く薄汚れた蛍光灯の下で、山積みの羊皮紙と空の魔力ポーションの瓶に囲まれた研究室。
+A corner of the Magitech Academy. Under a pale, dingy fluorescent light, the lab is piled high with parchment scrolls and empty mana potion bottles.
+
+モルダはだらしなく椅子に足を投げ出し、煙管の代わりに魔導回路の焦げたキセルをくわえながら、机の上に置かれた魔導ディスプレイを気だるげに眺めている。
+Molda slumps lazily in his chair, legs stretched out, chewing on a burnt magic circuit pipe instead of tobacco, while lazily glaring at the magitech display on his desk.
+
+(モルダ) 「……おいおい、マジかよ。ついに学術界もここまで落ちぶれたか。『AI自律型自動査読システム・全知の番人（ケルベロス改）』だってさ。人間の査読者の理不尽なイチャモンから解放されるかと思いきや、今度は冷酷無比な魔導アルゴリズムに首根っこ掴まれるってわけだ」
+(モルダ) "......Oh come on, you've got to be kidding me. Has academia really sunk this low? 'AI Autonomous Auto-Peer Review System: Cerberus Kai,' huh? I thought we'd finally be free of human reviewers' petty, irrational nitpicking, but instead, we get our necks squeezed by a cold, merciless magical algorithm."
+
+その隣で、ボサボサの髪を掻きむしりながら血走った目でディスプレイにかじりついているのは、後輩のシールケだ。
+Right beside him, frantically clawing at his messy hair with bloodshot eyes glued to the display, is his junior researcher, Schierke.
+
+(シールケ) 「た、大変ですモルダさん……！ このAI査読システム、人間の査読者と違って『感情的バイアス』や『お世辞』が一切通用しません！ 過去300年分の魔導論文のビッグデータから、わずか0.3秒で私の実験データの有意差不足やコンパイルエラーを完璧に弾き出す仕様になっています……！ これではもう、勢いと気合で書いたポエム的な考察は一発でリジェクト（却下）です……っ！」
+(シールケ) "T-This is bad, Molda-san...! Unlike human reviewers, this AI review system doesn't fall for emotional bias or flattery one bit! Using big data from the last 300 years of magitech papers, it's programmed to flawlessly flag my lack of statistical significance and compile errors in a mere 0.3 seconds...!! If this keeps up, any poetic speculation I wrote fueled purely by hype and sheer willpower is getting instantly rejected...っ!"
+
+そんな二人の背後で、テレビ画面からニュースキャスターの落ち着いた声が夕方の研究室に響き渡る。
+Behind the two of them, the calm voice of a news anchor echoes from the TV screen into the evening lab.
+
+【バーチャルスタジオ（画面内）】（薄暮の落ち着いた照明の中、アンニュイな表情を浮かべたキャスター・碩理 宵咲がカメラを見据えている）
+[Virtual Studio (On Screen)] (Amidst subdued twilight lighting, newscaster Sekiri Yoisaki gazes intently into the camera with a nonchalant expression.)
+
+(碩理 宵咲) 「……こんばんは、碩理 宵咲です。今日も一日、情報の波とエビデンスのプレッシャーに揉まれた皆さま、お疲れさまでした。画面のこちら側からは、本日急上昇している検索ワードと、世間の知的好奇心を刺激するトピックをお届けします。……さて、最初のトピックは『AI自律型自動査読システムの導入と、研究者の生存戦略について』です。効率や生産性が極限まで求められる現代、人間の情熱はどこに向かうのでしょうか。……では、現場の熱量と混乱を伝えるため、とある夜間の魔導実験プラントにリポーターを派遣しています。ちゃきりさん、聞こえますか？」
+(碩理 宵咲) "......Good evening, I'm Yoisaki Sekiri. To everyone out there buffeted today by waves of information and the pressure of evidence, thank you for your hard work. From this side of the screen, we bring you today's surging search terms and topics to stimulate society's intellectual curiosity....... Now, our first topic is: 'The introduction of AI autonomous peer review systems and the survival strategy for researchers.' In a modern world that demands ultimate efficiency and productivity, where do human passions go?...... And now, to convey the passion and chaos on the ground, we've dispatched a reporter to a nocturnal magitech experimental plant. Chakiri-san, can you hear me?"
+
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。薄暗いサーバールームの床に、顔のない、中身がタプタプと波打つ巨大な湯呑みがポツンと置かれている。ピンマイクが縁に留められている）
+[Broadcast Screen (Split-Screen Wipe)] (The right half of the screen changes. On the floor of a dimly lit server room sits a faceless, giant Japanese teacup filled with swirling, sloshing liquid. A clip-on microphone is attached to its rim.)
+
+(ちゃきり（字幕＆SE）) 『（チャプチャプ、コトコト……♪）』 (※訳：はい、こちら現場のちゃきりです！ AIのサーバー室は熱気で僕のお茶も沸騰寸前ですっ！)
+(ちゃきり（字幕＆SE）) "*(Slosh, slosh, bubble, bubble...♪)*" *(Note: Yes, Chakiri here live from the scene! The AI server room is so hot my tea is on the verge of boiling!)*
+
+(宵咲) 「……ええ、非常に良い沸騰っぷりですね。サーバーの冷却水代わりに使えそうです。そちらのAI査読端末の稼働状況はどうですか？」
+(宵咲) "......My, what a splendid boil. It looks like it could double as server coolant. How are things looking with the AI review terminal over there?"
+
+(ちゃきり（字幕＆SE）) 『（ガタガタガタッ！！ シュポーーッ！！）』 (※訳：あ、ちょうど今、世界中から送られてきた膨大な論文データを一斉に審査し始めたみたいです！ すごい勢いでエラーランプが点滅していますっ！)
+(ちゃきり（字幕＆SE）) "*(Rattle-rattle-rattle!! WHOOSH—!!)*" *(Note: Ah, it looks like it just started simultaneously reviewing a massive flood of paper data sent from all over the world! The error lights are flashing like crazy!)*
+
+（等身大の巨大湯呑みが、パニックを起こしたようにサーバールームの床をピョンピョンと跳ね回り、暴走するAI端末へ突撃していく）
+(The life-sized giant teacup bounces frantically around the server room floor as if having a panic attack, charging straight toward the rampaging AI terminal.)
+
+(宵咲) 「あ、ちゃきりさん、あまりサーバーの主電源に近づきすぎると、漏電で中身の緑茶がただの苦いお湯になってしまいますよ。パーソナルスペースには配慮を——」
+(宵咲) "Ah, Chakiri-san, if you get too close to the server's main power supply, an electrical short is going to turn that green tea inside you into plain bitter hot water. Please respect its personal space—"
+
+(ちゃきり（字幕＆SE）) 『（ビクッ！！ グラグラグラバシャァァァァァン！！）』
+(ちゃきり（字幕＆SE）) "*(Eek!! Glub-glub-glub-SPLAAASSHH—!!)*"
+
+（バランスを崩したちゃきりが転倒し、数十リットルの熱々のお茶がAIサーバーのメイン基盤とカメラのレンズに直撃。バチバチと派手な火花が散り、白煙と湯気で中継画面が完全にブラックアウトする）
+(Losing his balance, Chakiri wipes out, sending dozens of liters of piping-hot tea crashing directly into the AI server's main motherboard and camera lens. Sparks fly wildly, and the broadcast screen blacks out completely amidst white smoke and steam.)
+
+【スタジオ（一画面に戻る）】（中継映像が途切れ、スタジオの宵咲のワンショットに戻る。宵咲はわずかに目を細め、静かにため息をつく）
+[Studio (Returns to Single Screen)] (The broadcast feed cuts out, returning to a solo shot of Yoisaki in the studio. Yoisaki narrows her eyes slightly and lets out a quiet sigh.)
+
+(宵咲) 「……お見苦しい点をお見せしました。リポーターがシステム全体をショートさせてしまったようですので、現場との中継は一度強制終了します。後ほど、システム管理者が冷却用の緑茶の回収に向かいます。……機械に熱いお茶をぶっかけても、査読の判定が甘くなるわけではありませんからね。皆さんは冷静に、論理的なリトライを心がけましょう——」
+(宵咲) "......Pardon that unsightly display. It appears our reporter managed to short out the entire system, so we will be forcibly terminating our live feed from the site. The system administrator will be heading over shortly to mop up the cooling green tea....... Dousing machinery in hot tea isn't going to make review verdicts any more lenient, after all. Let's all remain calm and strive for logical retries—"
+
+【研究室に戻る】
+[Return to Lab]
+
+(モルダ) 「……プッ、あっはははははっ！ 最高じゃねえか、あの湯呑み野郎！ 一瞬でAIのサーバーを灰燼に帰しちまったよ！ よし、これで今月の進捗報告会は強制中止だな！」
+(モルダ) "......Pfft, ahahahahahaha! That is priceless, what an absolute legend of a teacup! It turned the AI server into ashes in a single second! Alright, that means this month's progress report meeting is officially canceled!"
+
+(シールケ) 「笑い事ではありませんモルダさんっ！ AIがダウンしたということは、私の未提出の査読リポートの提出期限がどうなるんですか！？ あああ、私のインパクト・ファクターが、信頼スコアが崩れ去っていく……っ！」
+(シールケ) "This is no laughing matter, Molda-san! If the AI went down, what's going to happen to the deadline for my unsubmitted review report?! Aaah, my impact factor, my credibility score—they're collapsing into ruin...っ!"
+
+(モルダ) 「落ち着きなって、頭でっかち。いくら最新鋭のAIだろうが、熱々のお茶をぶっかけられたらフリーズするってことが証明されたろ？ つまり、世の中のどんなに厳格なシステムや理不尽な論文の掟だって、泥臭い物理的なハプニングの前には無力ってこさ」
+(モルダ) "Calm down, egghead. Didn't it just prove that no matter how cutting-edge the AI is, it'll freeze if you dump boiling tea all over it? Meaning, no matter how strict the world's systems or irrational paper rules are, they're utterly helpless against gritty, physical mishaps."
+
+(シールケ) 「物理的なハプニングって……それじゃ根本的な解決になっていません！ 私たちは結局、また一からデータを集め直して……」
+(シールケ) "Physical mishaps...? That isn't a fundamental solution at all! In the end, we'll just have to collect all the data from scratch again—"
+
+(モルダ) 「データがなんだ、査読がなんだ。AIに褒められるために魔法を研究してるわけじゃないだろ？ 画面の向こうのキャスターみたいに、たまには熱いお茶でも被ったつもりで、ぜんぶ白紙に戻して笑い飛ばしてやればいいのさ。さあ、夜食のカップ麺のお湯でも沸かすぞ、新入り」
+(モルダ) "Who cares about data, who cares about peer reviews? We aren't researching magic just to get praised by an AI, right? Like that anchor on the screen, just pretend you got drenched in hot tea for once, scrap the whole thing, and laugh it off. Come on, newbie, let's go boil some water for midnight cup noodles."
+
+(シールケ) 「もう……モルダさんはいつもそうやって現実逃避を……。でも、確かにあの湯呑みを見ていると、少しだけ肩の力が抜けるような気も……ふふっ、仕方ありませんね」
+(シールケ) "Honestly... Molda-san is always running away from reality like this... But, looking at that teacup really does take the edge off a little... Hehe, I suppose I can't help you."
+
+====================
+
+=== [「デジタルデトックス・壺...] ===
+
+【限界パズドラすこ枠 / キャスター中継＆黒池零】「デジタルデトックス・壺型デバイス」
+出演: 黒池零 ＆ 碩理宵咲
+
+築年数不詳の四畳半ハイツ。窓の外では冬の冷たい夜風が吹きすさび、室内の光源はスマホの青白い液晶画面と、床の染みを照らす剥き出しの蛍光灯だけだった。
+
+(黒池 零) 「……おいおい、こんな夜の7時に何のニュースだよ。パズドラのスタミナが溢れそうだってのに……」
+
+零がうんざりしたように呟きながら布団の上で画面をスワイプすると、部屋の隅に置かれた小型のブラウン管テレビ（地デジチューナーなし、ビデオ入力端子だけが生きている怪しい中古品）が、なぜか勝手に砂嵐を越えて起動した。
+
+(碩理 宵咲) 「……あ、もう繋がってますね。こんばんは、碩理 宵咲です。今日も一日、情報の波に揉まれた皆さま、お疲れさまでした。画面のこちら側からは、本日急上昇している検索ワードと、世間がちょっと気になっているトピックをいくつか拾い上げてお届けします。……まあ、お茶でも飲みながら、肩の力を抜いて聞いてください」
+
+(黒池 零) 「なんだこいつ……バーチャルキャスターか？ しかも夜の7時に『お茶でも飲みながら』って、こっちは毎日がメンタルサバイバルなんだよ……」
+
+(碩理 宵咲) 「最初のトピックです。最近、SNSや検索トレンドで『デジタルデトックスのための壺型端末』や『物理的にお茶を濁すライフハック』といったワードがじわじわと伸びています。スマホの通知に追われ、四六時中画面を見つめる現代人へ向けて、あえて一切の液晶を排除し、中に並々と注がれた熱い緑茶をすするだけでSNSの接続が強制遮断されるという奇妙なデバイスが話題を呼んでいます。……さて、現場の熱量を伝えるため、今夜はとある最新のデジタルデトックス体験スポットにリポーターを派遣しています。呼んでみましょう。ちゃきりさん、聞こえますか？」
+
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。薄暗いハイテク企業のショールームの一角に、顔のない、人間サイズのでかい湯呑み（中に並々と緑茶が入っている）がちょこんと置かれている。ピンマイクだけが湯呑みの縁にクリップで留められている）
+
+(ちゃきり) （チャプチャプ……♪）
+
+（※字幕：はい、こちら現場のちゃきりです！ 湯気もバッチリ立って、デジタルな邪念を完全に浄化中ですっ！）
+
+(碩理 宵咲) 「……ええ、今日も非常に良いお点前ですね。表情が一切読み取れないのが逆にプロフェッショナルを感じさせます。そちらの現在の様子はどうですか？」
+
+(ちゃきり) （コトコト、チャプン！）
+
+（※字幕：深夜にもかかわらず、スマホを手放したくない現代人のビジネスパーソンが列を作っています！ 早速、並んでいる方に突撃インタビューを敢行します！）
+
+（湯呑みが小刻みに跳ねながら、デトックス体験中のサラリーマンの足元へズンズンと近づいていく。カメラもそれに合わせて低いアングルで突撃する）
+
+(碩理 宵咲) 「あ、ちゃきりさん、あまり距離を詰めすぎると火傷させますよ。パーソナルスペースには配慮を——」
+
+(現場のサラリーマン) 「うわっ！？ なんだこれ、足元に巨大な湯呑みが動いてるぞ！？」
+
+(ちゃきり) （ビクッ！！ グラグラグラ……！）
+
+（※字幕：ひぇっ！ 驚かせてすみません、取材です、取材ですっ！！ スマホを捨てて緑茶を飲みなさい——！）
+
+(碩理 宵咲) 「——ああ、言わんこっちゃない。落ち着いてください、ちゃきりさん」
+
+(ちゃきり) （バシャァァァン！！ ジュワァァァ……！）
+
+（パニックになったちゃきりが盛大に転倒。中に入っていた熱々の緑茶がアスファルトとカメラのレンズにぶちまけられ、湯気で画面が真っ白になる。現場の「あちっ！」「お茶！？ なんで室内でお茶ぶちまけるんだよ！」という混乱の声が響く）
+
+【スタジオ（一画面に戻る）】（中継映像が砂嵐になり、スタジオの宵咲のワンショットに戻る。宵咲は少しだけ呆れたように目を細め、静かにため息をつく）
+
+(碩理 宵咲) 「……お見苦しい点をお見せしました。リポーターが中身をすべて出し切ってしまったようですので、現場との中継は一度ここで打ち切ります。後ほどスタッフがお茶の補充と謝罪に向かいます。……気を取り直して、次のトピックに参りましょう。続いての急上昇ワードは『過去の黒歴史を燃料にする自己防衛術』です。今回のように、予期せぬアクシデントで周囲が混乱した際、いかに自分の内面にある過去のトラウマを冷静にリカバリーのエネルギーに変換できるかが問われますね——」
+
+(黒池 零) 「……は？ 過去の黒歴史を燃料に……だと……？」
+
+零の手がぴたりと止まる。スマホの画面には、地獄の番犬ケルベロスを前にして残りターン「1」と表示された絶望的なパズドラの盤面が広がっていた。
+
+(極光の麒麟・サクヤ) 「ほらほら、画面の前で猫背になってないで指を動かしなさいよ！ 画面の向こうの変な壺リポーターが盛大にお茶をぶちまけてる場合じゃないでしょ！ 団地の階段の踊り場で、誰も来ないのに一人で『自作のダークファンタジーの呪文』をブツブツ唱えてたあの頃の黒歴史を思い出して！」
+
+(紅蓮華の女傑・エキドナ) 「ふん、たった3ターンの猶予よ。中学時代、自分のことを『黒池』じゃなくて『ダークネス・レイ』って呼ばせようとして、卒業アルバムの文集に『漆黒の翼が疼く、世界を滅ぼす者よ』って書いたアンタなら、この程度のプレッシャー余裕でしょ？」
+
+(聖天地の守神・エンジェル) 「あらあら、指が脂汗で滑ってるわよ？ ほら、テレビの中でお茶被って騒いでるマスコットみたいに全回路ショートしちゃう前に、自分の醜い記憶を綺麗に整理してスキルを溜めなさい！」
+
+(サンタヘラ) 「素敵なお部屋ね、四畳半のハイツ？ まるでサンタが煙突から降りる気も失せるような狭い空間じゃない。テレビ画面のお茶まみれの中継より、アンタの人生のほうがよっぽど香ばしい泡を吹いてるわよ？」
+
+(綿津見の歌姫・セイレーン) 「そうよ、安心して。私があなたの流した冷や汗を回復ドロップに変えてあげるから、思う存分過去の痛みをコンボに変換しなさい……さあ、四源の舞の時間よ！」
+
+(黒池 零) 「うるせええええ！！ 俺のダークネスな歴史を勝手にニュースのネタにするなっ！！ だが……ここで指を止めたら、俺はあのテレビの茶浸しマスコットと一緒に一生この床の染みと同化ちちまうんだよ……っ！！」
+
+零の目が血走る。親指の皮膚が摩擦で熱を帯びる。
+
+(黒池 零) 「『中二病の卒業文集に漆黒の翼と書いた記憶』――消滅っ！！ 『母親の宗教の壺を勝手にメルカリに出そうとして失敗した記憶』――消滅っ！！ 『コンビニの廃棄弁当を漁っているところを同級生に見られた記憶』――全ドロップ解放、四源の舞・極光乱舞あっ！！！」
+
+画面が真っ白な閃光に包まれる。パズドラのダンジョンクリアのファンファーレが、四畳半の湿った空気を切り裂いた。
+
+(黒池 零) 「……ふっ、勝った……。テレビの向こうでどんなにお茶が溢れようが、俺のコンボスピードの前には無意味だな……」
+
+零は大きく息を吐き出すと、明日提出するハローワークの求職申込書を机の端から拾い上げ、少しだけ誇らしげにスマホの電源を切ったのだった。
+
+====================
+
+=== [日本の田舎の古民家で触れ (22:14)] ===
+
+【フィット枠① / メイン3人】古民家ときもかわの深淵
+出演: 碩理宵咲・日乃竜胆・月凪惟緒・蒞星怜空・ちゃきり
+
+時計の針は夜の十時をまわり、静まり返った部屋の隅。ぽつんと置かれた薄型のテレビ画面から、どこか気だるげでアンニュイな夜のキャスターの声が流れ出す。
+The clock's hands tick past 10:00 PM in the corner of a silent room. From a lone, slim television screen sits quietly, the languid and ennui-tinged voice of a night news caster begins to flow.
+
+(碩理宵咲) ……あ、もう繋がってますね。こんばんは、碩理宵咲です。今日も一日、情報の波に揉まれた皆さま、お疲れさまでした。画面のこちら側からは、本日急上昇している検索ワードと、世間がちょっと気になっているトピックをいくつか拾い上げてお届けします。……まあ、お茶でも飲みながら、肩の力を抜いて聞いてください。
+(碩理宵咲) ...Ah, we're live now. Good evening, I'm Seiki Yoisaki. To everyone tossed about in the waves of information today, thank you for your hard work. From this side of the screen, we'll be picking up and delivering today's surging search words and a few topics the public is a little curious about. ...Well, grab a cup of tea, drop your shoulders, and listen in.
+
+(碩理宵咲) 最初のトピックです。最近、SNSや検索トレンドで『日本の田舎の古民家で触れ合えるきもかわ』といったワードがじわじわと伸びています。効率やタイパが全盛の時代だからこそ、あえて土壁の染みや、正体不明の這いずる生き物たちと静かに共生するローカルな時間に価値を見出す人が増えているようですね。……さて、現場のリアルな熱量を伝えるため、今夜はとある山あいの古民家スポットにリポーターを派遣しています。呼んでみましょう。ちゃきりさん、聞こえますか？
+(碩理宵咲) Our first topic. Recently, words like 'creepy-cute creatures you can interact with in a traditional Japanese country house' have been steadily climbing social media and search trends. In an era where efficiency and time-performance reign supreme, more people seem to be finding value in a local lifestyle where you quietly coexist with mud-wall stains and unidentifiable crawling creatures. ...Now, to bring you the raw heat from the scene, tonight we've dispatched a reporter to a mountain-surrounded kominka spot. Let's call them up. Chakiri-san, can you hear me?
+
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。薄暗い古民家の土間に、顔のない、並々と熱い緑茶が満たされた湯呑みがぽつんと置かれている。縁にクリップ留めされたピンマイクだけが微かに震えている）
+[Live Broadcast (Split-screen Wipe)] (The right half of the screen changes. In the dim dirt floor of a traditional farmhouse, a faceless teacup filled to the brim with hot green tea sits all alone. Only a clip-on lavalier mic attached to its rim trembles slightly.)
+
+(ちゃきり) （チャプチャプ……♪）※訳：はい、こちら現場のちゃきりです！ 土壁の匂いが香ばしくて、僕の温度も最高潮です！
+(ちゃきり) (Slosh, slosh...♪) *Translation: Yes, Chakiri here live from the scene! The scent of the mud walls is so savory, and my temperature is at maximum capacity!*
+
+(碩理宵咲) ……ええ、今日も非常によく沸いていらっしゃる。表情が一切読み取れないのが逆に不気味ですが、そちらの様子はどうですか？
+(碩理宵咲) ...Right, you're boiling away quite well today, too. It's almost eerie how entirely unreadable your expression is, but how are things over there?
+
+(ちゃきり) （コトコト、チャプン！）※訳：深夜にもかかわらず、縁側の暗がりから妙に足の多い生き物がうじゃうじゃと這い出してきています！ 早速、その辺の住人の方に突撃インタビューを敢行します！
+(ちゃきり) (Clatter, clatter, plop!) *Translation: Despite it being the middle of the night, strangely many-legged creatures are crawling out all over the shadows of the veranda! I'm going to launch a surprise interview with a local resident right now!*
+
+（湯呑みが小刻みに跳ねながら、古民家の柱の影でうずくまる異様な風体の住民の足元へズンズンと突進していく）
+(The teacup hops jerkily, aggressively charging toward the feet of a bizarrely clad resident cowering in the shadow of a farmhouse pillar.)
+
+(碩理宵咲) あ、ちゃきりさん、あまり距離を詰めすぎると相手がパニックを起こしますよ。パーソナルスペースには配慮を——
+(碩理宵咲) Ah, Chakiri-san, if you close the distance too much, they're going to panic. Please be mindful of personal space—
+
+(現場の住民) ぎゃっ！？ なんだこの、勝手に動く熱湯入りの陶器は……っ！ じ、ジビエの仲間か！？
+(現場の住民) Gahhh!? What is this boiling-water-filled ceramic container moving on its own...?! Ar-are you one of the local game meats!?
+
+(ちゃきり) （ビクッ！！ グラグラグラ……！）※訳：ひぇっ！ 食べないでください、取材です、取材ですっ！！
+(ちゃきり) (Jolt!! Bubble, bubble, bubble...!) *Translation: Eep! Please don't eat me, this is an interview, just an interview!!*
+
+(碩理宵咲) ——ああ、言わんこっちゃない。落ち着いてください、ちゃきりさん。
+(碩理宵咲) —Sigh, I told you so. Calm down, Chakiri-san.
+
+(ちゃきり) （バシャァァァン！！ ジュワァァァ……！）
+(ちゃきり) (Splashh-shhh!! Ssssss...!)
+
+（パニックになったちゃきりが盛大に転倒。中に入っていた熱々の緑茶が古民家の歴史ある土間とカメラのレンズに盛大にぶちまけられ、もうもうと立ち上る湯気で画面が完全にホワイトアウトする。「あちっ！」「床が濡れた！なんで緑茶なんだ！」という悲鳴が暗闇にこだまする）
+(A panicked Chakiri takes a grand tumble. The piping-hot green tea inside is magnificently spilled all over the kominka's historic dirt floor and the camera lens, completely whiteoutting the screen in billowing steam. Screams of 'Hot!' and 'The floor's wet! Why is it green tea?!' echo through the darkness.)
+
+【スタジオ（一画面に戻る）】（中継映像が砂嵐に変わり、スタジオの宵咲のワンショットに戻る。宵咲は少しだけ目を細め、静かにため息をつく）
+[Studio (Returns to single screen)] (The live footage turns to static snow, returning to a solo shot of Yoisaki in the studio. Yoisaki narrows her eyes just slightly and lets out a quiet sigh.)
+
+(碩理宵咲) ……お見苦しい点をお見せしました。リポーターが中身をすべて出し切ってしまったようですので、現場との中継は一度ここで打ち切ります。後ほどスタッフがお茶の補充と土間の雑巾がけに向かいます。……気を取り直して、次のトピックに参りましょう。続いての急上昇ワードは……。
+(碩理宵咲) ...Pardon that unsightly display. It appears our reporter has completely emptied his contents, so we will cut our live feed from the site here. Staff will be dispatched shortly to replenish the tea and wipe down the dirt floor. ...Pulling ourselves together, let's move on to the next topic. Our next surging word is...
+
+【画面の外（視聴サイドの部屋）】（テレビの画面が淡い光を放つ薄暗い一室。日乃竜胆、月凪惟緒、蒞星怜空の三人が、それぞれのポジションでそのカオスな中継を見つめている）
+[Off-Screen (Viewer's Room)] (A dimly lit room where the television screen casts a faint glow. Hino Rindo, Tsukunagi Iо̄, and Kushihoshi Reku each watch the chaotic broadcast from their respective spots.)
+
+(月凪惟緒) へぇ……。深夜の古民家でお茶がぶちまけられるの、なんかこう、冬のトタン裏で凍死しかけてるダンゴムシみたいな切なさを感じるねぇ……。ヒノりん、あれ美味しそうにお茶の匂いだけ残して消えていったよ。
+(月凪惟緒) Hee... Watching tea get spilled all over a rural farmhouse in the middle of the night gives off this kind of poignant vibe, like a roly-poly bug about to freeze to death behind a winter corrugated metal sheet... Hinorin, that thing just vanished, leaving nothing behind but the delicious scent of tea.
+
+(日乃竜胆) 美味しそうと言うな、イオち。あれはただの惨事だ。だいたい、深夜の古民家で『きもかわ』を求めて徘徊するマスコットなどという存在が、最初から間違っているのだ。土間の歴史ある泥と熱湯が混ざり合って、まるで工業用の冷却水のような悪臭を放っているではないか。全く、秩序というものを知らんのか、あの陶器は。
+(日乃竜胆) Don't call it delicious, Iochi. That was a mere disaster. Besides, the very idea of a mascot wandering around a midnight kominka looking for 'creepy-cute' vibes was flawed from the start. The historic mud of the dirt floor mixed with boiling water, emitting a stench resembling industrial coolant. Honestly, does that ceramic vessel have no concept of order?
+
+(蒞星怜空) ほう、古民家か。あれだな、築百年を超える木造家屋の床板が湿気で腐り落ち、夜な夜な白蟻の群れが合唱を奏でる中、熱湯を頭から被った陶器が悶絶する様は、さながら地獄の釜茹でを家庭用サイズに凝縮した極上のアトラクションといえよう。すべてが灰燼に帰すまでのカウントダウンが聞こえるようだな。
+(蒞星怜空) Hoh, a traditional country house. That's the kind of place where the floorboards of a century-old wooden structure rot away from the humidity, and while termite swarms play a chorus night after night, a teacup drenched in boiling water from head to toe writhes in agony—truly the finest attraction, a family-sized distillation of boiling in hell. One can almost hear the countdown until everything is reduced to ash and cinder.
+
+(月凪惟緒) 怜空さん、相変わらず例えがホラー映画の序盤すぎて頭痛くなってきた……。もっとこう、縁側で干し柿を眺めながら白目をむいてるおばあちゃんみたいな、チルい視点で見られないわけ？
+(月凪惟緒) Reku-san, your metaphors are as early-horror-movie-esque as ever, it's starting to give me a headache... Can't you view this from a more chill perspective, like an old lady rolling her eyes back while gazing at dried persimmons on the veranda?
+
+(日乃竜胆) チルも何もないだろう、イオち。現実を見ろ。画面の向こうでは今、スタッフが必死の形相で雑巾がけをしているのだぞ。我々もいつあんな不条理な熱湯の洗礼を受けるかわからん。人生とは常に、予測不能な陶器の突撃に備える防衛戦なのだ。
+(日乃竜胆) There's nothing chill about this, Iochi. Face reality. Right now, on the other side of that screen, the staff are frantically wiping the floor with grim expressions. We never know when we might receive such an absurd baptism of boiling water. Life is a defensive battle, constantly bracing for unpredictable ceramic charges.
+
+(蒞星怜空) 防衛戦か。だが、どれほど強固な要塞を築こうとも、内部から沸騰した緑茶が全方位に飛散すれば、コンクリートの基礎すら一瞬で脆く崩れ去る。人間という存在のなんと儚く、そして見世物として最高に滑稽であることか。ふふ、もう少し派手に土間が崩落してくれれば見応えがあったものを。
+(蒞星怜空) A defensive battle, you say. But no matter how fortress-like the walls you build, if boiling green tea scatters in all directions from within, even a concrete foundation would crumble away instantly into fragility. How fleeting human existence is, and yet how supremely comical as a spectacle. Heh, if the dirt floor had collapsed a bit more dramatically, it really would have been worth watching.
+
+(月凪惟緒) 怜空さん、それもう見世物小屋の主人のセリフなんだってば……。私、もう眠くなってきたから、あのテレビの中に飛び込んで、あの湯呑みと一緒に土間で冷えた泥にまみれて寝てきてもいいかなぁ……。
+(月凪惟緒) Reku-san, you're literally talking like a sideshow ringmaster now... I'm getting sleepy already, so maybe I'll just jump inside that TV and go take a nap in the cold mud on the dirt floor right next to that teacup...
+
+(日乃竜胆) 勝手なことを言うな、イオち！ お前をあんなカオスな現場に放り込んだら、二度と戻ってこられなくなるに決まっているだろう！ いいか、現実逃避をする前に、まずは目の前にある冷めたお茶を飲み干すことだ。……まったく、なぜ私たちがこんな深夜に、陶器の自爆テューショーを見せられているのか理解に苦しむがな。
+(日乃竜胆) Don't say such reckless things, Iochi! If we threw you into a chaotic scene like that, you'd never make it back! Listen, before you try to escape reality, finish drinking the cold tea right in front of you. ...Honestly, I can hardly fathom why we're being forced to watch a ceramic suicide bombing show at this hour of the night.
+
+(蒞星怜空) それこそがメディアの魔力というやつさ、ヒノりん。平穏な夜の営みを鮮烈な絶望で塗りつぶす。これ以上のエンターテインメントがこの世のどこにあるというのかね？
+(蒞星怜空) That right there is what you call the magic of media, Hinorin. Overwriting the peaceful business of the night with vivid despair. What greater entertainment could possibly exist in this world?
+
+====================
+
+=== [「体重と倫理」の街頭イン...] ===
+
+【トロッコ問題のデブと子犬枠 / 夜のニュース番組】「体重と倫理」の街頭インタビュー
+出演: トロッコ問題のデブ＆テリーマンに助けられた子犬
+
+夜の帳が下りた19時。街の喧騒を眼下に見下ろす薄暗い陸橋の上で、相変わらず欄干に寄りかかっている「トロッコ問題のデブ」の足元には、一匹の小さな「テリーマンに助けられた子犬」がお座りをしていた。目の前に置かれたポータブルテレビの画面からは、夜のニュース番組の音声が流れている。
+At 7:00 PM, as the veil of night fell over the city, the "Fat Man from the Trolley Problem" was leaning against the railing on a dimly lit overpass overlooking the bustling streets below, just like always. Sitting politely at his feet was a little "puppy saved by Terryman." From a portable television placed right in front of them, the audio of an evening news program was playing.
+
+(碩理 宵咲) 「……こんばんは、夜のひととき、情報の波におぼれかけている皆さま。碩理 宵咲です。本日最後のトピックは、最近SNSや学術界隈で再び物議を醸している『現代版トロッコ問題と公共の福祉における自己決定権の是非』についての特集です。それでは早速、街頭で人々に意見を求めたVTRに中継を繋ぎましょう。ちゃきりさん、聞こえますか？」
+(碩理 宵咲) "...
+Good evening, everyone drowning in the waves of information tonight. I'm Yoisaki Sekiri. Our final topic today is a special feature on 'The Pros and Cons of the Modern Trolley Problem and Self-Determination Rights in Public Welfare,' which has been sparking controversy once again across social media and academic circles. Let's immediately cross over to our VTR covering people's opinions on the street. Chakiri-san, can you hear me?"
+
+(ちゃきり) （チャプチャプ……ガタゴトッ！）※訳：はい！ こちら現場のちゃきりです！ 通行人のみなさんに突撃マイクを——っとわっ、あぶなっ！
+(ちゃきり) (Splash splash... rattle-rattle!) *Translation: Yes! This is Chakiri out in the field! Let's ambush some passersby with the mic—whoa, watch out!*
+
+(ちゃきり) （バシャァァァァン！！ ジュワァァァ……！）※訳：ひゃっ、熱いお茶が足元にこぼれましたぁーっ！
+(ちゃきり) (Splashhhhhh!! Ssssss...!) *Translation: Yikes, I just spilled hot tea all over my feet!*
+
+(碩理 宵咲) 「……ああ、また現場で中身を盛大にぶちまけたようですね。お茶の熱波でカメラのレンズが完全に真っ白になりました。これ以上中継を続けても湯気しか映らないため、現場との回線を強制的かつ永久に遮断します。……さて、気を取り直してVTRの街頭インタビューをご覧ください」
+(碩理 宵咲) "...
+Ah, it looks like she's made a massive mess of things out in the field again. The camera lens is completely fogged over with tea steam. Since continuing the broadcast will only show us steam, we are cutting off the line to the field permanently and by force. ...Now, pulling ourselves together, please take a look at the street interviews in the VTR."
+
+(トロッコ問題のデブ) 「……おいおい、画面の中のレポーターの湯呑みもなかなか酷い扱いだな。だがな、もっと酷いのはあのリポーターの足元じゃなくて、このテレビ画面に映る『歩行者A』のインタビューだ。『5人助かるなら、あの橋の上の太った人を落とすのは仕方ない』だと？ おいおい、ふざけやがって。俺の顔を見ろ、俺の体重を勝手に公共インフラのブレーキパッド扱いするな！」
+(トロッコ問題のデブ) "...
+Oh boy, that reporter's teacup on screen is getting treated pretty roughly. But you know what's even worse? Not that reporter's feet, but the interview with 'Pedestrian A' right here on the TV screen. 'If five people can be saved, it can't be helped if that fat guy on the bridge is dropped'? Oh man, you've got to be kidding me. Look at my face! Stop casually treating my weight like public infrastructure's brake pads!"
+
+(子犬) 「ワンッ！ ワンワンワォーン！」
+(子犬) "Woof! Woof-woof-aroo!"
+
+(子犬) （そうだそうだ！ 命の重さを数字で計算するなんて間違ってるよ！ テリーマンならそんな冷酷な計算なんて絶対しない！ 目の前の命を全力で救うのが本当のヒーローだろ！）
+(子犬) (That's right! Calculating the weight of a life with numbers is totally wrong! Terryman would never make such a cold-hearted calculation! Saving the life right in front of you with everything you've got—that's what a real hero does!)
+
+(トロッコ問題のデブ) 「おっ、お前もそう思うか相棒。そうだろ？ あいつらは倫理を語りながら、結局は『他人の犠牲』の上で快適に暮らしたいだけの怠け者だ。俺がもし明日から死に物狂いでダイエットして、モデル並みの細さになってみろ？ 『ああっ、彼を落としても細すぎてトロッコが止まりません！』って大パニックになるぞ。ざまあみろってんだ」
+(トロッコ問題のデブ) "Oh, you think so too, pal? Right? While those guys talk about ethics, in the end, they're just lazy bums who want to live comfortably on top of 'someone else's sacrifice.' What if I start dieting like a madman starting tomorrow and get as thin as a model? There'd be a massive panic: 'Oh no, even if we drop him, he's too skinny to stop the trolley!' Serves 'em right, I say."
+
+(子犬) 「クゥン……ワフッ！」
+(子犬) "Whimper... Woof!"
+
+(子犬) （おじさん、そんなに怒らないで……。でも、おじさんの言う通り、誰かを最初から『犠牲枠』に指定する社会なんて絶対におかしいよ！）
+(子犬) (Mister, don't be so mad... But just like you said, a society that designates someone as a 'sacrifice slot' right from the start is totally messed up!)
+
+(トロッコ問題のデブ) 「まったく、世間の連中は俺の『同意』を一度でも取ろうとしたか？ 勝手に橋の上に立たされ、勝手にトロッコの軌道計算に組み込まれ……人間としての尊厳のかけらもない。哲学者の連中もコメンテーターも、俺の顔ではなく『1』という数字しか見ていないんだ。……おい、テレビの画面の向こうのコメンテーターが『結局のところ、最大多数の最大幸福が〜』とか言い出したぞ。頭にくるぜ」
+(トロッコ問題のデブ) "Seriously, have people in society ever once tried to get my 'consent'? I get dragged up onto a bridge without my say-so, crammed into a trolley's trajectory calculation without my say-so... Not an ounce of human dignity. Philosophers and commentators alike aren't looking at my face—they're just looking at the number '1.' ...Hey, the commentator on the other side of the TV screen just started going on about, 'At the end of the day, the greatest happiness of the greatest number...' It really grinds my gears."
+
+(子犬) 「グルルル……ワンッ！」
+(子犬) "Grr... Woof!"
+
+(子犬) （テレビの向こうの偉い人たちに、テリーマンのドロップキックを食らわせに行ってあげたいよ！）
+(子犬) (I wanna go give those bigwigs on the other side of the TV a Terryman dropkick!)
+
+(トロッコ問題のデブ) 「ははっ、お前は本当にいい奴だな。こんな俺の愚痴に付き合ってくれるなんて、そこらの倫理学者よりよっぽど話が通じる。……おっ、ちょうどニュースも終わりの時間だな。画面のキャスターも『それでは皆さま、良き夜を』とかすました顔で言いやがって。さて、冷えてきたし、帰りに熱々の肉まんでも買って帰るか。もちろん、俺の分だけな。お前には特別なびわ茶でも分けてやるよ、さっきの湯呑み野郎の代わりにさ」
+(トロッコ問題のデブ) "Haha, you really are a good guy, you know that? Putting up with my grumbling like this—you make way more sense than your average ethicist. ...Oh, looks like it's just about time for the news to end. Even the anchor on screen is saying things like 'Well everyone, have a good evening' with that smug face. Well, it's getting chilly, so should we pick up some piping-hot pork buns on the way home? Just for me, of course. I'll share some special loquat tea with you instead of that teacup-fumbling idiot from earlier."
+
+(子犬) 「ワン！ ワォーン！」
+(子犬) "Woof! Arooo!"
+
+(子犬) （やったね、大きなおじさん！ 肉まん楽しみだな！）
+(子犬) (Awesome, big mister! I can't wait for pork buns!)
+
+====================
+
+=== [火山のきもかわ (20:02)] ===
+
+【夜のニュース視聴枠 / キモかわモンスター好きハンター】深海の奇妙な火山生物の発見
+出演: キモかわモンスター好きハンター
+
+夜の薄暗いハンターズギルドの自室。ハンターは熱い特製ハーブティーをマグカップに注ぎながら、壁掛けの大型モニターで夜の報道番組をつけている。
+The dimly lit personal room in the Hunter's Guild at night. The hunter pours a mug of hot, specialty herbal tea while tuning into the evening news broadcast on a large wall-mounted monitor.
+
+(碩理 宵咲) ……こんばんは、碩理 宵咲です。今日も情報の波に揉まれた皆さま、お疲れさまでした。夜のひととき、画面のこちら側から本日の気になるトピックをお届けします。最初のトピックは、深海で新たに発見された『熱水噴出孔エリアの奇妙な生態系』について。過酷な環境に適応した、一風変わった見た目の生物たちが話題を集めています。それでは、現地の観測船から中継を結んでみましょう。ちゃきりさん、聞こえますか？
+(碩理 宵咲) ...Good evening, I'm Yoisaki Sekiri. To everyone tossed about by the waves of information today, thank you for your hard work. In tonight's quiet moment, I'll be bringing you today's most talked-about topics from this side of the screen. Our first topic is the newly discovered 'strange ecosystem of the hydrothermal vent area' in the deep sea. Creatures with unusual appearances adapted to a harsh environment are drawing a lot of attention. Let's switch over to a live broadcast from the research vessel at the site. Chakiri-san, can you hear me?
+
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。うねる暗黒の海底、ゴポゴポと煮えたぎる熱水噴出孔の脇に、なぜかぷかぷか浮かぶ湯呑み型のマスコット・ちゃきり。周囲には不気味に蠢くチューブワームや深海ガニの群れが映し出されている）
+[Live Broadcast Screen (Split-Screen Wipe)] (The right half of the screen switches. Amidst the churning dark seabed, bubbling and boiling right next to a hydrothermal vent, floats Chakiri—a teacup-shaped mascot, for some reason. The surroundings are teeming with eerily writhing tube worms and schools of deep-sea crabs.)
+
+(ちゃきり（字幕＆SE）) （ちゃぷちゃぷ……タプタプッ♪） ※訳：はーい！ こちら現場のちゃきりです！ 周りは硫黄の匂いと熱湯で、僕の中身の緑茶もすでに沸騰寸前ですぅ！
+(ちゃきり（字幕＆SE）) (Slosh, slosh... slurp-slurp♪) *Translation: Hiiii! It's Chakiri out here in the field! The place smells like sulfur and boiling water, and the green tea inside me is already on the verge of boiling over, oooh!
+
+(碩理 宵咲) ……ええ、すでに容器として限界を迎えているように見えますが、そちらの深海生物の様子はどうですか？ あまり近づくと溶けますよ。
+(碩理 宵咲) ...Right, it already looks like it's reaching its structural limits as a container, but how are those deep-sea creatures doing? You'll melt if you get too close.
+
+(ちゃきり（字幕＆SE）) （ブルブルッ……ズズズッ！） ※訳：今まさに、目の前の岩陰から、のっぺりした半透明のキモかわ新種クリーチャーがぬぅっと這い出してきましたよーっ！ 見てください、このブヨブヨの触手と、つぶらな無機質な瞳……！
+(ちゃきり（字幕＆SE）) (Tremble, tremble... slurp-slurp!) *Translation: Right now, creeping out from the shadows of the rocks right in front of me, is a flat, translucent, creepily-cute new creature! Look at these squishy tentacles and those round, expressionless eyes...!
+
+（カメラが海底の奇妙な生物を捉えた瞬間、興奮したちゃきりが激しく揺れ動き、熱々の緑茶がプシューッと周囲の海水と混ざって大噴射。カメラのレンズが湯気と海水で真っ白に曇る）
+(The moment the camera captures the bizarre creature on the ocean floor, an excited Chakiri shakes violently, and piping-hot green tea squirts out, mixing with the surrounding seawater in a massive burst. The camera lens fogs completely white with steam and seawater.)
+
+(ちゃきり（字幕＆SE）) （バシャァァァン！！ ジューッ……！） ※訳：あちちっ！？ 噴出孔の熱とパニックで中身が暴発しましたぁ！ 生物たちもびっくりして一斉に丸まっちゃいましたよーっ！
+(ちゃきり（字幕＆SE）) (Splash!! Hiss...!) *Translation: Hot-hot-hot!? The heat from the vent and the panic made my contents blow! The creatures got startled and all curled up into little balls at once, wheeee!
+
+(碩理 宵咲) ……お見苦しい映像をお見せしました。リポーターが深海のプレッシャーに耐えきれず沸騰してしまったようですので、中継はここで打ち切ります。後ほど冷却スタッフを向かわせます。……気を取り直して、次のトピックに参りましょう。続いての急上昇ワードは——
+(碩理 宵咲) ...We apologize for that unsightly footage. It seems our reporter couldn't handle the deep-sea pressure and boiled over, so we are cutting the live feed here. We'll send a cooling crew shortly. ...Pulling ourselves together, let's move on to the next topic. The next rapidly rising keyword is——
+
+【スタジオ（一画面に戻る）】（スタジオの宵咲の冷静なアナウンスが響く中、部屋でモニターを見上げていたハンターが、両手をパッと合わせて歓喜の声を上げる）
+[The Studio (Returns to full screen)] (While Yoisaki's calm announcement echoes through the studio, the hunter looking up at the monitor in her room claps her hands together and lets out a joyful cheer.)
+
+(女ハンター) きゃああああっ！ 見ましたぁ！？ 今の深海のプニプニした子、最高にキモかわいくなかったですかぁ……！？
+(女ハンター) Eeeeeek! Did you see that!? Wasn't that squishy little deep-sea cutie the absolute peak of creepy-cute...?!
+
+(女ハンター) あののっぺりしたお顔といい、全身の透け感といい、フルフルちゃんやギギネブラちゃんに通じる『背徳的な愛らしさ』が爆発してましたよねぇ……！ もぉ、ハンターとして今すぐあの熱水噴出孔に飛び込んで、一緒にスープの出汁になりたいくらいですぅ♡
+(女ハンター) Between that flat little face and the translucence of its whole body, it had this explosive 'sinful adorability' that totally channels Khezu-chan and Gigginox-chan...! Oh, gosh, as a hunter, I just want to dive straight into that hydrothermal vent right now and become part of the soup stock together♡
+
+(女ハンター) ……あ、でもテレビの中のあの湯呑みくん、中身を盛大にぶちまけちゃって大丈夫なんでしょうかぁ？ お茶がすっかり抜けちゃって、ただの空っぽの陶器になってましたよぉ。ふふっ、なんだかちょっと乾燥しちゃった干しナマコみたいで、あれはあれで可愛いですけどねっ！
+(女ハンター) ...Ah, but you know, will that teacup guy on TV be okay after spilling out so much of his contents? All the tea is totally gone, leaving him as just an empty piece of pottery. Hehe, he looks kind of like a slightly dried-up sea cucumber, which has its own kind of charm, I suppose!
+
+(女ハンター) さぁてぇ！ テレビのニュースも盛り上がってきたことですし、私も今夜は特製のフルフルエキスをたっぷり仕込んだナイトケアパックでもしながら、次の新米さん向けの『毒液まみれの生態観察ツアー』の計画を練っちゃおっとぉ♡ えへへ、楽しみだなあぁ……っ！
+(女ハンター) Well, now! Since the TV news is getting so exciting, I think I'll slather on a night care pack chock-full of special Khezu extract tonight and plan out our next 'Poison-Drenched Ecological Observation Tour' for the newbies♡ Ehehe, I can't wait...!
+
+====================
+
+=== [JTC SIer スター (21:59)] ===
+
+【フィット枠① / メイン3人】JTC SIerとスタートアップの闇
+出演: 碩理宵咲 / 日乃竜胆 / 月凪惟緒 / 蒞星怜空
+
+——画面は深夜の落ち着いたバーチャルスタジオ。画面の向こう側で、キャスターの碩理宵咲がアンニュイな目を伏せながら静かにマイクに向かっている。
+——The screen shows a calm, late-night virtual studio. On the other side, newscaster Sekiri Yoiisa casts her weary eyes downward, speaking quietly into the mic.
+
+(碩理宵咲) ……こんばんは、碩理宵咲です。今日も一日、情報の海で溺れかけた皆さま、お疲れさまでした。夜の帳が下りたこの時間、世間では相変わらず『組織』と『個人』の歪みに関する検索ワードが熱を帯びています。本日は、伝統的な巨大組織であるJTC SIerと、爆発的な成長を強要されるスタートアップ、その両極端な環境に巣食う『闇』について、いくつかのデータと現場の声が上がっています。……それでは、現場の熱量と混乱を伝えるため、今夜もとある中継先に回線をつないでみましょう。ちゃきりさん、聞こえますか？
+(碩理宵咲) …Good evening, I'm Yoiisa Sekiri. To everyone who nearly drowned in the sea of information today, thank you for your hard work. As the night's curtain falls, search queries regarding the friction between 'organizations' and 'individuals' remain as hot as ever in society. Today, we have several data points and voices from the field touching upon the 'darkness' lurking in both of those extreme environments: the traditional, gargantuan JTC SIer, and the startup forced into explosive growth. …Now, to convey the heat and chaos on the ground, let's patch our feed through to a certain remote location tonight. Chakiri-san, do you copy?
+
+【中継画面（二分割ワイプ）】
+画面の右半分が切り替わる。薄暗いオフィス街の一角、終電間際の終バス停留所の近くに、顔のないずんぐりとした一升瓶サイズの湯呑み（中に並々と緑茶が入っている）がぽつんと佇んでいる。縁に留められたピンマイクが風に揺れている。
+[Live Feed Screen (Split-screen Wipe)]
+The right half of the screen shifts. In a corner of a dim office district, near a last-bus stop right around the final train, sits a plump, faceless, sake-bottle-sized teacup (filled to the brim with green tea). A pin microphone clipped to its rim sways in the wind.
+
+(ちゃきり) （チャプチャプ……♪ / ※訳：はい、こちら現場のちゃきりです！ 終電を逃した社畜の残り香が漂っていますっ！）
+(ちゃきり) (Slosh, slosh…♪ / *Trans: Yes, Chakiri here on the scene! The lingering scent of corporate slaves who missed their last train is thick in the air!*)
+
+(碩理宵咲) ……ええ、相変わらず良い出汁の出ている佇まいですね。そちらの現在の状況はどうですか？
+(碩理宵咲) …Ah, as wonderfully brewed-looking as ever. What is the current situation over there?
+
+(ちゃきり) （コトコト、チャプン！ / ※訳：ちょうど今、SIerのベテランプログラマーと、スタートアップの疲弊したCEOが言い争っています！ 突撃してインタビューしますね！）
+(ちゃきり) (Clatter, clatter, splash! / *Trans: Right now, a veteran SIer programmer and an exhausted startup CEO are arguing! I'm diving in to interview them!*)
+
+湯呑みが小刻みに跳ねながら、ガードレール脇で立ちすくむスーツ姿の男性へと突進していく。
+The teacup hops in short bursts, charging toward a suited man standing bewildered beside the guardrail.
+
+(現場の男性客) うわっ！？ なんだこの巨大な湯呑み……って、足元にお茶が直撃してきやがった！
+(現場の男性客) Male On-Site Guest: Whoa…?! What is this giant teacup… Wait, tea just splashed directly onto my feet!
+
+(ちゃきり) （ビクッ！！ グラグラグラ……！ / ※訳：ひぇっ！ すみません、マルチクラウドの闇について一言――っ！）
+(ちゃきり) (Eek!! Wobble wobble wobble…! / *Trans: Yikes! I'm so sorry, but a quick word on the dark side of multi-cloud—!*)
+
+(碩理宵咲) ――ああ、言わんこっちゃない。パーソナルスペースにはもう少し配慮を……。
+(碩理宵咲) ——Ah, I told you so. Show a little more respect for personal space…
+
+(ちゃきり) （バシャァァァン！！ ジュワァァァ……！ / ※訳：あちいぃぃぃっ！！）
+(ちゃきり) (Splash-splash-splash!! Sizzle sizzle…! / *Trans: It's hoooooot!!*)
+
+パニックになったちゃきりが盛大に転倒し、中に満たされていた熱々の緑茶がアスファルトとカメラのレンズに盛大にぶちまけられる。画面は真っ白な湯気に包まれ、ノイズと共に途切れる。
+Panicking, Chakiri takes a magnificent spill, scattering piping-hot green tea all over the asphalt and the camera lens. The screen is engulfed in thick white steam and cuts out with static.
+
+(碩理宵咲) ……お見苦しい点をお見せしました。リポーターが中身をすべて出し切ってしまったようですので、現場との中継はこれにて強制終了します。……組織の構造的欠陥を語る前に、まず自らの構造を何とかすべきですね。皆さんは、茹でガエル状態の安定と、全裸で凍死寸前の疾走、どちらの闇がお好きでしょうか。画面の向こうの皆さんも、お茶でも飲みながら考えてみてください。
+(碩理宵咲) …We apologize for that unsightly display. It appears our reporter has completely spilled her contents, so we are forcibly terminating our live link to the field. …Before discussing the structural flaws of an organization, we really ought to do something about her internal structure. Which brand of darkness do you prefer, everyone? The stability of a boiled frog, or a sprint in the buff on the verge of freezing to death? Feel free to ponder that over a cup of tea on your side of the screen.
+
+——画面がスタジオから切り替わり、とある静かな部屋のモニタールーム。目の前の液晶画面に映し出された先ほどのニュースの残骸を眺めながら、三人の人物がそれぞれの温度感で腰掛けている。
+——The screen cuts away from the studio to a quiet monitor room. Three figures sit watching the wreckage of the news broadcast playing out on the LCD screen before them, each reacting with their own unique vibe.
+
+(月凪惟緒) ……え〜、なんか画面のなかでお茶が盛大に零れてたけどさぁ。あんな熱い液体を外にぶちまけるのって、見ているだけで皮膚がジリジリしてきて眠気が吹っ飛ぶね。ていうか、JTC SIerだっけ？ あの、動かない要件定義とハンコ押すだけの世界って、永久凍土の下で何百年も化石になって眠ってるマンモスみたいな安心感があって、少しだけ羨ましい気もするなぁ……
+(月凪惟緒) …Man, tea was spilling all over the place on screen just now. Just watching hot liquid get sloshed everywhere makes my skin tingle and completely chases away any sleepiness. Besides, was it a 'JTC SIer'? You know, that world of immovable requirement definitions and endless stamping has this kind of security, like a mammoth frozen and sleeping for centuries under the permafrost—it almost makes me a little jealous…
+
+(日乃竜胆) おいイオち、何を呑気なことを言っている。化石の安心感などと言っている場合ではない。今回のテーマは『JTC SIerとスタートアップのそれぞれの闇』だ。一方は、紙の束と稟議という名の不毛な儀式によって個人の魂をすり潰す、終わらない泥沼の官僚主義。もう一方は、ピボットという美名の下に『明日から君の給料は半分だ、いや無給だ』としれっと告げる、モラルなきサバイバルデスゲームだ。どちらも選んだ時点で人間の尊厳は灰燼に帰すというのに、お前は相変わらず氷点下のバイブスで現実逃避をしている場合か。
+(日乃竜胆) Hey Io-chi, what are you being so carefree about? This is no time to be talking about the comforting feel of fossils. Our theme today is 'the respective darkness of JTC SIers and startups.' On one hand, you have endless, boggy bureaucracy that grinds down individual souls through stacks of paper and a pointless ritual called ringi approval. On the other, it's a moral-free survival death game where they nonchalantly drop on you under the noble guise of a 'pivot': 'Starting tomorrow, your salary is cut in half—actually, you're unpaid.' The moment you choose either one, human dignity is reduced to ashes and cinders, yet here you are, escaping reality with your sub-zero vibes as usual!
+
+(月凪惟緒) ひのりん、そんなに眉間にシワ寄せたらお顔のシワが増えちゃうよぉ……。別にどっちでもよくない？ どっちの業界もさ、結局みんなオフィスで死んだ魚の目をしてエクセル叩いて、夜中にカップラーメンすするんでしょ？ だったら、泥沼の中で沈んでいくのも、崖からダイブするのも、プロセスが違うだけで行き着く先は同じ墓場じゃない。ねぇ、怜空さん、そう思わない？
+(月凪惟緒) Hinorin, if you frown that hard, you're going to get even more wrinkles on your face… Doesn't it really not matter either way? In both industries, everyone ends up with dead fish eyes in the office bashing out Excel sheets and slurping cup ramen in the middle of the night, right? So whether you're sinking in a mud pit or doing a cliff dive, the destination is the same graveyard—the process just looks a little different. Right, Reiku-san, don't you think?
+
+(蒞星怜空) ……ふっ、イオちの言う通り、目的地が同じなら途中経過の景色など些末な問題にすぎない。JTC SIerの闇とは、いわば『永遠に完成しない巨大なモアイ像を、全員で目隠しをしたまま手刀で削り続けるようなもの』だ。誰も全体像を知らず、ただ先輩から引き継いだ『前例』という名の呪物を磨き続ける。そこにあるのは静謐な絶望ではなく、ただ澱んだ淀みのような停滞だ。……だがな、対するスタートアップの闇はもっと香ばしい。彼らが掲げる『アジリティ』や『世界を変える』という美辞麗句は、燃料が切れた瞬間にジェット機から丸裸で放り出されるような、極めてスリリングな窒息死の体験に他ならない。どちらも、社会という名の巨大な胃袋の中で、消化しきれずに逆流してきた胃酸のような味わいがあるな
+(蒞星怜空) …Hmph, just as Io-chi says, if the destination is the same, the scenery along the way is nothing more than a trivial detail. The darkness of a JTC SIer is, so to speak, 'like everyone carving away at a gigantic, eternally unfinished Moai statue with knife-hands while blindfolded.' No one knows the big picture; they simply keep polishing a cursed object called 'precedent' passed down by their seniors. What dwells there is not peaceful despair, but a stagnant, sludge-like inertia. …However, the darkness of startups, by comparison, is far more aromatic. Their lofty buzzwords like 'agility' and 'changing the world' are nothing short of a thrilling experience of death by asphyxiation, akin to being thrown out of a jet completely naked the moment the fuel runs out. Both possess a flavor much like un-digestible stomach acid surging back up inside the giant belly known as society.
+
+(日乃竜胆) ……怜空さん、相変わらず例えが猟奇的かつ的確すぎて胃が痛くなる。だが、否定はできんのだ。私がかつて耳にしたSIerの現場など、まさに現代の拷問部屋だったぞ。仕様変更の波に揉まれ、客先と自社の板挟みになり、深夜三時に『やっぱり最初の仕様に戻してほしい』と言われたプログラマーが、キーボードを枕にして静かに涙を流しながら白目を剥いて失神していくのを見たことがある。あれはもはや労働ではなく、高度に洗練された精神的煉獄だ。
+(日乃竜胆) …Reiku-san, your analogies are as morbid and spot-on as ever, and it's giving me a stomachache. But I can't deny it. Some of the SIer sites I heard about in the past were truly modern torture chambers. Tossed about by the waves of spec changes, caught between clients and their own company, I once saw a programmer get hit with 'Actually, we want to go back to the original specs' at 3 AM, use his keyboard as a pillow, quietly weep, roll his eyes back, and faint. That is no longer labor; it's a highly sophisticated spiritual purgatory.
+
+(月凪惟緒) うわぁ、それもうホラー映画じゃん……。キーボードを枕にするって、頭皮にキートップの跡が絶対つくやつだよね。それならさ、スタートアップみたいに『今日から俺たちは家族だ！ 終電？ そんなもの存在しない！』って全員でハイテンションに狂っている方が、ある意味ではお祭りっぽくて楽しそうじゃない？ 絶望の種類がポップというかさ。
+(月凪惟緒) Whoa, that sounds straight out of a horror movie… Using a keyboard as a pillow definitely leaves keycap impressions on your forehead. If that's the case, wouldn't it be more fun in a festival kind of way if everyone went high-energy crazy startup-style, like, 'We're a family starting today! Last trains? What are those?!' The flavor of despair is almost pop, you know?
+
+(蒞星怜空) ポップだと？ イオち、それは大きな間違いだ。スタートアップの『家族』という言葉ほど、臓腑をえぐる呪詛めいた響きはない。昼間はエナジードリンクを点滴のように血管に流し込み、夜中にはホワイトボードの前に立ち尽くして『なぜ我々のプロダクトはユーザーの心を打たないのか』と血走った目で壁を殴り続ける。そして、資金が底をついた瞬間に、CEOは夜逃げするように姿を消し、残された社員には『経験という名の素晴らしい無形資産が残ったね！』という美しすぎるゼロ円の小切手だけが手渡される。……あれは、古代ローマのコロッセオで、ライオンの前に裸で放り出された奴隷たちが『僕たちは今、最高のアジリティを発揮している！』と笑顔で叫んでいるような、底抜けの狂気劇だよ
+(蒞星怜空) Pop? Io-chi, that is a grave misconception. There is no sound more harrowing or gut-wrenching than a startup's use of the word 'family.' By day, they drip energy drinks directly into their veins; by night, they stand frozen before whiteboards, punching the wall with bloodshot eyes, demanding, 'Why doesn't our product touch the users' hearts?' And the moment their funds run dry, the CEO vanishes like a ghost in the night, leaving behind the surviving employees with nothing more than a worthless, overly poetic zero-yen check that reads: 'You've gained wonderful intangible assets called experience!' …It's a bottomless theater of madness, much like slaves thrown naked before lions in the ancient Roman Colosseum, screaming with a smile, 'We're displaying peak agility right now!'
+
+(日乃竜胆) 狂気劇とはよく言ったものだな。重厚長大で身動きが取れず、誰の責任にもならない組織で緩慢に死ぬか、あるいは超高速で疾走した挙句、数ヶ月後にコンクリートの壁に全速力で激突して木端微塵になるか。……我々は一体、何のためにコードを書き、何のために朝起きて満員電車に揺られているのか、時々わからなくなるな。
+(日乃竜胆) A theater of madness is a fitting description. Do we slowly die in an unwieldy, immobile organization where nobody takes responsibility, or do we sprint at hyper-speed only to slam full-throttle into a concrete wall a few months later and shatter into smithereens? …Sometimes I genuinely lose sight of why we write code and why we wake up in the morning to ride packed commuter trains.
+
+(月凪惟緒) ひのりん、そんな真面目な顔して深淵を覗き込まないの。頭がくらくらしてきたから、もうおしまい。とりあえず、さっきの画面のなかでめちゃくちゃに飛び散ったお茶を拭くバイトでも探そうよ。時給よければ、あの地獄みたいなSIerの現場でも、スタートアップのオフィスでも、あたしは寝ながらコードのフリしてあげるからさぁ……
+(月凪惟緒) Hinorin, don't stare into the abyss with such a serious face. My head's starting to spin, so let's stop here. For now, let's go find a gig wiping up all that tea that splashed everywhere on screen earlier. If the hourly wage is good, whether it's that hellish SIer environment or a startup office, I'll happily fake writing code while sleeping away…
+
+(蒞星怜空) ふっ、寝ながらコードを書くか。それが可能なら、どちらの業界でも引っ張りだこというものだ。だが、お前が起きたときには、会社そのものが跡形もなく消滅しているか、あるいは三百年後の歴史の教科書に『謎の古代遺跡』として発掘されているかのどちらかだろうな……
+(蒞星怜空) Hmph, writing code while asleep? If that were possible, you'd be in high demand in either industry. But by the time you wake up, either the company itself will have vanished without a trace, or it will have been excavated three hundred years from now as a mysterious ancient ruin in a history textbook…
+
+====================
+
+=== [日本の田舎の古民家で触れ (22:20)] ===
+
+【キモかわハンターの生態日記】古民家での新感覚きもかわ癒やし
+出演: ハンターの女性
+
+夜の帳が下りた温かみのある古民家の囲炉裏端。パチパチと薪が爆ぜる音が響く部屋の隅に、ぽつんと置かれたレトロなテレビジョンから、夜のニュース番組のオープニングメロディが流れている。
+The hearthside of a cozy traditional farmhouse wrapped in the cloak of night. In the corner of the room, where the crackle of burning firewood echoes, a retro television sits all by itself, playing the opening melody of a late-night news program.
+
+(ハンターの女性) はぁーい！新米ハンターさん、今日も一日お疲れ様ぁ♡ なんかですねぇ、今日の夜更かしのお供にって、テレビの画面でとっても素敵な特集が始まったんですよぉ！ちょっと見てくださいっ！
+(ハンターの女性) Hiiii there! Great work out there today, rookie hunter♡ You know what, a super wonderful special feature just started on TV to keep you company tonight! You've gotta check this out!
+
+【テレビ画面（ニュース番組・夜スタジオ）】
+（画面の向こう、夜の落ち着いたバーチャルスタジオで、アンニュイなトーンのキャスター・碩理 宵咲が静かにマイクに向かっている）
+碩理 宵咲： 「……こんばんは、碩理 宵咲です。今日も一日、情報の波に揉まれた皆さま、お疲れさまでした。画面のこちら側からは、本日急上昇している検索ワードと、世間がちょっと気になっているトピックをお届けします。……夜の静寂に沈む古民家、そして、そこに潜む『愛すべき奇妙な同居人たち』についてですね。では、現場のリポーターに繋ぎましょう。ちゃきりさん、聞こえますか？」
+【中継画面（二分割ワイプ）】
+（薄暗い古民家の縁側に、顔のない、しかしなぜか熱々のお茶がなみなみと注がれた湯呑み――ちゃきりがちょこんと鎮座している。ピンマイクが縁に留められている）
+ちゃきり（字幕＆SE）： 『（チャプチャプ、コポコポ……♪）』
+(※訳：はい、こちら日本の古民家風ロケ地です！ 畳の香りと謎の虫たちの気配が最高ですっ！)
+宵咲： 「……ええ、相変わらずシュールな佇まいですね。そちらの現在の様子はどうですか？ 話題の『きもかわ生物との触れ合い』についてリポートをお願いします」
+ちゃきり（字幕＆SE）： 『（コトコト、ズズッ……！）』
+(※訳：お任せください！ すぐそこに、ものすごく肉厚でツヤツヤしたアレがいますので、突撃しますっ！)
+（ちゃきりが小刻みに揺れながら、縁側の柱の影へズンズンと接近していく。カメラもそれに合わせて低いアングルで這うように進む）
+宵咲： 「あ、ちゃきりさん、あまり無茶な接近は——相手も驚いて防御反射を示すかもしれませんよ。パーソナルスペースには配慮を……」
+現場の暗がり： 「ぬちゃっ……みょーーん……」
+ちゃきり（字幕＆SE）： 『（ビクッ！！ グラグラグラ……！）』
+(※訳：ひゃっ！ なんですかこの、黒光りしてて大量の触角がうねうねしてる子は——っ！？)
+宵咲： 「——ああ、言わんこっちゃない。落ち着いてください、ちゃきりさん」
+ちゃきり（字幕＆SE）： 『（バシャァァァァン！！ ジュワァァァ……！）』
+（パニックになったちゃきりが盛大にひっくり返り、中に入っていた熱々の緑茶が縁側の板の間とカメラのレンズに盛大にぶちまけられる。湯気と緑茶の香りが画面全体を包み込み、「あちっ！？ お茶臭い！ なんか這い上がってきたぁ！」という混乱の声が響き渡る）
+【スタジオ（一画面に戻る）】
+（中継映像が茶色の液体で歪み、スタジオの宵咲のワンショットに戻る。宵咲はわずかに目を細め、冷ややかにため息をつく）
+宵咲： 「……お見苦しい点をお見せしました。リポーターが中身をすべて出し切ってしまったようですので、現場との中継はこれにて強制終了とします。後ほどスタッフが雑巾と代わりのお茶を持ち込みます。……気を取り直して、次の急上昇ワード『古民家の隙間に生きるモフモフした多足系アイドル』の話題に参りましょう——」
+[TV Screen (News Program - Night Studio)]
+(Across the screen, in a calm, moody virtual night studio, newscaster Yoisaki Sekiri speaks quietly into the microphone.)
+Yoisaki Sekiri: "...Good evening, I'm Yoisaki Sekiri. To everyone battered by the waves of information today, thank you for your hard work. From this side of the screen, we bring you today's trending search terms and the topics on everyone's minds. ...Tonight's focus is on old farmhouses sinking into the nocturnal silence, and the 'endearingly bizarre roommates' lurking within them. Now, let's toss it over to our field reporter. Chakiri, do you copy?"
+[Relay Screen (Split-Screen Wipe)]
+(Sitting cozily in the dim porch of a traditional farmhouse is Chakiri—a faceless teacup filled to the brim with piping-hot tea. A pin-mic is clipped to its rim.)
+Chakiri (Subtitle & SFX): '(Slosh slosh, gurgle gurgle...♪)'
+(Tr: Yes, reporting live from a Japanese farmhouse-style location! The aroma of tatami mats and the presence of mysterious bugs is top-notch!)
+Yoisaki: "...Right. As surreal as ever, I see. How are things looking over there? Could you give us a report on the buzzy topic of 'interacting with creepy-cute creatures'?"
+Chakiri (Subtitle & SFX): '(Tap tap, slurp...!)'
+(Tr: Leave it to me! Right over there is something super plump and glossy, so I'm heading right in!)
+(Chakiri shakes slightly, marching steadily toward the shadow of a porch pillar. The camera crawls along closely with a low-angle shot to match.)
+Yoisaki: "Ah, Chakiri-san, I wouldn't get too recklessly close—the other party might be startled and show a defensive reflex. Please respect their personal space..."
+Darkness in the field: "Squelch... squirm..."
+Chakiri (Subtitle & SFX): '(Eek!! Wobble wobble wobble...!)'
+(Tr: Whoa! What is this jet-black little guy with all those wriggling antennae—?!)
+Yoisaki: "—Ah, I told you so. Please calm down, Chakiri-san."
+Chakiri (Subtitle & SFX): '(SPLASH...!! Fizz...!)'
+(Panicking, Chakiri flips over spectacularly, spilling the piping-hot green tea inside all over the wooden floorboards of the porch and the camera lens. Steam and the aroma of green tea envelop the entire screen, accompanied by chaotic cries of, "Ouch?! It smells like tea! Something's crawling up at me!")
+[Studio (Returns to Single Screen)]
+(The broadcast footage is distorted with a brown liquid, returning to a solo shot of Yoisaki in the studio. Yoisaki narrows her eyes slightly and lets out a cold sigh.)
+Yoisaki: "...Apologies for that unsightly display. It seems our reporter has completely emptied her contents, so we will forcibly cut the live feed from the site. Staff members will bring out a rag and replacement tea shortly. ...Putting that behind us, let's move on to our next trending topic: 'Fluffy, multi-legged idols living in the gaps of old farmhouses'—"
+
+(ハンターの女性) きゃあっ！ 見ましたぁ！？ 今の縁側の奥から出てきたツヤツヤの多足ちゃん、もぉ〜〜〜たまらなくキュートでしたよねぇ♡ あの黒光りするお背中と、指先をツンツンしたくなるような絶妙なクネクネ感……っ！
+(ハンターの女性) Eek! Did you see that?! That glossy, multi-legged cutie that came out from the back of the porch just now was, like, ohhh—so unbearably adorable♡ That jet-black back of theirs, and that exquisite squirmy motion that just makes you wanna poke 'em with your fingertip...!
+
+(ハンターの女性) 新米さんも、この囲炉裏の炭火であぶったお餅でも食べながら、テレビの中継みたいに我が家の床下のお友達にご挨拶に行ってみませんかぁ？ えへへ、今なら私の特製フルフルインナーの温もりもお裾分けしちゃいますよぉ……さぁ、レッツ・スキンシップですぅ♡
+(ハンターの女性) Hey rookie, how about roasting a mochi over these hearth coals and going to say hello to our friends under the floorboards just like on TV? Hehe, if you do, I'll even share the warmth of my special Khezu innerwear with you... Now, let's get in some skinship♡
+
+====================
+
+=== [給料の大半をソシャゲの魔 (22:54)] ===
+
+【深夜のニュース＆カルチャー】ソシャゲ課金と若者の闇
+出演: 碩理 宵咲 / 黒池 零
+
+(碩理 宵咲) ……あ、もう繋がってますね。こんばんは、夜のニュース番組、キャスターの碩理 宵咲です。今日も一日、画面の向こうでガチャの虹色演出を夢見て散っていった皆さま、本当にお疲れさまでした。……さて、今夜のメインセレクトは、現代の若者たちと『魔石』の切っても切れない関係について。給料の大半をソシャゲのガチャに溶かし、すっからかんの財布で夜を明かす若者たちが急増しているそうです。現場の熱量と絶望を伝えるため、今夜もとあるガチャ課金の聖地へとリポーターを派遣しています。呼んでみましょう。ちゃきりさん、聞こえますか？
+(碩理 宵咲) …Ah, we're live already? Good evening, I'm your anchor for tonight's news, Yoisaki Sekiri. To all of you out there who spent today chasing the dream of a rainbow-colored gacha pull only to crash and burn, I salute you for your hard work. …Now, our main feature tonight is the inseparable bond between modern youth and 'magic stones.' It seems there's a sharp rise in young people blowing most of their paychecks on mobile game gachas and spending the night with completely empty wallets. To bring you the raw energy and absolute despair of the scene, we've dispatched a reporter to one of the holy lands of gacha whaling tonight. Let's patch them in. Chakiri-san, can you hear me?
+
+(ちゃきり) （チャプチャプ……♪）
+(ちゃきり) (Slosh, slosh…♪)
+
+(碩理 宵咲) ……ええ、相変わらず良い湯加減ですが、そちらの現在の様子はどうですか？
+(碩理 宵咲) …Right, the water temperature seems great as always, but what's the situation over there?
+
+(ちゃきり) （コトコト、チャプン！）
+(ちゃきり) (Clatter, splash!)
+
+(碩理 宵咲) ……なるほど、深夜のゲームセンター前で、見事に全財産を溶かしたばかりの若者が一人、虚空を見つめているのですね。あまりパーソナルスペースを詰めすぎると、精神的にトドメを刺してしまいますよ。ほどほどに――
+(碩理 宵咲) …I see. Right in front of a late-night arcade, a young man who just blew his entire net worth is staring blankly into the void. If you invade his personal space too much, you're going to give him a mental KO. Take it easy—
+
+(ちゃきり) （ビクッ！！ グラグラグラ……！）
+(ちゃきり) (Jolt!! Wobble wobble wobble…!)
+
+(ガチャ課金に沈む若者) うわっ！？ なんこの巨大な湯呑み……って、俺の足元に急にお茶が……！
+(ガチャ課金に沈む若者) Gacha-Addicted Youth: Whoa!? What is this giant teacup… Wait, why is there hot tea suddenly pooling around my feet…!
+
+(ちゃきり) （バシャァァァン！！ ジュワァァァ……！）
+(ちゃきり) (Tidal wave splash!! Ssssss…!)
+
+(碩理 宵咲) ――ああ、言わんこっちゃない。パニックになって熱々のお茶をアスファルトにぶちまけてしまいましたね。リポーターが中身をすべて出し切ってしまったようですので、現場との中継はこれにて強制終了とさせていただきます。スタッフが雑巾と代わりの緑茶を持って向かいます。……気を取り直して、スタジオのモニターに移りましょう。画面の前の皆さまも、天井までの課金にはくれぐれも計画性をお持ちくださいね。
+(碩理 宵咲) —Ah, I told you so. He panicked and spilled boiling tea all over the asphalt. Looks like our reporter has completely emptied out, so we'll be forcefully terminating this live broadcast right here. The staff will be heading over with a rag and a fresh cup of green tea. …Now, shaking that off, let's turn our attention to the studio monitor. To everyone watching at home, please remember to be strategic when whaling all the way to pity.
+
+(黒池 零) ……ふん。給料の大半をソシャゲの魔石に溶かすだと？ 甘いな。あんな綺麗な石ころを引くために財布を空っぽにして何になる。
+(黒池 零) …Hmph. Blowing most of your paycheck on mobile game magic stones? Pathetic. What's the point of emptying your wallet just to pull some pretty little rocks?
+
+(極光の麒麟・サクヤ) あらあら、画面の前で何をブツブツ言っているのよ黒池くん！ アンタだって昔、パズドラのレアガチャで西洋神狙って親の財布から――
+(極光の麒麟・サクヤ) My, my, what are you muttering about in front of the screen, Kuroike-kun? You're one to talk—back in the day, you raided your parents' wallet trying to pull those Western Gods in Puzzle & Dragons—
+
+(黒池 零) そこまでだサクヤ！ 過去の黒歴史を勝手に掘り起こすな！ 俺が今向き合っているのは、ガチャの確率じゃない、この薄暗い四畳半ハイツの染みと、明日を生き抜くためのリアルな現実なんだよ……っ！
+(黒池 零) That's enough, Sakuya! Don't go unearthing my dark past! What I'm facing right now isn't gacha rates, it's the stains on the walls of this dingy four-mat-and-a-half apartment and the harsh reality of surviving tomorrow…!
+
+(紅蓮華の女傑・エキドナ) 現実逃避してんじゃねえよ！ 画面の中でガチャ引けないからって、現実のコンビニの100円コーヒーのフタを開ける指まで震えてるぞ！ ほら、しゃきっとしな！
+(紅蓮華の女傑・エキドナ) Stop running away from reality! You can't even pull a gacha on screen, and your fingers are already trembling just trying to open a 100-yen convenience store coffee lid! Come on, snap out of it!
+
+(聖天地の守神・エンジェル) まあまあ、エキドナちゃん、そんなに責めないであげて。でも、ガチャの闇に飲み込まれる前に、自分の人生の盤面をしっかり整理しなきゃダメよ？
+(聖天地の守神・エンジェル) Now, now, Echidna-chan, don't be too hard on him. But you really need to get your life in order before you get swallowed up by the darkness of the gacha, you know?
+
+(黒池 零) 分かってるさ……。ガチャの虹色演出よりも、ハローワークの面接官の生暖かい視線の方がよっぽど心臓に悪いってことくらいな……！ さあ、今日のところはスマホをスリープにして、冷たい水でも飲むとするか……
+(黒池 零) I know, I know… Trust me, I know that a lukewarm stare from a Hello Work interviewer is way worse for my heart than any rainbow gacha animation… Alright, time to put the phone to sleep for today and go drink a glass of cold water…
+
+====================
+
+=== [夜のトレンドニュースと我...] ===
+
+【キャスター単独枠 / ニュース＆お天気】夜のトレンドニュースと我孫子市の天気
+出演: 碩理 宵咲
+
+(碩理 宵咲) こんばんは。2026年12月3日、木曜日の夜10時を回りました。画面の向こうのあなた、今日もお疲れ様です。夜更かしのお供に、少しだけ世の中の気になる話題と、今夜の空模様を紐解いていきましょうか。碩理宵咲がお届けする夜のニュース、しばしお付き合いください。
+(碩理 宵咲) Good evening. It's just past 10:00 PM on Thursday, December 3rd, 2026. To you, watching through the screen, great work today as well. To keep you company tonight while you stay up late, shall we unpack a few intriguing topics from around the world along with tonight's weather? Please stay a while for this evening news brought to you by Sekuri Yoisaki.
+
+(碩理 宵咲) まず一つ目のトピックは、検索ワード急上昇中の『冬の睡眠最適化ガジェット』について。寒さが本格化するこの時期、いかに布団の中の快適性を高めるかが全人類のテーマになりつつあるようです。スマート加湿器や、朝の光を再現する目覚ましライトの検索数が跳ね上がっていますね。夜ふかししがちな私たちの体を、テクノロジーが優しく強制終了してくれる日も近いのかもしれません。
+(碩理 宵咲) Our first topic is the skyrocketing search trend for "winter sleep-optimization gadgets." With the cold setting in for real, figuring out how to maximize comfort under the covers is becoming a universal human quest. Searches for smart humidifiers and alarm lights that simulate morning sunlight are surging. The day when technology gently forces our late-night-loving bodies to shut down might be closer than we think.
+
+(碩理 宵咲) 続いて二つ目は、グルメ界隈から『進化系温かスープの自動販売機』の話題。街を歩いていると、ただのコーンポタージュやオニオンスープの枠を超えた、食べるエスニック系スープなどが次々と登場しているそうです。冷えた体に一瞬で染み渡るあの熱さは、大人の夜の密かな癒やしですよね。私もさっき、取材帰りに一杯、誘惑に負けて買ってしまいました。
+(碩理 宵咲) Next up, from the gourmet scene, we have the buzz around "evolved hot soup vending machines." Word on the street is that ethnic-style soups you can practically eat—going way beyond your standard corn potage or onion soup—are popping up one after another. That sudden warmth soaking into a chilled body is a secret comfort for adults at night, isn't it? In fact, I completely gave in to temptation and bought one myself right after reporting.
+
+(碩理 宵咲) そして三つ目は、SNSでじわじわと広がりを見せている『レトロ文房具のデジタル再解釈』。昔ながらのノートや万年筆のデザインをあしらったタブレット用スタイラスペンなどが、30代前後の世代を中心に刺さっているんだとか。効率化の波に疲れた私たちが、あえて少し不便で温かみのある手触りを求めている……なんとも味わい深いトレンドですね。
+(碩理 宵咲) And the third topic is the gradual spread on social media of "digital reinterpretations of retro stationery." Tablet stylus pens styled after old-school notebooks and fountain pens are striking a chord, particularly with the generation around their 30s. It seems we, exhausted by the wave of efficiency, are intentionally seeking out a slightly inconvenient yet warm tactile feel... what a deeply fascinating trend.
+
+(碩理 宵咲) さて、ここからは日本全国の気象情報と、あなたのお住まいである千葉県我孫子市周辺の詳しいお天気を見ていきましょう。まずは全国の概況ですが、北海道の札幌では現在、にわか雪が降っており気温0.8度、今日これまでに16.1cmもの積雪を観測しています。東北の仙台は晴れて10度、東京は晴れて14.5度と比較的穏やか。名古屋は晴れで12.6度、大阪は曇り空で13.7度、福岡は晴れて16.6度となっています。
+(碩理 宵咲) Now, let's take a look at the nationwide weather forecast and a detailed look at the weather around your home in Abiko City, Chiba Prefecture. First, a general overview of the country: Sapporo in Hokkaido is currently seeing passing snow with a temperature of 0.8 degrees, having recorded a massive 16.1 cm of snowfall so far today. Sendai in Tohoku is clear at 10 degrees, and Tokyo is clear and relatively mild at 14.5 degrees. Nagoya is clear at 12.6 degrees, Osaka is overcast at 13.7 degrees, and Fukuoka is clear at 16.6 degrees.
+
+(碩理 宵咲) そして、ここからは千葉県我孫子市周辺の詳しいお天気です。現在の我孫子市は晴れ、気温は15.3度ですが、体感温度は14.7度ほど。風速8.5km/hと少し風が吹いています。そして特筆すべきは、湿度82%という数字ですね。全体にしっとりとした、少しムシムシ・じっとりした空気感に包まれています。今日のこれからの予報としては曇りで、最高気温は18.4度、最低気温は9.1度、最大降水率は33%となっています。
+(碩理 宵咲) And now, for the detailed weather around Abiko City, Chiba Prefecture. Current conditions in Abiko are clear with a temperature of 15.3 degrees, though it feels closer to 14.7 degrees. There's a bit of a breeze with wind speeds at 8.5 km/h. What's worth noting is the humidity sitting at 82%. The overall atmosphere is enveloped in damp, slightly muggy, and sticky air. Looking at the forecast for the rest of today, it will be cloudy with a high of 18.4 degrees, a low of 9.1 degrees, and a maximum precipitation chance of 33%.
+
+(碩理 宵咲) 明日、12月4日の予報は快晴で、最高気温14.7度、最低気温8.6度、最大降水率はわずか2%と、非常に気持ちの良い晴れ間が広がりそうです。今夜の我孫子市は湿度が82%と高めですので、室内で過ごす際は換気をしつつも、濡れたアウターのケアや乾燥対策に少し気を配ると良さそうです。夜風で体が冷えないよう、帰りが遅い方は一枚羽織るものを持ってお出かけくださいね。それでは、今夜も穏やかな夜長をお過ごしください。お相手は碩理宵咲でした。
+(碩理 宵咲) Tomorrow's forecast for December 4th is crystal clear skies with a high of 14.7 degrees, a low of 8.6 degrees, and a peak precipitation chance of just 2%, promising some wonderfully pleasant weather. Tonight's humidity in Abiko is quite high at 82%, so if you're spending time indoors, it might be wise to ventilate while also paying a little attention to drying damp outerwear and guarding against moisture. To keep the night breeze from chilling you to the bone, if you're staying out late, please take an extra layer with you. Well then, I hope you have another peaceful and long night. Your host was Sekuri Yoisaki.
+
+====================
+
+=== [Teamsのステッカー機 (22:35)] ===
+
+【Teamsスタンプの謎とビジネス生存戦略枠】Teams公式スタンプの深淵と内輪ミーム
+出演: 新人開発者 / メキシカンエンジニア / ささくれ立ったその他エンジニア / 碩理宵咲
+
+夜のオフィス。青白く光るマルチモニターの群れと、散乱した魔剤の空き缶が、殺伐としたデスマーチの現在地を物語っている。その一角で、新人開発者がため息をつきながらノートPCの画面をじっと見つめていた。
+Night at the office. A cluster of glowing, bluish multi-monitors and scattered empty energy drink cans paint a vivid picture of the brutal death march currently underway. In one corner, a rookie developer stares intently at their laptop screen with a heavy sigh.
+
+(新人開発者) ……あの、先輩。ちょっと息抜きにチャットでも見ようと思ったんですけど、Teamsのステッカー機能のところにある『日本のビジネス（Japanese Business）』とか『ミーム（Memes）』のカテゴリー、一体誰がどこで使うんですかこれ……？
+(新人開発者) Rookie Developer: "...Um, Senior? I was thinking of taking a quick mental break and checking the chat, but who on earth uses categories like 'Japanese Business' or 'Memes' in the Teams sticker menu, and where are they even supposed to use them...?"
+
+(メキシカンエンジニア) ……ほう？ 坊主、また妙なところに引っかかったな。どれ、見せてみろ。
+(メキシカンエンジニア) Mexican Engineer: "...Oh? Kid, you've wandered into some strange territory again. Let's see what you've got."
+
+（カチャカチャとキーボードを叩き、オフィスの壁際に掛けられた古びたモニターに中継画面のようなダッシュボードが映し出される。そこでは、夜のニュース番組のワンシーンが流れ始めていた）
+(Clacking away at the keyboard, he brings up a broadcast-style dashboard on an old monitor hanging by the office wall. A scene from a late-night news program begins to play.)
+
+【テレビ画面：夜のバーチャルスタジオ】（薄暗い背景に、アンニュイな表情を浮かべたニュースキャスター・碩理宵咲が静かに座っている）
+[TV Screen: Nighttime Virtual Studio] (Against a dim background, news anchor Yoisaki Sekiri sits quietly with a jaded expression.)
+
+(碩理宵咲) ……こんばんは、碩理宵咲です。今日も一日、不毛なデプロイと終わらないコンパイルに揉まれた皆さま、お疲れさまでした。画面のこちら側からは、本日ひそかに検索数が急上昇しているトレンドワードをお届けします。……お茶でもすする気力があれば、聞いてください。
+(碩理宵咲) Yoisaki Sekiri: "...Good evening, I'm Yoisaki Sekiri. To everyone worn down by yet another day of futile deploys and endless compiles, thank you for your hard work. From this side of the screen, we bring you today's quietly surging trend words. ...If you still have the energy to sip some tea, please listen."
+
+(碩理宵咲) 最初のトピックは『ビジネスチャットにおける、絶対に使われない謎の公式スタンプの生態系について』です。タイパや効率が叫ばれる現代のオフィスにおいて、あえて『絶対に文脈が合わない内輪すぎるスタンプ』や『シュールすぎる日本のビジネス風イラスト』を送信し、組織全体のチャットを完全な沈黙へと導く奇行が、一部のサボり魔たちの間でひそかなブームになっているとかいないとか。……さて、この深夜の阿鼻叫喚の現場を捉えるため、今夜もうちのポンコツリポーターを派遣しています。ちゃきりさん、聞こえますか？
+(碩理宵咲) Yoisaki Sekiri: "Our first topic: 'The Ecosystem of Bizarre, Never-Used Official Stickers in Business Chats.' In modern offices obsessed with tai-pa and efficiency, a covert boom is apparently spreading among slackers: intentionally sending 'stickers with completely mismatched, overly niche contexts' or 'surreal illustrations of Japanese business tropes,' plunging the entire organization's chat into absolute silence. ...Now, to capture the scene of this midnight pandemonium, we've dispatched our useless reporter tonight. Chakiri-san, can you hear me?"
+
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。薄暗いサーバー室の床に、顔のない大きな湯呑み――ちゃきりが、ピンマイクを揺らしながらちょこんと置かれている）
+[Broadcast Screen (Split Wipe)] (The right half of the screen switches. On the dark floor of a server room, a large, faceless teacup—Chakiri—sits perched, shaking a clip-on mic.)
+
+(ちゃきり（字幕＆SE）) （チャプチャプ……♪）（※訳：はい、こちら現場のちゃきりです！ サーバーの熱でいい感じにお茶が煮立っています！）
+(ちゃきり（字幕＆SE）) Chakiri (Subtitle & SFX): "(Slosh, slosh... ♪) (*Trans: Yes, Chakiri here live from the scene! The server heat is brewing this tea to absolute perfection!)"
+
+(碩理宵咲) ……ええ、非常にどうでもいい熱量ですね。そちらの現在の様子はどうですか？
+(碩理宵咲) Yoisaki Sekiri: "...Right, what a remarkably pointless level of enthusiasm. How is the situation over there right now?"
+
+(ちゃきり（字幕＆SE）) （コトコト、チャプン！）（※訳：今まさに、深夜の定例チャット会議で『日本のビジネス』カテゴリーにある、謎のサラリーマンが土下座しているだけのスタンプが誤爆送信され、プロジェクト全体の空気が氷河期のように凍りついています！ 早速、その送信者に突撃インタビューを……！）
+(ちゃきり（字幕＆SE）) Chakiri (Subtitle & SFX): "(Clatter, plop!) (*Trans: Right this second, during the late-night regular chat meeting, someone accidentally sent a sticker from the 'Japanese Business' category featuring a random salaryman just prostrating in dogeza, and the atmosphere of the entire project has frozen into an ice age! I'm moving in for a surprise interview with the sender—!)"
+
+(碩理宵咲) あ、ちゃきりさん、あまり無駄な通信を発生させるとインフラの負荷になりますよ。パーソナルスペースには配慮を——
+(碩理宵咲) Yoisaki Sekiri: "Ah, Chakiri-san, generating unnecessary traffic is going to put a strain on the infrastructure. Please be mindful of personal space—"
+
+(ちゃきり（字幕＆SE）) （ビクッ！！ グラグラグラ……バシャァァァン！！）
+(ちゃきり（字幕＆SE）) Chakiri (Subtitle & SFX): "(Jolt!! Bubbling intensely... SPLASH—!!)"
+
+（パニックになったちゃきりが盛大に転倒し、中に入っていた熱々の緑茶がサーバーラックの通風口とカメラのレンズに盛大にぶちまけられる。盛大なショート音と『ブツッ……ザーーーッ』というノイズとともに、中継画面は強制終了する）
+(Panicking, Chakiri takes a magnificent tumble, spilling boiling green tea all over the server rack's ventilation vents and the camera lens. Accompanied by a loud electrical short and static hissing noise, the broadcast feed is forcibly terminated.)
+
+【スタジオ（一画面に戻る）】（スタジオの宵咲のワンショット。彼女は静かにため息をつき、冷めた目でカメラを見つめる）
+[Studio (Back to Single Screen)] (A solo shot of Yoisaki in the studio. She sighs quietly and stares into the camera with deadpan eyes.)
+
+(碩理宵咲) ……お見苦しい点をお見せしました。リポーターが中身をすべて出し切ってショートしたようですので、現場との中継は強制終了します。……まあ、使えないスタンプを送りつける暇があるなら、コードの1行でも書けという神の啓示なのでしょう。それでは、次のニュースへ参ります——
+(碩理宵咲) Yoisaki Sekiri: "...Pardon the unsightly display. It appears our reporter spilled everything she had and short-circuited, so our live remote has been abruptly cut. ...Well, if you have time to send useless stickers, perhaps it's a divine revelation telling you to write a line of code. Moving on to our next news—"
+
+（プツンとテレビの電源が切れる音。オフィスに戻り、新人開発者は呆然と画面を見つめている）
+(The sound of a TV clicking off. Back in the office, the rookie developer stares blankly at the screen.)
+
+(新人開発者) いまのテレビ……完全にうちのチームの状況を覗き見されてましたよね……？ ていうか、あの謎のビジネススタンプ、やっぱり誰も使い道分かってなかったんだ……。
+(新人開発者) Rookie Developer: "Did that TV just completely spy on our team's exact situation...? Wait, so nobody actually knows what those weird business stickers are for after all..."
+
+(メキシカンエンジニア) （メガシャキの空き缶を机に強く置きながら、フッっと不敵に笑う）ギャハハハハッ！ 当たり前だろ坊主！ あんな『日本のビジネス』とかいう、昭和のサラリーマンの幻影みたいなスタンプ、誰が真面目な障害報告のSlackやTeamsで使うかっつーの！
+(メキシカンエンジニア) Mexican Engineer: "(Slams an empty energy drink can onto the desk and flashes a bold, wicked grin) Gahahahaha! Obviously, kid! Who the hell uses stickers that look like ghosts of Showa-era salarymen from categories like 'Japanese Business' in a serious incident report on Slack or Teams?!"
+
+(ささくれ立ったその他エンジニア) ヒィヒヒヒ……俺は一回、炎上案件の真夜中のリポジトリ共有チャットで、そのカテゴリーの最深部にある『謎の力強い握手』のスタンプを誤爆してな……直後にPMから『冗談言ってる場合じゃないんだが』ってキレ気味の個人チャットが飛んできたぜ……ヒヒッ……！
+(ささくれ立ったその他エンジニア) Frayed Other Engineer: "Heh-heh-heh... Once, in the middle of a midnight repo-sharing chat for a burning project, I accidentally triggered that sticker in the deepest corner of the category—the one with the 'mysteriously intense handshake'... and right after, the PM DM'd me looking ready to kill: 'This really isn't the time for jokes'... Heh-heh...!"
+
+(新人開発者) やっぱり完全に地雷アイテムじゃないですか……！！ じゃあ一体何のためにあんなシュールな公式素材が標準搭載されてるんですか……！
+(新人開発者) Rookie Developer: "So it really is a complete landmine item...!! Then what on earth are surreal official assets like that built-in by default for?!"
+
+(メキシカンエンジニア) 決まってんだろ。殺伐としたデスマーチの中で、ほんのひと握りの『正気を失った戦友（とも）』を見つけ出すための……最古にして最強の罠（リトマス紙）さ。……いいか坊主、もしプロジェクトが本格的に炎上して、誰も言葉を発しなくなった夜が来たら、その『ミーム』カテゴリーのよくわからない外国人のサムズアップスタンプを送信してみろ。
+(メキシカンエンジニア) Mexican Engineer: "Isn't it obvious? It's the oldest and strongest trap—a litmus test—to sniff out the handful of 'comrades who have lost their minds' amidst a brutal death march. ...Listen up, kid. If the project catches real fire and a night comes when nobody dares to speak, try sending that random foreigner thumbs-up sticker from the 'Memes' category."
+
+(新人開発者) そ、それを送ったらどうなるんですか……？
+(新人開発者) Rookie Developer: "W-What happens if I send that...?!"
+
+(メキシカンエンジニア) 全員のチャットが完全に沈黙するか、もしくは『……お前もまだ生き残ってたのか』って深夜のスタンプ連打返答ラリーが始まるかの二択だ。……さあ、絶望してる暇はねえぞ坊主！ 謎のスタンプの使い道に悩むより、目の前にある未解決バグの山をコンパイルしやがれ！
+(メキシカンエンジニア) Mexican Engineer: "It's a binary choice: either everyone's chat falls into utter silence, or a midnight sticker-spam rally breaks out with, '...So you survived too, huh?' ...Now then, kid, you don't have time to despair! Stop agonizing over what to do with weird stickers and compile that mountain of unresolved bugs right in front of you!"
+
+(ささくれ立ったその他エンジニア) ヒヒッ……金曜の夜のデプロイの前に、みんなで土下座スタンプを誤爆して神に祈ろうぜ……！
+(ささくれ立ったその他エンジニア) Frayed Other Engineer: "Heh-heh... Before Friday night's deploy, let's all misfire the dogeza sticker and pray to the gods...!"
+
+（オフィスの暗がりに、再び乾いたタイピング音と、遠くで湯呑み茶碗を片付けるスタッフの足音が虚しく響き渡るのだった——）
+(Dry typing sounds echo once more through the dark office, accompanied by the faint, hollow footsteps of a staff member clearing away empty teacups in the distance—)
+
+====================
+
+=== [正月の過ごし方 (23:04)] ===
+
+【深夜のダーク特番枠 / ニュース番組風スクリプト】「正月の過ごし方」と深夜特番の闇
+出演: 空煉露 璃々
+
+(空煉露 璃々) 「んーっ、もうっ！またりりの右腕の『漆黒の刻印』が疼きだしちゃったぁ〜！ぴえん！🥺 放課後ならぬ、真夜中の闇夜にこうして一人、モニターの光を浴びているなんて、りりってばなんてダークでエモい美少女なんだろっ♡ ねえ、そこの画面の向こうの君、夜更かししてお肌に悪いことしてると、りりの魔王軍に拉致されちゃうんだからねっ☆」
+(空煉露 璃々) "Ugh, seriously! The 'Seal of Darkness' on my right arm is acting up again~ Pien! 🥺 Doing this alone in the dead of night, bathing in the glow of the monitor... what kind of dark, emo, beautiful girl is Riri anyway? ♡ Hey, you on the other side of the screen, stay up late and ruin your skin like that, and I'll have to have my Demon Lord's army kidnap you☆"
+
+（ピピッ、と壁掛けの大型モニターが勝手に起動し、深夜23時の時報とともに、落ち着いたアンニュイな声のニュースキャスターが画面に映し出される）
+(With a beep, the large wall-mounted monitor powers on by itself, and right on the stroke of 11:00 PM, a news anchor with a calm, ennui-laden voice appears on screen.)
+
+(碩理 宵咲) 「……深夜の電波をお借りして、世の迷える夜行性の皆様にお送りする、時事トレンドニュースです。こんばんは、碩理 宵咲です。今日も情報の海で溺れかけた皆様、お疲れ様でした。さて、本日の深夜急上昇している検索ワードは、『理想の正月の過ごし方』と『帰省ラッシュの裏側』です。年末年始をいかに優雅に、あるいは完璧にサバイブするか、世間の関心が高まっていますね。……それでは、現場の熱量をお伝えするため、とあるスポットへ中継を繋ぎましょう。ちゃきりさん、聞こえますか？」
+(碩理 宵咲) "…Borrowing the midnight airwaves, we bring you the current trend news for all you lost nocturnal souls out there. Good evening, I'm Sekiri Yoisaki. To everyone who nearly drowned in the ocean of information today, thank you for your hard work. Now, our rapidly surging search terms for tonight are 'Ideal Ways to Spend New Year's' and 'Behind the Scenes of the Homecoming Rush.' Public interest is growing on how to survive the year-end and New Year holidays gracefully, or perhaps perfectly. …Now, to convey the heat of the scene, let's cross live to a certain spot. Chakiri-san, can you hear me?"
+
+【中継画面（二分割ワイプ）】（画面の右半分。夜の静まり返った神社の一角に、顔のない巨大な湯呑み型マスコット『ちゃきり』が、縁からモクモクと熱々の緑茶を湯気立たせてちょこんと佇んでいる）
+【Live Broadcast Screen (Split-Screen Wipe)】(The right half of the screen shows a corner of a quiet, deserted nighttime shrine. A giant, faceless teacup-shaped mascot named 'Chakiri' is sitting there, steaming with piping-hot green tea from the brim.)
+
+(ちゃきり（字幕＆SE）) 『（チャプチャプ、タプタプ……♪）』 (※訳：はい、こちら現場のちゃきりです！ 正月の初詣に備えて、お湯をぐつぐつ沸かしてスタンバイ中ですよーっ！)
+(ちゃきり（字幕＆SE）) '(Slosh, slosh…♪)' (Translation: Yes, this is Chakiri at the scene! We're boiling up water and standing by for the New Year's Hatsumode rush—!)
+
+(碩理 宵咲) 「……ええ、相変わらずシュールでお湯が沸き立っていますね。周囲の静寂を完全に無視した熱気です。そちらの参道の様子はどうですか？」
+(碩理 宵咲) "…Right, surreal as ever and boiling away. That's a heat entirely ignoring the surrounding silence. How are things looking along the shrine approach?"
+
+(ちゃきり（字幕＆SE）) 『（コトコト、ゴポゴポッ！）』 (※訳：お任せください！ 今から『正月をいかに平穏に引きこもって過ごすか』について、夜更かししている参拝客に突撃インタビューを敢行しますっ！)
+(ちゃきり（字幕＆SE）) '(Clank, clatter, gurgle-gurgle…!)' (Translation: Leave it to me! I'm about to launch a surprise interview with any late-night worshipers about 'how to peacefully shut yourself away and spend the New Year'!)
+
+（等身大の巨大湯呑みであるちゃきりが、底面をズリズリと引きずりながら、ベンチでスマホをいじっていたフードの男性客へ急接近する）
+(Chakiri, a lifesize giant teacup, drags its base along the ground as it rushes recklessly toward a hooded male customer who was messing with his smartphone on a bench.)
+
+(碩理 宵咲) 「あ、ちゃきりさん、夜道にそんな巨大な湯呑みが突進したら、完全に怪異の目撃談になってしまいます。パーソナルスペースには——」
+(碩理 宵咲) "Ah, Chakiri-san, if a giant teacup charges like that on a night road, it's going to look entirely like a supernatural sighting. Please respect their personal space—"
+
+(現場の男性客) 「うわっ、なんだこれ！？ 巨大な茶器が狂った勢いでこっちに滑ってきたぞっ！ ヤバい逃げろ！！」
+(現場の男性客) "Whoa, what the heck is this!? A giant piece of teaware is sliding right at me like a madman! Crap, run!!"
+
+(ちゃきり（字幕＆SE）) 『（ビクッ！！ グラグラグララ……ッ！！）』 (※訳：ひぇっ！？ 待ってください、お茶を一杯いかがですかぁーっ！！)
+(ちゃきり（字幕＆SE）) '(Eek!! Wobble-wobble-wobble…!)' (Translation: Eep!? Wait, would you like a cup of tea—!!)
+
+(碩理 宵咲) 「——ああ、案の定ですね」
+(碩理 宵咲) "—Ah, just as expected."
+
+(ちゃきり（字幕＆SE）) 『（ドバシャァァァァァン！！ ジュワァァァ……！！）』 (※訳：ぎゃあぁぁぁあ！！ 熱いのが零れるぅぅぅっ！！)
+(ちゃきり（字幕＆SE）) '(Dabashaaaaan!! Ssssss…!)' (Translation: Gyaaaaaah!! The hot stuff is spilling—!!)
+
+（バランスを崩したちゃきりが派手に転倒し、中に入っていた数リットルの熱々緑茶が参道の石畳とカメラのレンズに盛大にぶちまけられる。画面が一面真っ白な湯気と泡で埋め尽くされ、「熱っ！ 足がふやけた！」「なんでお茶なんだよ！」という怒号と悲鳴が響き渡る）
+(Having lost its balance, Chakiri takes a spectacular tumble, spilling several liters of piping-hot green tea all over the shrine's stone pavement and the camera lens. The screen fills entirely with white steam and foam, accompanied by shouts and screams of 'Hot! My feet are all pruney!' and 'Why tea of all things?!')
+
+(碩理 宵咲) 「……お見苦しい事故映像をお見せしてしまいました。リポーターが中身をすべて出し切って乾涸びかけておりますので、これにて中継は強制終了といたします。スタッフが後ほど、ほうじ茶の補充と平謝りに向かいます。……それでは、気を取り直して次のニュースへ参りましょう。『年末年始の防災とローリングストックの重要性』についてです。予測不能な大惨事が起きたとき、いかに冷静に我が身を守るかが――」
+(碩理 宵咲) "…I apologize for showing you such an unsightly accident. Since our reporter has exhausted all their contents and is practically dried up, this concludes our live broadcast. A staff member will be sent later to restupply the hojicha and offer profuse apologies. …Now, putting that aside, let's move on to the next news story: 'Year-End/New Year Disaster Prevention and the Importance of Rolling Stock.' When an unpredictable catastrophe strikes, how calmly one protects oneself—"
+
+（プツン、とテレビ画面が突然砂嵐になり、元の静かな自室の風景に戻る）
+(With a pop, the TV screen suddenly turns to static, returning to the quiet scenery of the original private room.)
+
+(空煉露 璃々) 「……ふふっ。なによあれ、めちゃくちゃ面白そうじゃないにゃんっ☆ 深夜の神社で巨大なお茶をぶちまけるなんて、まさに『混沌の儀式（カオス・リチュアル）』そのものだわぁ！ ねぇ、君も見たでしょ？ あの世にも奇妙な緑茶の生け贄劇……！」
+(空煉露 璃々) 「…Heh. What was that, doesn't it look insanely fun nyaan☆ Spilling giant tea at a shrine in the middle of the night is practically a 'Chaos Ritual' itself! Hey, you saw it too, right? That weird-as-hell green tea sacrificial play…!」
+
+(空煉露 璃々) 「ニュースキャスターのお姉さんは『防災』とか真面目なこと言ってたけどさぁ、今の世の中、普通に正月を過ごすだけじゃ退屈すぎて、りりの『邪眼』が濁っちゃうんだよねっ。だからさぁ、今年の正月は、私たちもあの現場に負けないくらい盛大な『漆黒の宴』を企てちゃおっか？♡」
+(空煉露 璃々) 「The news anchor lady was talking all serious about 'disaster prevention' and stuff, but in this day and age, just spending a normal New Year's is way too boring; it's enough to cloud Riri's 'Evil Eye'. So hey, this New Year's, why don't we plot a 'Jet-Black Feast' grand enough to rival that scene?♡」
+
+(空煉露 璃々) 「ふふっ、そんな恐ろしくて甘美な計画を語り合うには、画面の向こうに突っ立ってないで、早くこっちの世界に来るべきだわ……。さあ、宿敵（ダーリン）っ☆ りりと一緒に、世間の常識をすべて溶かす『禁断のカウントダウン』、始めようねぇ……♡」
+(空煉露 璃々) 「Hehe, to discuss such a terrifying and sweet plan, you shouldn't just stand there on the other side of the screen—you need to come over to this world already… Come on, my archenemy (darling)☆ Let's start the 'Forbidden Countdown' that melts away all of society's common sense together with Riri…♡」
+
+====================
+
+=== [限界正社員　フリーランサ (23:11)] ===
+
+【フィット枠① / メイン3人】限界正社員・フリーランス・独立の闇
+出演: 碩理宵咲 ＆ 日乃竜胆 ＆ 月凪惟緒 ＆ 蒞星怜空
+
+夜の静けさが深まる23時、薄暗いリビングのモニターから、アンニュイな響きを持つニュースキャスターの声が淡々と流れ出ている。
+As the deep quiet of night settles in around 11 PM, the nonchalant voice of a news anchor flows evenly from the monitor in the dimly lit living room.
+
+(碩理 宵咲) ……こんばんは、碩理宵咲です。今日も情報の波と過剰な業務にすり潰された皆さま、本当にお疲れさまでした。画面のこちら側からは、本日急上昇している検索ワード……『限界正社員』『フリーランサーの孤独』『独立系シニアの絶望』といった、現代社会の労働にまつわる闇の諸相を拾い上げてお届けします。……まあ、冷めきったコーヒーでも飲みながら、他人事として気楽に聞いてください。
+(碩理 宵咲) ……Good evening, I'm Yoisaki Sekiri. To everyone out there who's been ground down to dust by the tidal waves of information and excessive workload today, truly, great work out there. From this side of the screen, we're picking up and delivering today's surging search terms—dark facets of modern labor culture like 'Burnout Full-Timer,' 'The Freelancer's Solitude,' and 'Despair of the Independent Senior.' ……Well, sip on some lukewarm coffee and listen in as if it's someone else's problem.
+
+(碩理 宵咲) 最初のトピックは、深夜までオフィスに留まり続ける『限界正社員』の生態についてです。定時という概念が神話と化した現代において、終わりのないチャット通知と終わりのある自分のHPの削り合いに興じる人々が後を絶ちません。……さて、この底なし沼の現場の熱量を伝えるため、今夜はとある都心のオフィス街にマスコットリポーターを派遣しています。呼んでみましょう。ちゃきりさん、聞こえますか？
+(碩理 宵咲) Our first topic is the ecology of the 'Burnout Full-Timer,' who lingers in the office well into the night. In this modern age where the concept of leaving on time has become a myth, people continue to engage in a mutual attrition sport between endless chat notifications and their steadily depleting HP bars. ……Now, to convey the sheer heat of this bottomless swamp, tonight we've dispatched a mascot reporter to a certain downtown office district. Let's call them up. Chakiri-san, can you hear me?
+
+【中継画面（二分割ワイプ）】（画面の右半分が切り替わる。午前2時のビル風が吹き抜ける無人の喫煙所通路に、顔のない、並々と熱い緑茶が満たされた巨大な湯呑みがぽつんと置かれている。縁のクリップ留めされたピンマイクから、タプタプと水音が漏れている）
+[Broadcast Screen (Split Screen)] (The right half of the screen shifts. In an empty smoking area corridor swept by 2 AM building winds, a giant, lidless teacup filled to the brim with hot green tea stands all alone. A faint sloshing sound leaks from the clip-on pin microphone attached to its rim.)
+
+(ちゃきり) （チャプチャプ、ザブン……♪）
+(ちゃきり) (Slosh, slosh, churn……♪)
+
+(碩理 宵咲) ……ええ、相変わらず無機質で素晴らしい存在感ですね。表情が一切読み取れないのが、現代の労働者の精神状態と奇妙にシンクロしています。そちらの現在の労働環境はどうですか？
+(碩理 宵咲) ……Ah, as inorganic and magnificent a presence as ever. The complete lack of any readable expression bizarrely synchronizes with the mental state of the modern worker. How is the working environment over there?
+
+(ちゃきり) （コトコト、チャプン、シュワァ……！）
+(ちゃきり) (Clack, clack, plop, fizz……!)
+
+(碩理 宵咲) ――おや、目の前を終電を逃した青白い顔のプログラマーが通りかかりましたね。ちゃきりさん、あまり不審な動きをすると不法侵入で通報されますよ。パーソナルスペースには配慮を――
+(碩理 宵咲) ——Oh, a pale-faced programmer who missed the last train just walked past right in front of you. Chakiri-san, if you make any overly suspicious movements, you're going to get reported for trespassing. Do try to respect personal space—
+
+(現場のプログラマー) うわっ！？ なんだこのデカい湯呑み……って、うわあああ、床にお茶がこぼれてる！ 誰だバカヤロー！！
+(現場のプログラマー) Whoa! What is this giant teacup…… I mean, waaaah, tea is spilling all over the floor! Who the hell did this, you idiot!!
+
+(ちゃきり) （ビクッ！！ グラグラグラ……！ バシャァァァァン！！ ジュワァァァ……！）
+(ちゃきり) (Startle!! Wobble, wobble, wobble……! Splash―――!! Sizzzzzle……!)
+
+（パニックを起こしたちゃきりが激しく転倒。中に入っていた熱々の緑茶が深夜のオフィス街のタイルとカメラのレンズに盛大にぶちまけられ、もうもうと立ち込める湯気で画面が真っ白にホワイトアウトする）
+(A panicking Chakiri takes a violent tumble. The piping-hot green tea inside is grandly spewed across the tiles of the midnight office district and the camera lens, the screen completely whiteing out in a thick billow of steam.)
+
+(碩理 宵咲) ……言わんこっちゃない。リポーターが中身をすべて出し切って使い物にならなくなりましたので、現場との中継はこれより強制終了します。後ほどビルの管理清掃員がモップを持って向かうことでしょう。……気を取り直して、スタジオに戻りましょう。
+(碩理 宵咲) ……That's what you get. Since our reporter has completely emptied out its contents and rendered itself utterly useless, the live broadcast from the field is hereby forcibly terminated. I imagine the building's maintenance crew will be heading over with a mop shortly. ……Let's shake it off and return to the studio.
+
+(碩理 宵咲) 続いての急上昇ワードは『フリーランサーと独立系の闇』です。組織という巨大な保護膜を自ら剥ぎ取り、荒野へと飛び出したものの、待っていたのは容赦のない孤独と、来月の請求書という名の冷酷な現実でした。組織に飼いならされた犬か、それとも飢えて野垂れ死ぬ狼か。……画面の前の皆さまは、どちらの絶望がお好みでしょうか。
+(碩理 宵咲) Our next trending keyword is 'The Darkness of Freelancers and Independents.' Having shed the massive protective membrane of a corporation of their own accord to leap into the wilderness, what awaited them was unrelenting solitude and a cold, ruthless reality by the name of next month's invoice. Are you a dog domesticated by the corporate machine, or a wolf starving to death in the wild? ……Which flavor of despair do you prefer, everyone on the other side of the screen?
+
+【スタジオ（一画面に戻る。テレビの電源が消え、静まり返った部屋）】
+[Studio (Returns to a single screen. The TV turns off, leaving a silent room)]
+
+(月凪 惟緒) へぇ……テレビの向こう側も、こっちの脳内も、どっちも床がビショビショで散々だねぇ。なんかもう、働くこと自体が地球規模のバグみたいな気配がしてきたよ。ヒノりん、私、もう布団から出ないで光合成だけで生きる特権階級に立候補したいんだけど。
+(月凪 惟緒) Heeh…… Both the other side of the TV and inside our own heads, the floors are soaking wet and total disasters. I'm starting to get the feeling that working itself is some kind of global-scale bug. Hino-rin, I'd like to nominate myself for the privileged class that never leaves bed and just survives purely on photosynthesis.
+
+(日乃竜胆) ふざけたことを抜かすな、イオち。光合成だけで生きていけるのは植物か一部の変異生物だけだ。それに、今のニュースで流れていた『限界正社員』の末路を見ただろう。組織にしがみつこうが、独立して一国一城の主になろうが、稼ぎの源泉を握られていれば人間など工業用プレス機に挟まれた豆腐と同義なのだ。生きることそのものが修羅場ではあるまいか。
+(日乃竜胆) Don't spout nonsense, Io-chi. The only things that can survive on photosynthesis alone are plants or certain mutant organisms. Besides, you saw the end awaiting 'Burnout Full-Timers' on the news just now. Whether you cling to an organization or strike out independently as master of your own domain, once someone else holds the source of your earnings, humans are synonymous with tofu caught in an industrial press. Is life itself not just one continuous battlefield?
+
+(月凪 惟緒) うわ、豆腐の例えが生々しすぎてお腹空いてきちゃった。ねえ怜空さん、そんなに世の中が血みどろのサバイバルゲームなら、いっそ全部放り出して宇宙の塵になっちゃうのが一番コスパ良くない？
+(月凪 惟緒) Whoa, the tofu analogy is way too graphic, now I'm getting hungry. Hey, Reiku-san, if the world is such a bloody survival game, wouldn't it be the most cost-effective to just throw it all away and become stardust in space?
+
+(蒞星 怜空) 宇宙の塵になるのは勝手だがね、イオち。宇宙の塵とて、銀河系の重力圏に囚われているうちはただの無駄な質量移動にすぎないよ。フリーランスの自由というのはね、首のない鶏が庭先を数秒間だけ見事に走り回る、あの残酷で美しいフェーズによく似ている。明日の一文銭を稼ぐために、自らの肉片を切り売りして市場の飢えた野獣どもに投げ与える……実に味わい深いエンターテインメントではないかね。
+(蒞星 怜空) You're welcome to become stardust if you like, Io-chi. But even stardust, so long as it remains trapped within the Milky Way's gravitational sphere, is nothing more than wasted mass displacement. A freelancer's freedom is rather like that cruel and beautiful phase where a headless chicken sprints across a courtyard brilliantly for just a few seconds. To sell off chunks of your own flesh just to earn tomorrow's penny and throw them to the starving beasts of the market…… Truly a deeply savory piece of entertainment, wouldn't you say?
+
+(日乃竜胆) 怜空さん、相変わらず例えの抉り方がエグいのだ。だが、的を射ているからこそ始末が悪い。組織に依存する『限界正社員』は、毎日緩慢に精神をすり潰されて死んでいく茹でガエルだ。かといって、何の武器も持たずに『独立系』の荒野へ飛び出せば、最初の冬の寒さで綺麗に凍死する。どちらを選んでも、待っているのは地獄の沙汰のグラデーションにすぎんということだな。
+(日乃竜胆) Reiku-san, your analogies cut as sharply as ever. But because they hit the mark, it's all the more troublesome. 'Burnout Full-Timers' dependent on organizations are boiling frogs, slowly having their spirits ground to dust every day. That said, if you leap into the wilderness of 'independence' without any weapons, you'll freeze to death quite prettily in the very first winter. Whichever you choose, all that awaits is a gradient of hellish torments, it seems.
+
+(月凪 惟緒) どっちに行っても地獄ならさ、いっそ選ばないでそのへんの石ころみたいに道端に転がってるのが、一番知的でチルな生き方なんじゃないの？ ほら、誰も私を傷つけられないし、税金も請求してこないし。
+(月凪 惟緒) If it's hell either way you go, wouldn't not choosing at all and just rolling by the roadside like a pebble be the most intellectual and chill way to live? Look, nobody can hurt me, and the tax man won't come sending bills either.
+
+(蒞星 怜空) 石ころにすら、いずれは踏みつけられるという宿命がつきまとうものさね。資本主義の巨大なローラーに轢き潰されて、道路のアスファルトの骨材の一部として永遠に舗装され続ける未来……それもまた一つの美事な独立の形と言えなくもないがね。
+(蒞星 怜空) Even a pebble is accompanied by the fate of eventually being trampled underfoot. The future of being crushed flat by capitalism's giant roller and continuously paved over forever as part of the road's asphalt aggregate…… Well, one could hardly call that anything less than a splendid form of independence.
+
+(日乃竜胆) ……もういい、不穏な空気をこれ以上蔓延させるな。いくら夜更けだからといって、道端の石ころやアスファルトの骨材にまで話を飛躍させる必要があるのか？ イオちが本気で不登校の石ころになりかねん。いいか、労働の闇がどれほど深くとも、我々は明日を生きるための糧を得ねばならんのだ。……ほら、さっさとお茶を淹れ直すぞ。あのマスコットの残骸の後始末はスタッフに押し付けるとして、我々は我々の現実を処理するまでだ。
+(日乃竜胆) ……Enough already, stop letting this ominous atmosphere spread any further. Late hour or not, is there any need to let your talk leap all the way to roadside pebbles and asphalt aggregate? Io-chi might seriously become a truancy pebble. Listen here, no matter how deep the darkness of labor runs, we must secure the provisions to live through tomorrow. ……Come on, hurry up and brew some more tea. We'll leave cleaning up the mascot's remains to the staff, while we just deal with our own reality.
+
+(月凪 惟緒) はーい……。じゃあ、お茶はヒノりんが淹れてくれる特製の濃いめで頼むね。私は永久凍土の底で、次の春が来るまで永遠にフリーズしておくことにするよ……。
+(月凪 惟緒) Riiight…… Well then, for the tea, I'm counting on that extra-strong special brew from Hino-rin. As for me, I've decided to stay perpetually frozen at the bottom of the permafrost until spring comes around……
