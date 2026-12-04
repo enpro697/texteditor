@@ -8964,21 +8964,23 @@ Chiikawa: "U... Waaaaa...! (Tries to imitate headbanging, almost hurts his neck,
 Patrol Lamp Man: "Beeeep! B-b-b-beeeep!! 🚨 (Amidst blaring sirens, he rounds up all the girls judged 'Guilty' in one fell swoop and hauls them away)"
 My Melody: "Did everyone understand? 'Yurufuwa' isn't a magic word for running away from your own responsibilities♡ Truly yurufuwa people don't cause trouble for others, and they don't tear themselves to pieces. Melody will continue keeping a very strict eye on things♡ Well then, bye-bye~♪"
 
-
 ---
 
+### 【妖精島・研究の森の怪談】〜魔道と搾取のネスト〜
 
-**【妖精島・研究の森の怪談】〜魔道と搾取のネスト〜**
+### [Elf Island: Ghost Stories of the Forest of Research] ~A Nest of Sorcery and Exploitation~
 
-**[Ghost Stories of Elfhelm's Forest of Research] ~A Nest of Sorcery and Exploitation~**
+暗く湿った大樹の根元。
 
-暗く湿った大樹の根元。青白く光る妖精の鱗粉だけが、僅かな光源だった。
+At the dark, damp roots of a massive tree.
 
-At the roots of a dark, damp giant tree. Only the pale-blue glowing scales of fairies served as a faint light source.
+青白く光る妖精の鱗粉だけが、僅かな光源だった。
+
+Only the pale-blue glowing scales of fairies served as a faint source of light.
 
 壁一面に積まれた未解読の魔道書（論文）と、乾ききったインクの匂い。
 
-Undeciphered grimoires (thesis papers) piled across an entire wall, and the scent of bone-dry ink.
+Undeciphered grimoires (thesis papers) stacked across the entire wall, and the smell of dried-out ink.
 
 そこへ、真新しいローブに身を包んだ少女が足を踏み入れる。
 
@@ -8986,13 +8988,13 @@ Into that place stepped a young girl clad in a brand-new robe.
 
 ---
 
-### シールケの「闇堕ち前の研究の森」
+**シールケの「闇堕ち前の研究の森」**
 
-### Schierke's "Forest of Research Before Falling into Darkness"
+**Schierke's "Forest of Research Before Falling into Darkness"**
 
 「素晴らしい……ここが、選ばれた者のみが足を踏み入れることを許されるという『研究の森』なのですね」
 
-"Wonderful... So this is the 'Forest of Research,' where only the chosen few are permitted to set foot."
+"Wonderful... So this is the 'Forest of Research,' where only the chosen ones are permitted to set foot."
 
 シールケは、目を輝かせていた。
 
@@ -9000,25 +9002,13 @@ Schierke's eyes were sparkling.
 
 彼女の視線の先にあるのは、魔道の深淵、果てしない真理の探求という純粋な希望の光だ。
 
-Beyond her gaze lay the abyss of sorcery, a pure light of hope known as the endless pursuit of truth.
+At the end of her gaze lay the abyss of sorcery—the pure light of hope known as the endless pursuit of truth.
 
 ---
 
-「フローラ様のもとで基礎を学びましたが、ここでならさらに高次な魔法体系の証明ができるはずです。
+「フローラ様のもとで基礎を学びましたが、ここでならさらに高次な魔法体系の証明ができるはずです。『大学院（アカデミア）』なんて厳格な名前だと私には分不相応ではないかと怖気付いてしまいましたが……『研究の森』だなんて、なんて優しく、開かれた場所なのでしょう。ここで、魔道の発展に一生を捧げたい。大導師（教授）たちと議論を交わし、世界を識るための杖を振るうのです」
 
-"I learned the fundamentals under Mistress Flora, yet here I should be able to prove even higher-order magical systems.
-
-『大学院（アカデミア）』なんて厳格な名前だと私には分不相応ではないかと怖気付いてしまいましたが……『研究の森』だなんて、なんて優しく、開かれた場所なのでしょう。
-
-A strict name like 'Graduate School (Academia)' made me shrink back, wondering if it was beyond my station... yet calling it the 'Forest of Research'—what a gentle, open place it must be.
-
-ここで、魔道の発展に一生を捧げたい。
-
-Here, I wish to dedicate my entire life to the advancement of sorcery.
-
-大導師（教授）たちと議論を交わし、世界を識るための杖を振るうのです」
-
-Engaging in debates with the Grand Mages (professors), and wielding my staff to understand the world."
+"I learned the basics under Mistress Flora, yet here I should be able to prove an even higher-order system of magic. A strict name like 'Graduate School (Academia)' made me shrink back, wondering if it was beyond my station... but 'Forest of Research'—what a gentle, open place that sounds like. Here, I wish to devote my entire life to the advancement of sorcery. I will engage in discussions with the Grand Masters (Professors) and wield my staff to comprehend the world."
 
 彼女の抱く「研究の森」は、知のユートピアだった。
 
@@ -9026,21 +9016,21 @@ The "Forest of Research" she envisioned was a utopia of intellect.
 
 才能ある者が正当に評価され、魔法という名の学問が、清廉潔白に世界を照らす場所。
 
-A place where the talented are fairly evaluated, and the discipline called magic illuminates the world in pure, unblemished integrity.
+A place where the talented are fairly evaluated, and the discipline called magic illuminates the world with purity and integrity.
 
 ---
 
-### モルダの「闇に染まった研究の森」
+**モルダの「闇に染まった研究の森」**
 
-### Morda's "Forest of Research Dyed in Darkness"
+**Morda's "Forest of Research Dyed in Darkness"**
 
 「……プッ、あっははははは！」
 
-"...Pfft, ahahahahaha!"
+"...Pfft, ahahahaha!"
 
 暗がりから、下品な笑い声が響いた。
 
-From the gloom echoed a vulgar laugh.
+From the gloom, a vulgar laugh echoed out.
 
 使い古されたボロボロのローブ、目の下には消えない隈。
 
@@ -9048,39 +9038,23 @@ A worn-out, tattered robe, and indelible dark circles beneath her eyes.
 
 だらしなく足を投げ出して座る不良魔女、モルダが、煙管のような杖から紫色の煙を吐き出した。
 
-Morda, the delinquent witch sitting sloppily with her legs stretched out, exhaled purple smoke from a staff resembling a smoking pipe.
+Morda, the delinquent witch sitting with her legs sprawled out sloppily, exhaled purple smoke from her pipe-like staff.
 
 ---
 
-「あんた、最高だね。純粋培養もそこまでいくと腹が痛いよ。
+「あんた、最高だね。純粋培養もそこまでいくと腹が痛いよ。……『研究の森』？ そりゃあ上手い言い換えだ。昔は『魔道大学院』なんて仰々しい名前だったせいで、びびって誰も来なかったからな。お偉いさんたちがガキを騙すためにポップな名前に変えただけさ」
 
-"You're the best, ya know that? Pure-bred naivety taken that far makes my stomach hurt.
-
-……『研究の森』？ そりゃあ上手い言い換えだ。
-
-...'Forest of Research'? Now that's a clever euphemism.
-
-昔は『魔道大学院』なんて仰々しい名前だったせいで、びびって誰も来なかったからな。
-
-Back in the day, because it had a pompous name like 'Graduate School of Sorcery,' everyone got scared off and nobody came.
-
-お偉いさんたちがガキを騙すためにポップな名前に変えただけさ」
-
-The higher-ups just changed it to a catchy name to trick kids into joining."
+"You're hilarious. Pure-bred naivety taken that far makes my stomach hurt. ...'Forest of Research'? Now that's a clever rebranding. Back in the day, it had a grandiose name like 'Graduate School of Sorcery,' and nobody came because they were too scared. The bigwigs just changed it to something catchy to trick kids into signing up."
 
 モルダは、シールケの真新しいローブを値踏みするように見た。
 
-Morda eyed Schierke's brand-new robe as if appraising its worth.
+Morda looked at Schierke's brand-new robe as if appraising its worth.
 
 ---
 
-「いいかい、新入り。あんたが踏み込んだこの森の『怪談』を教えてやるよ。
+「いいかい、新入り。あんたが踏み込んだこの森の『怪談』を教えてやるよ。幽霊や魔物より、ずっとタチの悪いおとぎ話さ」
 
-"Listen up, rookie. I'm gonna tell you the 'ghost stories' of this forest you just stepped into.
-
-幽霊や魔物より、ずっとタチの悪いおとぎ話さ」
-
-Fairy tales way nastier than any ghost or monster."
+"Listen up, rookie. I'm gonna tell you the 'ghost stories' of this forest you just stepped into. They're fairy tales way nastier than any ghost or monster."
 
 モルダはニヤリと笑い、杖の先で地面に魔法陣（グラフ）を描き始めた。
 
@@ -9092,77 +9066,29 @@ Morda grinned wickedly and began drawing a magic circle (a graph) on the ground 
 
 **1. Soul Loans (Scholarships) and Binding Chains**
 
-「まず、この森に入った時点で、あんたは『特別修学資金』っていう血の契約書（ローン）にサインさせられてる。
+「まず、この森に入った時点で、あんたは『特別修学資金』っていう血の契約書（ローン）にサインさせられてる。魔道書を買うため、実験用の触媒を買うため、そしてこの森で息をするためだけに、将来の魔力まで前借りさせられるのさ。いきなり数百万Gの借金からスタートだ。魔法の探求？ その前に、返済の呪いから逃げられない」
 
-"First off, the moment you enter this forest, you're forced to sign a blood contract (loan) called 'Special Educational Funding.'
-
-魔道書を買うため、実験用の触媒を買うため、そしてこの森で息をするためだけに、将来の魔力まで前借りさせられるのさ。
-
-Just to buy grimoires, buy experimental catalysts, and simply breathe in this forest, you're made to borrow against your future magical power in advance.
-
-いきなり数百万Gの借金からスタートだ。
-
-You start right off the bat with millions of Gold in debt.
-
-魔法の探求？ その前に、返済の呪いから逃げられない」
-
-Pursuit of magic? Before that, you can't escape the curse of repayment."
+"First off, the moment you enter this forest, you're made to sign a blood contract (loan) called 'Special Tuition Funding.' Just to buy grimoires, buy experimental catalysts, and breathe in this forest, you're forced to borrow against your future magical power in advance. You start right off the bat with millions of gold in debt. Pursuit of magic? Before that, you can't escape the curse of repayment."
 
 ---
 
 **2. ポスドク（任期付下級導師）という名の使い魔**
 
-**2. Familiars Known as Postdocs (Fixed-Term Junior Mages)**
+**2. Familiars Known as Postdocs (Fixed-Term Junior Masters)**
 
-「で、博士号（ドクター）を取ったらどうなると思う？ 大導師になれる？ 馬鹿言っちゃいけない。
+「で、博士号（ドクター）を取ったらどうなると思う？ 大導師になれる？ 馬鹿言っちゃいけない。待ってるのは『ポスドク』っていう、使い魔以下の奴隷制さ。来る日も来る日も、大導師（ボス）の思いつきの実験のために徹夜で陣を描き、精霊を呼び出す。論文（グリモワール）の第一著者は当然ボス。アタシたちの名前は、せいぜい謝辞の隅っこさ」
 
-"And what do you think happens once you get your Doctorate? Think you can become a Grand Mage? Don't be stupid.
-
-待ってるのは『ポスドク』っていう、使い魔以下の奴隷制さ。
-
-What awaits you is a slave system worse than familiars, called 'Postdoc.'
-
-来る日も来る日も、大導師（ボス）の思いつきの実験のために徹夜で陣を描き、精霊を呼び出す。
-
-Day after day, you pull all-nighters drawing magic circles and summoning spirits for whatever whim of an experiment the Grand Mage (Boss) comes up with.
-
-論文（グリモワール）の第一著者は当然ボス。
-
-Naturally, the first author on the paper (grimoire) is the Boss.
-
-アタシたちの名前は、せいぜい謝辞の隅っこさ」
-
-Our names end up tucked away in the corner of the acknowledgments, at best."
+"And what do you think happens once you get your Doctorate? Think you can become a Grand Master? Don't be stupid. What's waiting for you is a system of slavery worse than being a familiar, called 'Postdoc.' Day in and day out, you pull all-nighters drawing circles and summoning spirits for whatever random experiment the Grand Master (the Boss) comes up with on a whim. Naturally, the first author on the grimoire (paper) is the Boss. Our names end up tucked away in the corner of the acknowledgments, at best."
 
 ---
 
 **3. 絶望の薄給と「将来のなさ」**
 
-**3. Despairingly Low Pay and "Zero Future"**
+**3. Despairingly Low Pay and "Lack of a Future"**
 
-「給料？ 笑わせるな。森のどんぐりを拾って食った方がマシな額しか出ない。
+「給料？ 笑わせるな。森のどんぐりを拾って食った方がマシな額しか出ない。30歳、40歳になっても、数年ごとの『契約更新』に怯えながら、ボスの機嫌を取る。魔法の才能なんて関係ない。いかに助成金（グラント）を引っ張ってこれるか、いかに都合よくタダ働きできるかが全てだ。……で、プロジェクトが終われば、ハイさよなら。森の奥にポイ捨てだ。野垂れ死んだ先輩たちの骨が、この森の土を肥やしてるんだよ」
 
-"Salary? Don't make me laugh. They pay an amount where you'd be better off picking acorns off the forest floor to eat.
-
-30歳、40歳になっても、数年ごとの『契約更新』に怯えながら、ボスの機嫌を取る。
-
-Even when you hit 30 or 40, you're sucking up to the Boss while trembling over 'contract renewals' every few years.
-
-魔法の才能なんて関係ない。
-
-Magical talent has nothing to do with it.
-
-いかに助成金（グラント）を引っ張ってこれるか、いかに都合よくタダ働きできるかが全てだ。
-
-How much grant money you can reel in, and how conveniently you can work for free—that's all that matters.
-
-……で、プロジェクトが終われば、ハイさよなら。森の奥にポイ捨てだ。
-
-...And once the project ends, it's 'bye-bye, see ya.' Dumped like trash deep in the forest.
-
-野垂れ死んだ先輩たちの骨が、この森の土を肥やしてるんだよ」
-
-The bones of seniors who died in the gutter are what fertilize the soil of this forest."
+"Salary? Don't make me laugh. They pay an amount where you'd be better off gathering and eating acorns in the forest. Even when you hit thirty or forty, you're kissing the Boss's ass while trembling over 'contract renewals' every few years. Magical talent doesn't mean squat. All that matters is how much grant money you can pull in and how conveniently you can work for free. ...And once the project ends, bye-bye! You get tossed into the depths of the forest like trash. The bones of our seniors who died in the gutter are what fertilize the soil of this forest."
 
 ---
 
@@ -9170,21 +9096,17 @@ The bones of seniors who died in the gutter are what fertilize the soil of this 
 
 **The Dark Corners Magic Cannot Illuminate**
 
-モルダは自嘲気味に笑い、紫色の煙をシールケの顔に吹きかけた。シールケは咳き込み、その顔は青ざめている。
+モルダは自嘲気味に笑い、紫色の煙をシールケの顔に吹きかけた。
 
-Morda laughed self-deprecatingly and blew purple smoke into Schierke's face. Schierke coughed, her face turning pale.
+Morda laughed self-deprecatingly and blew purple smoke into Schierke's face.
 
-「アタシだってね、昔はあんたみたいに魔法が好きだったさ。純粋に、もっと遠くの真理が見たくてこの組織（森）に残った。
+シールケは咳き込み、その顔は青ざめている。
 
-"Even I used to love magic just like you back in the day. Purely wanting to see truths further beyond, I stayed in this organization (forest).
+Schierke coughed, her face turning pale.
 
-でもね、魔法の光は、この森の『システム』という闇までは照らしちゃくれないんだよ。
+「アタシだってね、昔はあんたみたいに魔法が好きだったさ。純粋に、もっと遠くの真理が見たくてこの組織（森）に残った。でもね、魔法の光は、この森の『システム』という闇までは照らしちゃくれないんだよ。どんなに強力な炎の魔法陣を描けても、明日のパン代と、終わらない借金、そして見えない将来への不安は燃やせない」
 
-But you see, the light of magic won't illuminate the darkness known as this forest's 'system.'
-
-どんなに強力な炎の魔法陣を描けても、明日のパン代と、終わらない借金、そして見えない将来への不安は燃やせない」
-
-No matter how powerful a fire magic circle you draw, it can't burn away tomorrow's bread money, endless debt, or the anxiety of an invisible future."
+"Even I used to love magic just like you back in the day. Purely wanting to see truths further out, I stayed in this organization (forest). But you know, the light of magic won't illuminate the darkness that is this forest's 'system.' No matter how powerful a fire magic circle you can draw, you can't burn away tomorrow's bread money, endless debt, or the anxiety over an invisible future."
 
 モルダは立ち上がり、森の出口――外の世界へと視線を向けた。
 
@@ -9192,29 +9114,17 @@ Morda stood up and turned her gaze toward the exit of the forest—the outside w
 
 ---
 
-「だからアタシは、こんなクソみたいな閉鎖空間（アカデミア）、いつか絶対に抜け出してやるのさ。
+「だからアタシは、こんなクソみたいな閉鎖空間（アカデミア）、いつか絶対に抜け出してやるのさ。外の世界（シャバ）で、もっと自由に、泥臭く生きてやる」
 
-"That's why I swear I'm gonna break out of this shitty closed space (academia) someday.
-
-外の世界（シャバ）で、もっと自由に、泥臭く生きてやる」
-
-Out in the real world (outside), I'll live way freer, even if I have to get my hands dirty."
+"That's why I'm definitely gonna break out of this shitty closed space (Academia) someday. Out in the real world, I'll live way more freely, even if I have to get my hands dirty."
 
 モルダは振り返り、震えるシールケの肩をポンと叩いた。
 
-Morda looked back and gave the trembling Schierke a pat on the shoulder.
+Morda turned back and patted the trembling Schierke's shoulder with a light tap.
 
-「さあて、震えてる暇はないぞ、新入り。
+「さあて、震えてる暇はないぞ、新入り。明日の朝までに、ボスのためにマンドラゴラを1000匹すり潰す単純作業が待ってる。ようこそ、地獄の『研究の森』へ」
 
-"Now then, no time to stand around shivering, rookie.
-
-明日の朝までに、ボスのためにマンドラゴラを1000匹すり潰す単純作業が待ってる。
-
-By tomorrow morning, the grunt work of grinding 1,000 mandragoras for the Boss is waiting for you.
-
-ようこそ、地獄の『研究の森』へ」
-
-Welcome to the hellish 'Forest of Research.'"
+"Now then, no time to stand around shivering, rookie. You've got grunt work waiting—grinding up a thousand mandragoras for the Boss by tomorrow morning. Welcome to the hellish 'Forest of Research.'"
 
 ---
 
@@ -9222,7 +9132,7 @@ Welcome to the hellish 'Forest of Research.'"
 
 ## 【妖精島・研究の森の怪談】〜深淵（アカデミア）に呑まれた者たち〜
 
-## [Ghost Stories of Elfhelm's Forest of Research] ~Those Swallowed by the Abyss (Academia)~
+## [Elf Island: Ghost Stories of the Forest of Research] ~Those Swallowed by the Abyss (Academia)~
 
 数年後。
 
@@ -9230,7 +9140,7 @@ Several years later.
 
 かつて青白く澄んでいた妖精の鱗粉は、徹夜続きの研究奴隷たちが吐き出す濁った煙と、終わらない実験の焦燥という名の瘴気にすっかり覆い隠されていた。
 
-The fairy scales, once clear and pale blue, were now completely obscured by muddy smoke exhaled by sleep-deprived research slaves and a miasma known as the frustration of endless experiments.
+The fairy scales, once pale blue and clear, were now completely obscured by the murky smoke exhaled by sleep-deprived research slaves and a miasma known as the impatience of endless experiments.
 
 ---
 
@@ -9240,47 +9150,35 @@ The fairy scales, once clear and pale blue, were now completely obscured by mudd
 
 「……ったく、どの陣営（ラボ）も腐りきってやがる」
 
-"...Sheesh, every single faction (lab) is completely rotten."
+"...Sheesh, every single camp (lab) is rotten to the core."
 
 モルダは、忌々しげに煙管の煙を吐き出しながら、手元の羊皮紙を丸めて放り投げた。
 
-Exhaling smoke from her pipe in disgust, Morda crumpled the parchment in her hand and tossed it aside.
+Exhaling smoke from her pipe in disgust, Morda crumpled up the parchment in her hand and tossed it aside.
 
 羊皮紙には『民間魔術ギルド（企業）への履歴書』と書かれていたが、大導師（ボス）からの推薦状がないため、またしても書類選考で落とされたのだ。
 
-The parchment read "Resume for Private Sorcery Guild (Corporation)," yet lacking a letter of recommendation from the Grand Mage (Boss), she had once again been rejected at the document screening stage.
+Written on the parchment was "Resume for a Private Sorcery Guild (Corporation)," yet without a letter of recommendation from the Grand Master (the Boss), she had been rejected at the document screening stage once again.
 
 ---
 
-「『研究の森』の掟は絶対だ。ボスの機嫌を損ねれば、この森から出るための推薦状すら貰えない。
+「『研究の森』の掟は絶対だ。ボスの機嫌を損ねれば、この森から出るための推薦状すら貰えない。アタシたちポスドクは、生殺与奪の権を完全に握られたまま、ボスの実績（クレジット）のために魔力を絞りカスになるまで吸い取られる。永遠に続く使い魔生活さ」
 
-"The laws of the 'Forest of Research' are absolute. Offend the Boss, and you won't even get a recommendation letter to leave this forest.
-
-アタシたちポスドクは、生殺与奪の権を完全に握られたまま、ボスの実績（クレジット）のために魔力を絞りカスになるまで吸い取られる。
-
-With the power of life and death held completely over our heads, we postdocs have our magical power sucked dry down to the dregs for the sake of the Boss's track record (credits).
-
-永遠に続く使い魔生活さ」
-
-An eternal life as a familiar."
+"The laws of the 'Forest of Research' are absolute. If you cross the Boss, you won't even get a recommendation letter to leave this forest. With the power of life and death completely in their grip, us postdocs get our magical power sucked dry until we're nothing but squeezed-out dregs, all for the Boss's credit. It's the life of a familiar that goes on forever."
 
 彼女は自嘲するように笑い、重い足取りで研究室（ダンジョン）の奥へと進む。
 
-She laughed self-deprecatingly and trudged with heavy footsteps deeper into the laboratory (dungeon).
+She laughed self-deprecatingly and trudged with heavy steps deeper into the laboratory (dungeon).
 
 ---
 
-「……だが、アタシみたいな『不良』はまだマシなのさ。適当にサボる術を知ってるからな。
+「……だが、アタシみたいな『不良』はまだマシなのさ。適当にサボる術を知ってるからな。本当にこの森の闇が牙を剥くのは、真面目で、純粋で、魔道を心から愛してしまったような……『優秀すぎる器』を持った奴らに対してなんだよ」
 
-"...Still, 'delinquents' like me have it better. Because we know the art of slacking off just enough.
-
-本当にこの森の闇が牙を剥くのは、真面目で、純粋で、魔道を心から愛してしまったような……『優秀すぎる器』を持った奴らに対してなんだよ」
-
-The ones this forest's darkness truly bares its fangs at are the earnest, pure ones who came to love sorcery from the bottom of their hearts... those possessing 'vessels that are too brilliant.'"
+"...Still, a 'delinquent' like me has it easy. I know the art of slacking off just enough. The ones this forest's darkness truly bares its fangs at are the serious, pure-hearted ones who fell genuinely in love with sorcery... the ones with 'vessels too brilliant for their own good.'"
 
 モルダの視線の先には、高く積み上げられた魔道書と、空になった大量の覚醒薬（カフェイン・ポーション）の小瓶に囲まれた一つの影があった。
 
-At the end of Morda's gaze sat a single shadow, surrounded by towering stacks of grimoires and massive quantities of empty stimulant (caffeine potion) vials.
+At the end of Morda's gaze sat a single silhouette surrounded by towering stacks of grimoires and a massive pile of empty stimulant (caffeine potion) vials.
 
 「なぁ、そうだろう？ シールケ」
 
@@ -9293,53 +9191,45 @@ At the end of Morda's gaze sat a single shadow, surrounded by towering stacks of
 ### Schierke's "Forest of Research Dyed in Darkness"
 
 > 「……違う。これではダメです。火の精霊（サラマンダー）の出現確率における有意差が出ません。このままでは今月の進捗報告会（ゼミ）で、大導師様に『君の実験は研究費の無駄だ』と吊るし上げられてしまいます……！」
-> "...No. This won't do. There is no statistically significant difference in the manifestation probability of fire spirits (Salamanders). At this rate, at this month's progress report meeting (seminar), the Grand Mage will string me up and declare, 'Your experiments are a waste of research funds'...!"
+> "...No. This won't do. There's no statistically significant difference in the appearance probability of the Fire Spirits (Salamanders). At this rate, at this month's progress report meeting (seminar), the Grand Master will string me up and say, 'Your experiments are a waste of research funds'...!"
 
 かつて、森の入り口で目を輝かせていた少女の面影は、そこにはなかった。
 
-No trace remained of the young girl whose eyes had once sparkled at the entrance of the forest.
+No trace remained of the girl whose eyes had once sparkled at the entrance of the forest.
 
 シールケの艶やかだった緑の髪は手入れもされずにボサボサに乱れ、大きな瞳の周りには、モルダ以上にどす黒い隈が刻み込まれている。
 
-Schierke's once-glossy green hair was unkempt and disheveled, and etched around her large eyes were dark circles even blacker than Morda's.
+Schierke's once-lustrous green hair was unkempt and wildly tangled, and around her large eyes were etched dark circles even blacker than Morda's.
 
 彼女の純粋な「魔法への愛」は、過酷な業績評価主義（パブリッシュ・オア・ペリッシュ）によって完全に歪められていた。
 
-Her pure "love for magic" had been utterly warped by brutal performance-evaluationism (Publish or Perish).
+Her pure "love for magic" had been completely warped by brutal performance-evaluationism (publish or perish).
 
 ---
 
-「精霊の声を聴く？ 万物の理に触れる？……そんなポエム（定性データ）、なんの役にも立ちません！
+「精霊の声を聴く？ 万物の理に触れる？……そんなポエム（定性データ）、なんの役にも立ちません！ 査読者（レビュアー）を納得させるには、再現性のある定量データが必要なのです！」
 
-"Listening to the voices of spirits? Touching the laws of all creation? ...Such poetry (qualitative data) is completely useless!
-
-査読者（レビュアー）を納得させるには、再現性のある定量データが必要なのです！」
-
-To convince the peer reviewers, we need reproducible quantitative data!"
+"Listen to the voices of the spirits? Touch the laws of all creation? ...Poetry (qualitative data) like that is completely useless! To convince the peer reviewers, we need reproducible quantitative data!"
 
 シールケは血走った目で羽ペンを握りしめ、羊皮紙に狂ったように数式と魔術式を書き殴る。
 
-Gripping a quill with bloodshot eyes, Schierke frantically scribbled mathematical equations and magical formulas onto the parchment.
+With bloodshot eyes, Schierke gripped her quill tightly and frantically scribbled mathematical formulas and magic equations across the parchment.
 
 彼女が現在証明しようとしているのは、精霊から抽出する魔力エネルギーの総量を示す以下の式だ。
 
-What she was currently trying to prove was the following equation representing the total amount of magical energy extracted from spirits:
+What she was currently attempting to prove was the following formula representing the total amount of magical energy extracted from spirits:
 
 $$E_{total} = \int_{0}^{t} \left( \alpha \cdot \nabla \times \mathbf{M} - \beta \frac{\partial \mathbf{S}}{\partial t} \right) dt$$
 
 (※ Mは魔力場、Sは精霊の霊的疲労度、α, βは触媒による係数)
 
-*(Note: M is the magical field, S is the spiritual fatigue of the spirit, and α, β are catalyst coefficients)*
+(*Note: $\mathbf{M}$ is the magical field, $\mathbf{S}$ is the spiritual fatigue of the spirits, and $\alpha, \beta$ are catalyst coefficients.)
 
 ---
 
-「効率です！ もっと効率よく、精霊たちから魔力を搾り取らなければ！ データ（N数）が足りないのです。
+「効率です！ もっと効率よく、精霊たちから魔力を搾り取らなければ！ データ（N数）が足りないのです。フローラ様……教えてください、どうすれば『インパクト・ファクター（魔界影響指数）』の高い学術誌に論文を通せるのですか……っ！」
 
-"Efficiency! We must squeeze magical power out of the spirits even more efficiently! We don't have enough data (sample size N)!
-
-フローラ様……教えてください、どうすれば『インパクト・ファクター（魔界影響指数）』の高い学術誌に論文を通せるのですか……っ！」
-
-Mistress Flora... please tell me, how can I get my paper accepted into an academic journal with a high 'Impact Factor (Astral Influence Index)'...?!"
+"Efficiency! We must squeeze magical power out of the spirits even more efficiently! Our sample size ($N$) isn't big enough. Mistress Flora... please tell me, how can I get a paper accepted into an academic journal with a high 'Impact Factor (Astral Influence Index)'...?!"
 
 彼女はもはや、森の美しさにも、魔法の神秘にも興味はない。
 
@@ -9347,31 +9237,23 @@ She no longer held any interest in the beauty of the forest or the mysteries of 
 
 頭の中にあるのは、「次の助成金（グラント）の締め切り」**と、**「査読者2からの理不尽なリジェクト理由への反論コメント」だけだ。
 
-All that occupied her mind were **"the deadline for the next research grant"** and **"rebuttal comments against Reviewer 2's unreasonable grounds for rejection."**
+All that occupied her mind were **"the deadline for the next grant application"** and **"rebuttal comments against Reviewer 2's unreasonable grounds for rejection."**
 
 ---
 
 モルダが溜息をついてシールケの肩に触れようとすると、彼女はビクッと身をすくませ、虚ろな目で振り返った。
 
-When Morda sighed and reached out to touch Schierke's shoulder, she flinched violently and looked back with hollow eyes.
+When Morda let out a sigh and reached out to touch Schierke's shoulder, she flinched violently and looked back with hollow eyes.
 
-「あ、モルダさん……すみません、今日のマンドラゴラのすり潰し、まだ終わってなくて。
+「あ、モルダさん……すみません、今日のマンドラゴラのすり潰し、まだ終わってなくて。でも大丈夫です、あと3徹すれば、来期の予算獲得のための申請書も書き終わりますから。私、やれます。私、優秀な研究者になりますから……だから、私から『研究』を奪わないで……」
 
-"Ah, Miss Morda... I'm sorry, I haven't finished grinding today's mandragoras yet.
-
-でも大丈夫です、あと3徹すれば、来期の予算獲得のための申請書も書き終わりますから。
-
-But it's okay—if I pull three more all-nighters, I'll finish writing the grant application for next term's budget too.
-
-私、やれます。私、優秀な研究者になりますから……だから、私から『研究』を奪わないで……」
-
-I can do it. I'll become an outstanding researcher... so please, don't take 'research' away from me..."
+"A-Ah, Morda-san... I'm sorry, I still haven't finished grinding today's mandragoras. But it's okay, if I pull three more all-nighters, I'll finish writing the application for next term's budget acquisition too. I can do it. I'll become an outstanding researcher... so please, don't take 'research' away from me..."
 
 ---
 
 モルダは無言で、シールケの頭にポンと手を置いた。
 
-Without a word, Morda gently placed her hand on Schierke's head.
+Without a word, Morda placed her hand gently on top of Schierke's head.
 
 魔法の真理を追う場所であったはずの「研究の森」。
 
@@ -9379,15 +9261,15 @@ The "Forest of Research," which was supposed to be a place to pursue the truths 
 
 しかし、その深淵はあまりにも深く、純粋な光を放つ者ほど、その光を搾取され、やがては自らが最も深い闇の一部となってしまうのだ。
 
-Yet its abyss was far too deep; the purer the light someone emitted, the more that light was exploited, until eventually they themselves became a part of the deepest darkness.
+Yet its abyss was far too deep; the purer the light someone emitted, the more their light was exploited, until eventually they themselves became part of the deepest darkness.
 
 「……休め、シールケ。今日はアタシが、代わりに陣を描いておくから」
 
-"...Get some rest, Schierke. I'll draw the magic circles for you today."
+"...Get some rest, Schierke. I'll draw the circles in your place today."
 
 モルダの言葉も、すでに統計データと論文のプレッシャーに脳を焼かれたシールケの耳には、届いていないようだった。
 
-Yet Morda's words did not seem to reach Schierke's ears, her brain already burned out by statistical data and the pressure of publishing papers.
+Even Morda's words no longer seemed to reach the ears of Schierke, whose brain had already been burned out by statistical data and the pressure of publishing papers.
 
 ---
 
@@ -9395,7 +9277,7 @@ Yet Morda's words did not seem to reach Schierke's ears, her brain already burne
 
 ## 【妖精島・研究の森の怪談】〜天蓋を穿つ箒星〜
 
-## [Ghost Stories of Elfhelm's Forest of Research] ~A Broom-Comet Piercing the Canopy~
+## [Elf Island: Ghost Stories of the Forest of Research] ~A Comet Piercing the Canopy~
 
 「……は？ あんた、箒で空を飛んだことがない？」
 
@@ -9403,17 +9285,17 @@ Yet Morda's words did not seem to reach Schierke's ears, her brain already burne
 
 終わらない論文執筆とデータ整理で濁りきったシールケの瞳を覗き込み、モルダは素っ頓狂な声を上げた。
 
-Peering into Schierke's eyes, utterly clouded from endless paper writing and data processing, Morda let out a startled cry.
+Peering into Schierke's eyes, completely clouded by endless paper writing and data processing, Morda let out a startled shout.
 
 ---
 
 「空力学的な効率が悪い」「魔力消費の計算式が美しくない」「そんな時間があるなら査読コメントへの返信を」と早口で捲し立てるシールケの襟首を、モルダは乱暴に掴んだ。
 
-Morda roughly grabbed the scruff of Schierke's neck as she rattled off rapidly, "Its aerodynamic efficiency is poor," "The magical consumption formula lacks elegance," and "If we have time for that, we should be replying to peer review comments."
+Morda roughly grabbed the scruff of Schierke's collar as she rattled off at rapid fire about how "the aerodynamic efficiency is poor," "the magical consumption formula isn't elegant," and "if I have time for that, I should be replying to peer-review comments."
 
 「理屈はいいんだよ、この頭でっかち！ 魔法ってのはな、もっと自由で、ワクワクするもんだろうが！」
 
-"Forget the logic, you egghead! Magic is supposed to be way freer and more exciting than that!"
+"Stuff the logic, you egghead! Magic is supposed to be way freer and more exciting than that!"
 
 モルダは、ガムテープ（錬金術の粘着布）で継ぎ接ぎだらけの自身の箒にシールケを無理やり乗せると、研究室の窓を蹴り破った。
 
@@ -9431,7 +9313,7 @@ Forcing Schierke onto her own broom—patched together all over with duct tape (
 
 モルダの操縦は、破天荒そのものだった。
 
-Morda's piloting was wildness incarnate.
+Morda's piloting was sheer recklessness itself.
 
 安全基準（コンプライアンス）も、飛行許可証（倫理審査）も完全無視。
 
@@ -9439,21 +9321,21 @@ Completely ignoring safety standards (compliance) and flight permits (ethics com
 
 鬱蒼と生い茂る「研究の森」の巨大な樹々――積み上げられた過去の文献や、大導師たちの古臭い権威主義の象徴――の枝葉をすり抜け、乱暴な軌道で上へ上へと急上昇していく。
 
-Weaving through the branches and leaves of the densely overgrown giant trees of the "Forest of Research"—symbols of piled-up past literature and the Grand Mages' dusty authoritarianism—she rocketed upward on a reckless trajectory.
+Weaving through the branches and leaves of the densely overgrown giant trees of the "Forest of Research"—symbols of piled-up past literature and the Grand Masters' dusty authoritarianism—she rocketed upward on a wild trajectory.
 
 ---
 
 「あっはははは！ 見なよシールケ、あのお偉いさんたちの間抜けな顔！」
 
-"Ahahahaha! Look at that, Schierke, the goofy faces on those big shots!"
+"Ahahahaha! Look at that, Schierke, look at the stupid faces on those bigwigs!"
 
 眼下では、指導教官たちが「研究室からの逃亡は許さんぞ！」と叫んでいたが、モルダは中指を立てて笑い飛ばした。
 
-Far below, the academic advisors were shouting, "Running away from the lab will not be tolerated!", but Morda flipped them the middle finger and laughed it off.
+Far below, the academic advisors were shouting, "We will not permit you to flee the laboratory!", but Morda flipped them the middle finger and laughed it off.
 
 そして箒は、森を覆う分厚く淀んだ天蓋（閉塞感）を、弾丸のように突き破った。
 
-And then the broom punched straight through the thick, stagnant canopy (sense of suffocation) covering the forest like a bullet.
+And then, the broom pierced right through the thick, stagnant canopy (sense of claustrophobia) covering the forest like a bullet.
 
 ---
 
@@ -9463,7 +9345,7 @@ And then the broom punched straight through the thick, stagnant canopy (sense of
 
 視界が開け、強烈な太陽の光がモルダの顔を照らす。
 
-Their field of vision burst open, and intense sunlight illuminated Morda's face.
+Her field of vision opened wide, and intense sunlight illuminated Morda's face.
 
 森の底では決して見ることのできなかった、果てしなく青く、澄み切った空。
 
@@ -9473,7 +9355,7 @@ An endlessly blue, crystal-clear sky that could never be seen from the bottom of
 
 「……最高だろ？ これが外の世界（シャバ）の空気さ」
 
-"...Feels amazing, right? This is the air of the outside world (the real world)."
+"...Ain't it the best? This is the air of the outside world."
 
 モルダは箒の速度を緩め、大きく息を吸い込んだ。
 
@@ -9481,11 +9363,11 @@ Morda eased up on the broom's speed and took a deep breath.
 
 正直なところ、このまま森（アカデミア）を飛び出して、外の社会（民間）に自分のような限界ポスドクの居場所があるのかは分からない。
 
-Honestly speaking, leaping out of the forest (academia) like this, she didn't know if there was a place in outside society (the private sector) for a burned-out postdoc like her.
+To be honest, she didn't know if there was even a place in outside society (the private sector) for a burned-out postdoc like her after jumping out of the forest (Academia) like this.
 
 年齢制限、未経験の壁、世間の冷たい風。現実は厳しいだろう。
 
-Age limits, the wall of zero industry experience, the cold winds of society. Reality would surely be harsh.
+Age limits, the wall of zero industry experience, the cold winds of the real world. Reality would surely be harsh.
 
 だが、そんなものは知ったことではない。
 
@@ -9493,11 +9375,11 @@ Yet she couldn't care less about any of that.
 
 この広い空の下なら、どんな泥臭い魔法を使ってでも、面白おかしく生きていける。
 
-Beneath this vast sky, no matter how gritty the magic she had to use, she could live life merrily.
+Beneath this vast sky, no matter how gritty the magic she had to use, she could live life having a blast.
 
 モルダの胸には、根拠のない、しかし確かな自信と解放感が満ち溢れていた。
 
-Morda's chest overflowed with an unfounded, yet unmistakable sense of confidence and liberation.
+Morda's chest overflowed with groundless, yet unmistakable confidence and a sense of liberation.
 
 ---
 
@@ -9507,39 +9389,39 @@ Morda's chest overflowed with an unfounded, yet unmistakable sense of confidence
 
 「ひぃぃぃっ！ モ、モルダさん、落下時の衝撃係数と生存確率が……ッ！ ああっ、眩し……っ！？」
 
-"Eeeeek! M-Miss Morda, the impact coefficient and survival probability in the event of a fall are...! Aah, it's so bright...?!"
+"Eeeeeek! M-Morda-san, the impact coefficient and survival probability in the event of a fall are...! Aah, it's so bright...?!"
 
 後ろに乗るモルダに両脇をガッチリとホールドされ、箒の先端で風圧の盾にされていたシールケは、あまりの高度とスピードに目を固く閉じた。
 
-Held firmly under both arms by Morda riding behind her and used as a windbreak at the tip of the broom, Schierke squeezed her eyes shut at the sheer altitude and speed.
+Held tightly under both arms by Morda sitting behind her and used as a windbreak at the front of the broom, Schierke squeezed her eyes shut from the sheer altitude and speed.
 
 しかし、天蓋を抜けた瞬間、彼女を包み込んだのは、網膜を焼くような陽光と、頬を撫でる優しくも力強い風だった。
 
-However, the instant they broke through the canopy, what enveloped her was sunlight that seemed to sear her retinas, and a gentle yet powerful wind caressing her cheeks.
+However, the instant they broke through the canopy, what enveloped her was sunlight bright enough to sear her retinas and a gentle yet powerful wind caressing her cheeks.
 
 ---
 
 「これは……風の精霊（シルフ）たちの息吹……？ 太陽の、圧倒的な魔力（マナ）の奔流……！」
 
-"Is this... the breath of the wind spirits (Sylphs)...? An overwhelming torrent of solar magical power (mana)...!"
+"Is this... the breath of the Wind Spirits (Sylphs)...? An overwhelming torrent of solar magical power (mana)...!"
 
 シールケの頭の中を埋め尽くしていた、有意差、インパクト・ファクター、助成金の申請書……そういった薄暗い「文字と数字の呪い」が、光り輝く風の中にパラパラと溶けて消えていくのを感じた。
 
-Statistical significance, impact factors, grant applications... she felt those gloomy "curses of letters and numbers" that had filled her head flaking away and dissolving into the shining wind.
+She felt the gloomy "curses of letters and numbers" that had filled her head—statistical significance, impact factors, grant applications—dissolving bit by bit and vanishing into the radiant wind.
 
 ---
 
 箒越しに伝わってくる、空を飛ぶという直接的な振動。
 
-The direct vibration of flying through the sky transmitted through the broom.
+The direct vibration of flying through the sky transmitted through the broomstick.
 
 肌で感じる、世界の広がり。
 
-The vastness of the world felt directly upon her skin.
+The vastness of the world felt directly against her skin.
 
 それは、どんなに完璧な数式（モデル）でも表現しきれない、生きた「魔法」の鼓動だった。
 
-It was the living heartbeat of "magic," something no mathematical formula (model), however flawless, could ever fully express.
+It was the living pulse of "magic" that not even the most flawless mathematical model could ever fully express.
 
 「……あ……ああ……」
 
@@ -9547,29 +9429,29 @@ It was the living heartbeat of "magic," something no mathematical formula (model
 
 シールケの大きな瞳から、ぽろぽろと大粒の涙が溢れ出した。
 
-Large teardrops spilled one after another from Schierke's big eyes.
+Large teardrops spilled one after another from Schierke's wide eyes.
 
 それは絶望の涙ではなく、長らく忘れていた「純粋な魔法への感動」を取り戻した歓喜の涙だった。
 
-They were not tears of despair, but tears of joy at having reclaimed the long-forgotten "pure awe of magic."
+They were not tears of despair, but tears of joy from reclaiming the "pure wonder of magic" she had forgotten for so long.
 
 「魔法って……世界って、こんなに美しくて、自由だったのですね……！」
 
-"Magic... the world... was always this beautiful and free...!"
+"Magic... the world... was always this beautiful, and this free...!"
 
 ---
 
-モルダはシールケの泣き顔を一瞥すると、鼻で笑った。だが、その顔はどこか優しかった。
+モルダはシールケの泣き顔を一瞥すると、鼻で笑った。
 
-Glancing at Schierke's tear-stained face, Morda snorted. Yet her expression was somehow gentle.
+Morda glanced at Schierke's tear-streaked face and scoffed through her nose.
 
-「なんだよ、計算式（ポエム）の次は感動の涙か？ ほんっと、世話の焼ける新入りだね。
+だが、その顔はどこか優しかった。
 
-"What's this, tears of emotion right after equations (poetry)? You really are a high-maintenance rookie.
+Yet her expression was somehow gentle.
 
-……でも、ま、そういう顔のほうがマシだよ。徹夜明けのゾンビ顔よりはな」
+「なんだよ、計算式（ポエム）の次は感動の涙か？ ほんっと、世話の焼ける新入りだね。……でも、ま、そういう顔のほうがマシだよ。徹夜明けのゾンビ顔よりはな」
 
-...Well, whatever, that face suits you way better. Better than that zombie face after pulling all-nighters, anyway."
+"What's this, tears of emotion right after mathematical poetry? You really are a high-maintenance rookie. ...Still, well, that face looks way better on you. Better than that zombie face after pulling all-nighters, anyway."
 
 モルダは箒の柄をトントンと叩き、少しだけスピードを落とした。
 
@@ -9577,57 +9459,49 @@ Morda tapped the broomstick lightly and slowed down just a fraction.
 
 ---
 
-「ほら、ガチガチにしがみついてないで、少し力を抜いてみな。
+「ほら、ガチガチにしがみついてないで、少し力を抜いてみな。風の精霊（シルフ）は計算で縛り付けるもんじゃない。同調して、身を委ねるんだよ。重心を少し前に倒して……そう、魔力の流れを『頭』じゃなくて『肌』で感じるんだ」
 
-"Come on, stop clinging on for dear life and relax your shoulders a bit.
-
-風の精霊（シルフ）は計算で縛り付けるもんじゃない。同調して、身を委ねるんだよ。
-
-Wind spirits (Sylphs) aren't meant to be bound by calculations. You harmonize with them and surrender yourself to the flow.
-
-重心を少し前に倒して……そう、魔力の流れを『頭』じゃなくて『肌』で感じるんだ」
-
-Lean your center of gravity slightly forward... yeah, feel the flow of mana with your 'skin,' not your 'head.'"
+"Come on, stop clinging on so stiffly and relax a little. You don't bind Wind Spirits (Sylphs) with calculations. You harmonize with them and entrust yourself to the flow. Lean your center of gravity slightly forward... yeah, feel the flow of magic with your 'skin,' not your 'head.'"
 
 シールケは恐る恐るモルダの腰から離れると、両手でしっかりと箒の柄を握り直した。
 
-Timidly letting go of Morda's waist, Schierke gripped the broom handle firmly with both hands.
+Timidly letting go of Morda's waist, Schierke gripped the broomstick firmly with both hands.
 
 ---
 
 今までのように、頭の中で風力や魔力係数を計算しようとする癖を無理やり押さえ込む。
 
-She forcefully suppressed her habit of trying to calculate wind force and magical coefficients inside her head as she had until now.
+She forcefully suppressed her old habit of trying to calculate wind force and magic coefficients inside her head.
 
 代わりに、頬に当たる風の温度、眼下に広がる緑の絨毯、そして雲の切れ間から差し込む光の粒子に感覚を澄ませた。
 
-Instead, she attuned her senses to the temperature of the wind against her cheeks, the carpet of green spreading below, and the particles of light streaming through breaks in the clouds.
+Instead, she sharpened her senses to the temperature of the wind brushing her cheeks, the green carpet spreading out below, and the particles of light streaming through breaks in the clouds.
 
 フワッ、と。
 
-*Whoosh.*
+*Whoosh*, lightly.
 
 箒がシールケの魔力に呼応し、まるで生き物のように軽く跳ねる。
 
-Responding to Schierke's magical power, the broom hopped lightly as if it were alive.
+The broom responded to Schierke's magic, bounding lightly as if it were a living creature.
 
 ---
 
 「あ……！ 飛びました！ モルダさん、私、今、精霊と直接繋がって……っ！」
 
-"Ah...! I'm flying! Miss Morda, right now, I'm connecting directly with the spirits...!"
+"Ah...! I'm flying! Morda-san, right now, I'm connecting directly with the spirits...!"
 
 「バカ、揺らすな！ アタシが落っこちるだろ！」
 
-"Idiot, stop rocking it! You're gonna make me fall off!"
+"Idiot, don't rock it! You're gonna make me fall off!"
 
 口では文句を言いながらも、モルダは愉快そうに声を上げて笑った。
 
-Though complaining with her mouth, Morda laughed out loud in amusement.
+Even as complaints left her mouth, Morda laughed out loud in amusement.
 
 シールケの顔にも、いつしか破顔といえるほどの無邪気な笑顔が浮かんでいた。
 
-Before long, an innocent smile so bright it could be called beaming spread across Schierke's face as well.
+Before she knew it, an innocent, radiant smile had blossomed across Schierke's face as well.
 
 ---
 
@@ -9637,7 +9511,7 @@ Before long, an innocent smile so bright it could be called beaming spread acros
 
 眼下には、彼女たちの青春と魔力を吸い尽くしてきた「研究の森（アカデミア）」が、ただの小さな黒いシミのように遠ざかっていく。
 
-Far below, the "Forest of Research (Academia)," which had sucked dry their youth and magical power, receded into the distance like nothing more than a tiny black stain.
+Far below, the "Forest of Research (Academia)," which had sucked away their youth and magical power, receded into the distance like nothing more than a tiny black stain.
 
 「……さてと」
 
@@ -9649,71 +9523,55 @@ After thoroughly enjoying their journey through the sky, Morda spoke while facin
 
 ---
 
-「勢いで飛び出しちまったけど、この先、アタシたちみたいな限界ポスドクに社会（シャバ）の居場所があるかは未知数だ。
+「勢いで飛び出しちまったけど、この先、アタシたちみたいな限界ポスドクに社会（シャバ）の居場所があるかは未知数だ。履歴書に『マンドラゴラのすり潰し（徹夜可能）』なんて書いても、民間ギルドじゃ雇ってくれないからな。明日のパン代すらないかもしれないぜ？」
 
-"We jumped out on pure momentum, so whether there's a place in society (the real world) for burned-out postdocs like us from here on is an unknown quantity.
-
-履歴書に『マンドラゴラのすり潰し（徹夜可能）』なんて書いても、民間ギルドじゃ雇ってくれないからな。
-
-Writing 'Grinding mandragoras (all-nighters possible)' on a resume won't get you hired at a private guild, after all.
-
-明日のパン代すらないかもしれないぜ？」
-
-We might not even have money for tomorrow's bread, ya know?"
+"We jumped out on impulse, sure, but whether there's a place in outside society for burned-out postdocs like us up ahead is a total unknown. Even if you write 'Grinding mandragoras (all-nighters possible)' on a resume, no private guild's gonna hire you. We might not even have enough for tomorrow's bread, ya know?"
 
 現実という名の重力が、ふたたび二人の足元を引っ張ろうとする。
 
 The gravity known as reality tried once again to tug at their feet.
 
-しかし、シールケの瞳にもう暗い影はなかった。彼女は箒の上で背筋を伸ばし、力強く首を振る。
+しかし、シールケの瞳にもう暗い影はなかった。
 
-However, no dark shadows remained in Schierke's eyes. Straightening her back atop the broom, she shook her head firmly.
+However, no dark shadows remained in Schierke's eyes.
+
+彼女は箒の上で背筋を伸ばし、力強く首を振る。
+
+She straightened her back atop the broom and shook her head firmly.
 
 ---
 
 「構いません。私たちは魔女です。魔法の真理は、森の底の薄暗い研究室（ラボ）の中だけにあるわけではないと、今わかりましたから」
 
-"I don't mind. We are witches. Because I understand now that the truth of magic does not reside solely inside dimly lit laboratories at the bottom of the forest."
+"I don't mind. We are witches. Because I understand now that the truths of magic do not reside solely inside dimly lit laboratories at the bottom of the forest."
 
 シールケは杖を取り出し、太陽の光に向けて高く掲げた。
 
-Schierke drew her staff and held it high toward the sunlight.
+Schierke drew out her staff and held it high toward the sunlight.
 
-「いざとなれば、錬金術で街角の石を宝石に変えてでも生き抜いてみせます。
+「いざとなれば、錬金術で街角の石を宝石に変えてでも生き抜いてみせます。あるいは、大道芸で火の精霊（サラマンダー）を躍らせてもいい。……世界がこんなに広いなら、私たちの魔法を活かせる場所は、きっとどこかにあるはずです！」
 
-"If push comes to shove, I'll survive even if I have to use alchemy to turn street-corner pebbles into gemstones.
-
-あるいは、大道芸で火の精霊（サラマンダー）を躍らせてもいい。
-
-Or we could make fire spirits (Salamanders) dance in street performances.
-
-……世界がこんなに広いなら、私たちの魔法を活かせる場所は、きっとどこかにあるはずです！」
-
-...If the world is this vast, there is surely a place somewhere where our magic can be put to good use!"
+"If push comes to shove, I'll survive even if I have to use alchemy to turn street-corner pebbles into jewels. Or I could make Fire Spirits (Salamanders) dance in street performances. ...If the world is this vast, there is surely somewhere out there where we can put our magic to good use!"
 
 ---
 
 「……あっはははは！ 言ったな、この優等生！ 査読者（レビュアー）に怯えてたビビリが、随分とたくましくなったもんじゃないか！」
 
-"...Ahahahaha! Spoken like a champ, Miss Honor Student! The scaredy-cat who used to tremble before peer reviewers has grown pretty darn tough, hasn't she!"
+"...Ahahahaha! Listen to you talk, Miss Honor Student! That scaredy-cat who used to tremble before peer reviewers sure has grown tough!"
 
 モルダは腹を抱えて笑い、箒の機首をさらに高く、眩しい太陽の方向へと向けた。
 
-Holding her stomach with laughter, Morda angled the nose of the broom even higher toward the dazzling sun.
+Morda laughed, holding her stomach, and angled the nose of the broom even higher toward the dazzling sun.
 
-「よし、決まりだ！ なら、まずはあのウザったい『奨学金のローン』を踏み倒すための、特大の隠蔽魔法（トンズラ）でも共同研究（コラボ）しようじゃないか！
+「よし、決まりだ！ なら、まずはあのウザったい『奨学金のローン』を踏み倒すための、特大の隠蔽魔法（トンズラ）でも共同研究（コラボ）しようじゃないか！ しっかり掴まってな、シールケ！」
 
-"Alright, it's settled! Then first, let's do some joint research (a collab) on a jumbo concealment spell (a runner) to skip out on those annoying 'scholarship loans'!
-
-しっかり掴まってな、シールケ！」
-
-Hold on tight, Schierke!"
+"Alright, it's settled! Then first off, let's collaborate on a massive concealment spell (skipping town) to default on those annoying 'scholarship loans'! Hold on tight, Schierke!"
 
 ---
 
 「えっ！？ ローンを踏み倒すのは流石に法的・倫理的コンプライアンスが……きゃあああああっ！」
 
-"Eh?! Defaulting on loans seriously violates legal and ethical compliance—kyaaaaaah!"
+"Eh?! Defaulting on loans surely violates legal and ethical compliance—kyaaaaaah!"
 
 再び急加速する箒。
 
@@ -9721,13 +9579,13 @@ The broom suddenly accelerated once more.
 
 二人の魔女を乗せた小さな箒星は、アカデミアの呪縛という名の分厚い天蓋を完全に置き去りにして、果てしない自由の空へと溶けていった。
 
-Carrying the two witches, the little broom-comet left the thick canopy of academia's curse completely behind, melting into the endless sky of freedom.
+The tiny broomstick comet carrying the two witches left the thick canopy known as the curse of Academia completely behind, melting into the boundless sky of freedom.
 
 ---
 
 業績（クレジット）もポジションも手放した限界研究員たち。
 
-Burned-out researchers who let go of both track records (credits) and academic positions.
+Burned-out researchers who had let go of both academic credits and positions.
 
 だが、彼女たちの目の前に広がる空は、どこまでも青く澄み切っていた。
 
@@ -9735,8 +9593,7 @@ Yet the sky stretching out before their eyes was endlessly blue and crystal clea
 
 社会の風は冷たいかもしれないが、きっと魔法が――いや、彼女たち自身が取り戻した「純粋に魔法を楽しむ心」が、どうにかしてくれるだろう。🪄✨
 
-The winds of society might be cold, yet surely magic—no, the "heart that purely enjoys magic" which they themselves reclaimed—will find a way to pull them through. 🪄✨
-
+The winds of society might be cold, yet surely magic—no, the "heart that purely enjoys magic" that they themselves reclaimed—will see them through somehow. 🪄✨
 
 
 ---
