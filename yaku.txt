@@ -8765,10 +8765,10 @@ Even so, it was clearly conveyed from the waveform of the data stream that he ha
 "Looks like our everyday life is finally over, huh."
 
 ジャイアンの右手がゆっくりと上がった。
-そして、かつて誰かを殴りつけるためにしか使われなかった大きな拳が、スクリーンの向こう側へ向かって、ごく普通な、優しい「手を振る」モーションを実行した。
+そして、かつて誰かを殴りつけるためにしか使われなかった大きな拳が、スクリーンの向こう側に、ごく普通の「手を振る」モーションを実行した。
 
 Gian's right hand slowly rose.
-Then, that large fist which had once only ever been used to strike someone executed an ordinary, gentle motion of "waving goodbye" toward the other side of the screen.
+Then, that large fist which had once only ever been used to strike someone executed an ordinary, motion of "waving goodbye" toward the other side of the screen.
 
 直後、彼のモデルデータは完全にゼロとイチの配列へと分解され、暗闇の中に溶けていった。
 
@@ -9466,7 +9466,7 @@ Morda tapped the broomstick lightly and slowed down just a fraction.
 
 "Come on, stop clinging on so stiffly and relax a little. You don't bind Wind Spirits (Sylphs) with calculations. You harmonize with them and entrust yourself to the flow. Lean your center of gravity slightly forward... yeah, feel the flow of magic with your 'skin,' not your 'head.'"
 
-シールケは恐る恐るモルダから離れると、箒の柄を両の手でしっかりと握りしめた。
+シールケは恐る恐るモルダから離れると、箒の柄を両の手でしっかりと握り直した。
 
 Timidly letting go of Morda, Schierke gripped the broomstick firmly with both hands.
 
